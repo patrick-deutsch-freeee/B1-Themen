@@ -802,7 +802,7 @@ async function readJson(path) {
   return response.json();
 }
 if (staticCourse) {
-  readJson('./course.json').then(({base,exercises,hidden,titles,details})=>{
+  readJson('./course.json?v='+Date.now()).then(({base,exercises,hidden,titles,details})=>{
     Object.assign(data,base);
     loadSnapshot(exercises,hidden,titles,details);
   }).catch(()=>{id('title').textContent='Kurs konnte nicht geladen werden';});
