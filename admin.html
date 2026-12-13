@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="de"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-ypzWtcr+TDsWDpOE0z+NWU5+/rpVZ1F5//Pn04MnSBQ='; style-src 'unsafe-inline'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="de"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-doURFd9CHC114bVFYG/iVKj9vkWeS2uMcX+Ms/yeT4o='; style-src 'unsafe-inline'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Studio Pro · Admin</title>
 <style>
 :root{color:#172131;background:#eff8fc;font:16px/1.45 system-ui,sans-serif}*{box-sizing:border-box}body{margin:0;min-height:100dvh;background:radial-gradient(ellipse at 50% 0,#B9EDFF,transparent 58%)}main{width:min(680px,calc(100% - 28px));margin:30px auto;padding:22px;background:#fff;border:1px solid #DBE4EC;border-radius:20px;box-shadow:0 15px 55px #12335419}header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;background:linear-gradient(120deg,#123354,#143D62,#0D3657);color:#fff;border-radius:12px;padding:12px}header a{color:#B9EDFF}h1{font-size:1.6rem;margin:0}form{display:grid;gap:10px;margin-top:14px}label{display:grid;gap:3px;font-weight:650}input,select,textarea,button{font:inherit}input,select,textarea{width:100%;padding:8px;border:1px solid #DBE4EC;border-radius:8px;color:#172131;background:#fff}textarea{resize:vertical}fieldset{min-width:0;border:1px solid #DBE4EC;border-radius:10px;margin:7px 0;padding:8px 11px;display:grid;gap:8px}legend{font-weight:680}.actions{display:flex;flex-wrap:wrap;gap:8px}button{background:#123354;color:#fff;border:0;border-radius:9px;padding:8px 12px;cursor:pointer}button.secondary{background:#B9EDFF;color:#123354}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #15B4F5;outline-offset:2px}#status{color:#526476;margin-block:12px}#status.error{color:#9D252B}
@@ -26,7 +26,8 @@ function label(text,node){const wrapper=el('label',text);wrapper.append(node);re
 function button(text,action){const node=el('button',text);node.type=action?'button':'submit';if(action){node.onclick=action;node.className='secondary';}return node;}
 function message(text,error=false){status.textContent=text;status.className=error?'error':'';}
 const partCounts={lesen:5,hören:4,schreiben:3,sprechen:3,wortschatz:1};
-const repository='/repos/nullYassine/B1-Themen';
+const ownerId=358401913;
+let repository='';
 let credential='';
 let catalog=[];
 let course;
@@ -60,9 +61,10 @@ function encodeContent(value){
 async function connectGitHub(token){
  if(!token.startsWith('github_pat_'))throw Error('Bitte verwende einen Fine-grained Personal Access Token.');
  const user=await github('/user',token);
- if(user.login?.toLowerCase()!=='nullyassine')throw Error('Dieser Admin ist für das GitHub-Konto nullYassine.');
- const info=await github(repository+'/contents/course.json?ref=main',token);
- const blob=await github(repository+'/git/blobs/'+info.sha,token);
+ if(user.id!==ownerId || !/^[a-z0-9-]+$/i.test(user.login||''))throw Error('Dieses GitHub-Konto ist für die Verwaltung nicht zugelassen.');
+ const target='/repos/'+encodeURIComponent(user.login)+'/B1-Themen';
+ const info=await github(target+'/contents/course.json?ref=main',token);
+ const blob=await github(target+'/git/blobs/'+info.sha,token);
  const data=JSON.parse(decodeContent(blob.content));
  const response=await fetch('./admin-catalog.json',{cache:'no-store'});
  if(!response.ok)throw Error('Übungskatalog fehlt.');
@@ -76,6 +78,7 @@ async function connectGitHub(token){
  for(const id of course.hidden)course.adminStates[id]??='inactive';
  course.archivedExercises??=[];
  revision=info.sha;
+ repository=target;
  credential=token;
 }
 function detailsFor(data,item){
@@ -94,7 +97,7 @@ function topic(data,id){
 }
 async function api(path,payload){
  if(path==='admin/logout'){
-  credential='';course=undefined;revision=undefined;catalog=[];
+  credential='';repository='';course=undefined;revision=undefined;catalog=[];
   return {};
  }
  if(!credential||!course)throw Error('Bitte zuerst mit GitHub verbinden.');
@@ -172,7 +175,7 @@ function auth(state){
   await connectGitHub(secret);
   message('');dashboard(state.parts);
  });};
- view.replaceChildren(el('h2','Admin-Zugang'),el('p','GitHub-Konto nullYassine · Repository B1-Themen · Contents: Read and write'),form);
+ view.replaceChildren(el('h2','Admin-Zugang'),el('p','GitHub-Konto des Repository-Inhabers · Repository B1-Themen · Contents: Read and write'),form);
 }
 const forms={
  lesen:[
