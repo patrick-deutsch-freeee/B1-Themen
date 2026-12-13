@@ -220,17 +220,24 @@ function customCatalog(page) {
 function catalog(title, groups, filter = '', query = '') {
   const resume = resumeRequest;
   resumeRequest = undefined;
-  const baseGroupCount = groups.length;
   const custom = customCatalog(currentPage);
   const local = custom.filter(item=>!item.part);
-  if (local.length) groups = [...groups,{label:'Eigene Übungen',items:local}];
-  const additions = new Map();
+  const byPart = new Map();
   for (const item of custom.filter(entry=>entry.part)) {
-    if (!additions.has(item.part)) additions.set(item.part,[]);
-    additions.get(item.part).push(item);
+    if (!byPart.has(item.part)) byPart.set(item.part,[]);
+    byPart.get(item.part).push(item);
   }
-  groups = [...groups,...[...additions].map(([part,items])=>({label:'Teil '+part+' · Eigene Übungen',items}))];
-  const topicId = (group,index)=>group<baseGroupCount ? currentPage+':'+group+':'+index : groups[group].items[index].exerciseId;
+  groups = groups.map(group=>{
+    const match = /^Teil (\d+) ·/.exec(group.label);
+    if (!match || !byPart.has(Number(match[1]))) return group;
+    const part = Number(match[1]);
+    const items = [...group.items,...byPart.get(part)];
+    byPart.delete(part);
+    return {...group,items};
+  });
+  if (local.length) groups.push({label:'Eigene Übungen',items:local});
+  for (const [part,items] of byPart) groups.push({label:'Teil '+part+' · Eigene Übungen',items});
+  const topicId = (group,index)=>groups[group].items[index].exerciseId || currentPage+':'+group+':'+index;
   const displayTitle = (group,index,item)=>topicTitles[topicId(group,index)] || item.title;
   const isVisible = (group,index)=>!hiddenTopics.has(topicId(group,index));
   const controls = element('div',null,'catalog-controls');
