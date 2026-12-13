@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-ypzWtcr+TDsWDpOE0z+NWU5+/rpVZ1F5//Pn04MnSBQ='; style-src 'unsafe-inline'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Studio Pro · Admin</title>
+<style>
+:root{color:#172131;background:#eff8fc;font:16px/1.45 system-ui,sans-serif}*{box-sizing:border-box}body{margin:0;min-height:100dvh;background:radial-gradient(ellipse at 50% 0,#B9EDFF,transparent 58%)}main{width:min(680px,calc(100% - 28px));margin:30px auto;padding:22px;background:#fff;border:1px solid #DBE4EC;border-radius:20px;box-shadow:0 15px 55px #12335419}header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;background:linear-gradient(120deg,#123354,#143D62,#0D3657);color:#fff;border-radius:12px;padding:12px}header a{color:#B9EDFF}h1{font-size:1.6rem;margin:0}form{display:grid;gap:10px;margin-top:14px}label{display:grid;gap:3px;font-weight:650}input,select,textarea,button{font:inherit}input,select,textarea{width:100%;padding:8px;border:1px solid #DBE4EC;border-radius:8px;color:#172131;background:#fff}textarea{resize:vertical}fieldset{min-width:0;border:1px solid #DBE4EC;border-radius:10px;margin:7px 0;padding:8px 11px;display:grid;gap:8px}legend{font-weight:680}.actions{display:flex;flex-wrap:wrap;gap:8px}button{background:#123354;color:#fff;border:0;border-radius:9px;padding:8px 12px;cursor:pointer}button.secondary{background:#B9EDFF;color:#123354}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #15B4F5;outline-offset:2px}#status{color:#526476;margin-block:12px}#status.error{color:#9D252B}
+
+main{width:min(960px,calc(100% - 28px))}.admin-navigation{display:flex;gap:7px;flex-wrap:wrap;padding:13px 0 5px}.admin-navigation [aria-pressed=true]{background:#123354;color:#fff}.manager{margin-top:12px}.manager h2{margin:0 0 10px}.filter-bar{display:grid;grid-template-columns:2fr 1fr 1fr;gap:8px;margin-bottom:10px}.theme-list{display:grid;gap:7px}.theme-row{padding:10px;border:1px solid #DBE4EC;border-radius:10px;display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:8px;align-items:center}.theme-row strong,.theme-row small{display:block;overflow-wrap:anywhere}.theme-row small{color:#526476}.theme-row a{font-size:.85rem;color:#123354}.theme-row select{font-size:.9rem}.pagination{display:flex;align-items:center;justify-content:center;gap:9px;margin-top:10px}.pagination button:disabled{opacity:.4}.admin-summary{color:#526476;margin:0 0 8px}
+@media(max-width:560px){.filter-bar{grid-template-columns:1fr 1fr}.filter-bar input{grid-column:1/-1}.theme-row{grid-template-columns:1fr}}
+.export-link{display:inline-block;padding:8px 12px;color:#123354;background:#B9EDFF;border-radius:9px}.theme-actions{display:grid;gap:5px}.theme-actions button{font-size:.9rem;padding:5px 9px}
+</style></head>
+<body><main><header><h1>Studio Pro · Admin</h1><a href="./">Zum Lernstudio</a></header><div id="view"></div><p id="status" role="status"></p></main>
+<script>
+const view=document.querySelector('#view');
+const status=document.querySelector('#status');
+const names={lesen:'Lesen',hören:'Hören',schreiben:'Schreiben',sprechen:'Sprechen',wortschatz:'Wortschatz'};
+const types={
+ lesen:['Richtig oder falsch','Auswahl A, B oder C','Anzeigen zuordnen','Meinungen','Regeln verstehen'],
+ hören:['Aussagen und Antworten','Hörtexte und Fragen','Dialoge','Diskussionen'],
+ schreiben:['Persönliche E-Mail','Meinung im Forum','Formelle E-Mail'],
+ sprechen:['Gemeinsam planen','Ein Thema präsentieren','Fragen und Rückmeldung'],
+ wortschatz:['Lernkarten']
+};
+function el(tag,text){const node=document.createElement(tag);if(text)node.textContent=text;return node;}
+function input(tag,type,limit){const node=el(tag);if(type)node.type=type;if(limit)node.maxLength=limit;return node;}
+function label(text,node){const wrapper=el('label',text);wrapper.append(node);return wrapper;}
+function button(text,action){const node=el('button',text);node.type=action?'button':'submit';if(action){node.onclick=action;node.className='secondary';}return node;}
+function message(text,error=false){status.textContent=text;status.className=error?'error':'';}
+const partCounts={lesen:5,hören:4,schreiben:3,sprechen:3,wortschatz:1};
+const repository='/repos/nullYassine/B1-Themen';
+let credential='';
+let catalog=[];
+let course;
+let revision;
+let busy=false;
+async function github(path,token,options={}){
+ const response=await fetch('https://api.github.com'+path,{
+  method:options.method||'GET',
+  headers:{Accept:'application/vnd.github.object+json',Authorization:'Bearer '+token,'X-GitHub-Api-Version':'2022-11-28',
+   ...(options.body?{'Content-Type':'application/json'}:{})},
+  body:options.body?JSON.stringify(options.body):undefined,
+  redirect:'error',cache:'no-store',credentials:'omit'
+ });
+ if(!response.ok){
+  if(response.status===401)throw Error('Der GitHub-Token ist ungültig oder abgelaufen.');
+  if(response.status===403||response.status===404)throw Error('Der Token braucht Zugriff auf B1-Themen und Contents: Read and write.');
+  if(response.status===409||response.status===422)throw Error('Die Datei hat sich geändert oder konnte nicht gespeichert werden. Bitte neu anmelden.');
+  throw Error('GitHub-Anfrage fehlgeschlagen ('+response.status+').');
+ }
+ return response.json();
+}
+function decodeContent(base64){
+ return new TextDecoder().decode(Uint8Array.from(atob(base64.replace(/\s/g,'')),char=>char.charCodeAt(0)));
+}
+function encodeContent(value){
+ const bytes=new TextEncoder().encode(JSON.stringify(value));
+ let binary='';
+ for(let i=0;i<bytes.length;i+=16384)binary+=String.fromCharCode(...bytes.subarray(i,i+16384));
+ return btoa(binary);
+}
+async function connectGitHub(token){
+ if(!token.startsWith('github_pat_'))throw Error('Bitte verwende einen Fine-grained Personal Access Token.');
+ const user=await github('/user',token);
+ if(user.login?.toLowerCase()!=='nullyassine')throw Error('Dieser Admin ist für das GitHub-Konto nullYassine.');
+ const info=await github(repository+'/contents/course.json?ref=main',token);
+ const blob=await github(repository+'/git/blobs/'+info.sha,token);
+ const data=JSON.parse(decodeContent(blob.content));
+ const response=await fetch('./admin-catalog.json',{cache:'no-store'});
+ if(!response.ok)throw Error('Übungskatalog fehlt.');
+ catalog=await response.json();
+ course=data;
+ course.exercises??=[];
+ course.hidden??=[];
+ course.titles??={};
+ course.details??=[];
+ course.adminStates??={};
+ for(const id of course.hidden)course.adminStates[id]??='inactive';
+ course.archivedExercises??=[];
+ revision=info.sha;
+ credential=token;
+}
+function detailsFor(data,item){
+ return item.paths.map(path=>{
+  const override=data.details.find(detail=>JSON.stringify(detail.path)===JSON.stringify(path));
+  const value=override?override.value:path.reduce((node,key)=>node[key],data.base);
+  return {path,value};
+ });
+}
+function topic(data,id){
+ const custom=[...data.exercises,...data.archivedExercises].find(item=>item.id===id);
+ if(custom)return {...custom,custom:true};
+ const original=catalog.find(item=>item.id===id);
+ if(!original)throw Error('Thema nicht gefunden.');
+ return {...original,title:data.titles[id]||original.title,details:detailsFor(data,original),custom:false};
+}
+async function api(path,payload){
+ if(path==='admin/logout'){
+  credential='';course=undefined;revision=undefined;catalog=[];
+  return {};
+ }
+ if(!credential||!course)throw Error('Bitte zuerst mit GitHub verbinden.');
+ if(path==='admin/themes'){
+  return [...catalog,...course.exercises,...course.archivedExercises].map(item=>({
+   ...item,title:course.titles[item.id]||item.title,status:course.adminStates[item.id]||'active'
+  }));
+ }
+ if(path==='admin/theme-details')return topic(course,payload.id);
+ if(busy)throw Error('Eine Änderung wird bereits gespeichert.');
+ const draft=structuredClone(course);
+ let result;
+ if(path==='admin/exercises'){
+  result={...payload,id:crypto.randomUUID()};
+  draft.exercises.push(result);
+ }else if(path==='admin/theme-edit'){
+  const original=topic(draft,payload.id);
+  if(original.custom){
+   result={id:original.id,page:payload.page,part:payload.part,title:payload.title,context:payload.context,questions:payload.questions};
+   const list=draft.exercises.some(item=>item.id===original.id)?draft.exercises:draft.archivedExercises;
+   list[list.findIndex(item=>item.id===original.id)]=result;
+  }else{
+   result={id:original.id,title:payload.title};
+   draft.titles[original.id]=payload.title;
+   const keys=new Set(original.details.map(detail=>JSON.stringify(detail.path)));
+   draft.details=draft.details.filter(detail=>!keys.has(JSON.stringify(detail.path)));
+   draft.details.push(...original.details.map((detail,index)=>({path:detail.path,value:payload.details[index]})));
+  }
+ }else if(path==='admin/theme-status'){
+  const original=topic(draft,payload.id);
+  const next=payload.status;
+  if(!['active','inactive','archived','deleted'].includes(next))throw Error('Ungültiger Status.');
+  if(next==='active')delete draft.adminStates[original.id];else draft.adminStates[original.id]=next;
+  if(original.custom){
+   const row=[...draft.exercises,...draft.archivedExercises].find(item=>item.id===original.id);
+   draft.exercises=draft.exercises.filter(item=>item.id!==original.id);
+   draft.archivedExercises=draft.archivedExercises.filter(item=>item.id!==original.id);
+   (next==='active'?draft.exercises:draft.archivedExercises).push(row);
+  }else{
+   draft.hidden=draft.hidden.filter(id=>id!==original.id);
+   if(next!=='active')draft.hidden.push(original.id);
+  }
+  result={id:original.id,status:next};
+ }else throw Error('Unbekannte Admin-Aktion.');
+ busy=true;
+ try{
+  const response=await github(repository+'/contents/course.json',credential,{
+   method:'PUT',body:{branch:'main',sha:revision,content:encodeContent(draft),message:'Update Studio Pro course data'}
+  });
+  revision=response.content.sha;
+  course=draft;
+  return result;
+ }finally{busy=false;}
+}
+
+async function submit(form,action){
+ const send=form.querySelector('button[type=submit]');
+ send.disabled=true;
+ try{await action();}catch(error){message(error.message,true);}finally{send.disabled=false;}
+}
+function auth(state){
+ const form=el('form');
+ const token=input('input','password',300);
+ token.required=true;
+ token.autocomplete='off';
+ token.spellcheck=false;
+ const link=el('a','Fine-grained Token bei GitHub erstellen');
+ link.href='https://github.com/settings/personal-access-tokens/new';
+ link.target='_blank';
+ link.rel='noopener noreferrer';
+ form.append(label('GitHub-Zugriffstoken',token),button('Mit GitHub verbinden'),link);
+ form.onsubmit=event=>{event.preventDefault();submit(form,async()=>{
+  const secret=token.value.trim();
+  token.value='';
+  await connectGitHub(secret);
+  message('');dashboard(state.parts);
+ });};
+ view.replaceChildren(el('h2','Admin-Zugang'),el('p','GitHub-Konto nullYassine · Repository B1-Themen · Contents: Read and write'),form);
+}
+const forms={
+ lesen:[
+  {context:'Lesetext',prompt:'Aussage zum Text',options:['Richtig','Falsch']},
+  {context:'Lesetext',prompt:'Frage zum Text',options:['A','B','C'],editable:true},
+  {context:'Anzeigen A–J (eine Anzeige pro Zeile)',prompt:'Situation oder Suchanzeige',options:['A','B','C','D','E','F','G','H','I','J','Keine passende Anzeige']},
+  {context:'Thema und Einleitung',prompt:'Meinung oder Aussage',options:['Ja','Nein']},
+  {context:'Regeln oder Hinweise',prompt:'Frage zu den Regeln',options:['A','B','C'],editable:true}
+ ],
+ hören:[
+  {context:'Durchsage oder Transkript',prompt:'Aussage oder Frage',formats:true},
+  {context:'Hörtext oder Transkript',prompt:'Frage zum Hörtext',options:['A','B','C'],editable:true},
+  {context:'Dialog oder Transkript',prompt:'Aussage zum Dialog',options:['Richtig','Falsch']},
+  {context:'Diskussion oder Transkript',prompt:'Wer hat das gesagt?',options:['Sprecher 1','Sprecher 2','Sprecher 3'],editable:true}
+ ],
+ schreiben:[
+  {context:'Situation und Empfänger',prompt:'Leitpunkt für die persönliche E-Mail',solution:'Mustertext (optional)'},
+  {context:'Forumsthema und Beitrag',prompt:'Aufgabe zur eigenen Meinung',solution:'Musterbeitrag (optional)'},
+  {context:'Situation und formeller Empfänger',prompt:'Leitpunkt für die formelle E-Mail',solution:'Mustertext (optional)'}
+ ],
+ sprechen:[
+  {context:'Situation für die Partneraufgabe',prompt:'Planungspunkt',solution:'Musterantwort (optional)'},
+  {context:'Aufgabenstellung für die Präsentation',prompt:'Leitpunkt für die Präsentation',solution:'Musterpräsentation (optional)'},
+  {context:'Thema des Vortrags',prompt:'Rückfrage oder Feedback',solution:'Musterantwort (optional)'}
+ ],
+ wortschatz:[{context:'Thema und Hinweise',prompt:'Wort oder Ausdruck',solution:'Übersetzung oder Erklärung'}]
+};
+function editor(parts,target,existing=null,back=null){
+ const form=el('form'),section=el('select'),part=el('select');
+ for(const [key,name] of Object.entries(names)){const option=el('option',name);option.value=key;section.append(option);}
+ function updateParts(){
+  part.replaceChildren();
+  for(let i=1;i<=parts[section.value];i++){const option=el('option','Teil '+i+' · '+types[section.value][i-1]);option.value=i;part.append(option);}
+ }
+ if(existing)section.value=existing.page;
+ updateParts();
+ if(existing)part.value=String(existing.part);
+ const theme=input('input','text',160);theme.required=true;theme.value=existing?.title||'';
+ const context=input('textarea',null,12000);context.rows=4;context.value=existing?.context||'';
+ const contextLabel=el('span');
+ const contextField=el('label');contextField.append(contextLabel,context);
+ const list=el('div'),rows=[];
+ function question(focus=false,saved=null){
+  const spec=forms[section.value][Number(part.value)-1];
+  const group=el('fieldset'),prompt=input('input','text',1000),solution=input('textarea',null,4000);
+  prompt.required=true;solution.rows=2;
+  prompt.value=saved?.prompt||'';solution.value=saved?.solution||'';
+  const optionsArea=el('div');
+  const row={prompt,solution,choices:[],correct:null};
+  const configure=(options,editable)=>{
+   const correct=el('select');
+   const empty=el('option','Lösung wählen');empty.value='';correct.append(empty);correct.required=true;
+   row.choices=options.map((name,i)=>{
+    const option=el('option',editable?'Option '+(i+1):name);option.value=String(i);correct.append(option);
+    if(!editable)return name;
+    const field=input('input','text',500);field.required=true;field.placeholder=name;
+    field.oninput=()=>{option.textContent=field.value.trim()||'Option '+(i+1);};
+    return field;
+   });
+   row.correct=correct;
+   optionsArea.replaceChildren(...(editable?row.choices.map((choice,i)=>label('Option '+(i+1),choice)):[]),label('Richtige Antwort',correct));
+  };
+  const kind=el('select');
+  if(spec.formats && (!saved||saved.choices)){
+   for(const [value,name] of [['rf','Richtig / Falsch'],['abc','Auswahl A / B / C']]){
+    const option=el('option',name);option.value=value;kind.append(option);
+   }
+   kind.onchange=()=>kind.value==='rf'?configure(['Richtig','Falsch'],false):configure(['A','B','C'],true);
+   if(saved?.choices?.length===3)kind.value='abc';
+   kind.onchange();
+  } else if(spec.options && (!saved||saved.choices))configure(spec.options,spec.editable);
+  if(saved?.choices && row.correct){
+   for(const [index,choice] of row.choices.entries()){
+    if(typeof choice!=='string'){
+     choice.value=saved.choices[index]||'';
+     choice.oninput();
+    }
+   }
+   row.correct.value=String(saved.correct);
+  }
+  group.append(el('legend','Frage '+(rows.length+1)),label(spec.prompt,prompt));
+  if(spec.formats && (!saved||saved.choices))group.append(label('Fragetyp',kind));
+  group.append(optionsArea,label(spec.solution||(row.correct?'Erklärung (optional)':'Musterlösung (optional)'),solution));
+  group.append(button('Frage entfernen',()=>{
+   rows.splice(rows.indexOf(row),1);
+   group.remove();
+   if(!rows.length)question();
+   [...list.children].forEach((field,index)=>field.firstElementChild.textContent='Frage '+(index+1));
+  }));
+  list.append(group);rows.push(row);if(focus)prompt.focus();
+ }
+ let selection={page:section.value,part:part.value};
+ function resetForm(){
+  contextLabel.textContent=forms[section.value][Number(part.value)-1].context+' (optional)';
+  rows.length=0;list.replaceChildren();question();
+  selection={page:section.value,part:part.value};
+ }
+ function changePart(changedSection){
+  const hasQuestions=rows.some(row=>row.prompt.value.trim() || row.solution.value.trim() ||
+    row.choices.some(choice=>typeof choice!=='string'&&choice.value.trim()));
+  if(hasQuestions && !confirm('Beim Wechsel werden die eingegebenen Fragen zurückgesetzt. Teil wechseln?')){
+   section.value=selection.page;
+   updateParts();part.value=selection.part;return;
+  }
+  if(changedSection)updateParts();
+  resetForm();
+ }
+ section.onchange=()=>changePart(true);
+ part.onchange=()=>changePart(false);
+ resetForm();
+ if(existing?.questions.length){
+  rows.length=0;list.replaceChildren();existing.questions.forEach(saved=>question(false,saved));
+ }
+ const actions=el('div');actions.className='actions';
+ actions.append(button('Weitere Frage',()=>{if(rows.length<50)question(true);}),button(existing?'Änderungen speichern':'Übung veröffentlichen'));
+ if(back)actions.append(button('Zur Themenliste',back));
+ form.append(label('Bereich',section),label('Teil',part),label('Thema',theme),contextField,list,actions);
+ form.onsubmit=event=>{event.preventDefault();submit(form,async()=>{
+  const exercise=await api(existing?'admin/theme-edit':'admin/exercises',{id:existing?.id,page:section.value,part:Number(part.value),title:theme.value,context:context.value,
+   questions:rows.map(row=>({prompt:row.prompt.value,solution:row.solution.value,
+    ...(row.correct?{choices:row.choices.map(choice=>typeof choice==='string'?choice:choice.value),correct:Number(row.correct.value)}:{})
+   }))});
+  if(existing){back();message('Änderungen gespeichert.');}
+  else{
+   theme.value=context.value='';resetForm();
+   message('Veröffentlicht: '+names[exercise.page]+' · Teil '+exercise.part+' · '+exercise.title);
+  }
+ });};
+ target.replaceChildren(el('h2',existing?'Thema bearbeiten':'Thema und Fragen hinzufügen'),form);
+}
+const stateNames={active:'Aktiv',inactive:'Inaktiv',archived:'Archiviert',deleted:'Papierkorb'};
+function addOption(select,value,text){
+ const option=el('option',text);option.value=value;select.append(option);
+}
+const fieldNames={
+ title:'Titel im Inhalt',text:'Text',de:'Deutsch',ar:'Arabisch',intro:'Einleitung oder Übersetzung',topic:'Thema',topics:'Themen',
+ questions:'Fragen',items:'Aufgaben',options:'Antwortoptionen',opts:'Antwortoptionen',o:'Antwortoptionen',
+ q:'Frage oder Aussage',qa:'Frage auf Arabisch',correct:'Richtige Antwort',c:'Richtige Option (0 = erste Option)',
+ sol:'Lösung',explanation:'Erklärung',ads:'Anzeigen',who:'Person',topicId:'Themenkennung',
+ sit:'Ausgangssituation',points:'Leitpunkte',label:'Bezeichnung',hint:'Hinweis',lines:'Redemittel',
+ arabic:'Arabische Übersetzung',german:'Deutscher Ausdruck',synonym:'Synonym',ex:'Beispielsatz',
+ sum:'Zusammenfassung',dialog:'Dialog',dtitle:'Dialogtitel',blocks:'Abschnitte',sections:'Prüfungsteile',
+ opinion:'Meinung',to:'Empfänger',name:'Name',age:'Alter',a:'Antwort',u:'Hinweis zur Lösung',x:'Hinweis',
+ pts:'Aussagen',cards:'Lernkarten'
+};
+const structural=new Set(['id','type','cat','questionIndices','part','number','n','t']);
+function fieldEditor(value,name,path,rootPath){
+ if(value && typeof value==='object'){
+  const pane=el('fieldset');
+  pane.append(el('legend',name));
+  const isArray=Array.isArray(value);
+  const fields=Object.entries(value).map(([key,child])=>{
+   let caption=fieldNames[key]||key;
+   if(isArray){
+    if(path.length===0 && rootPath[0]==='listening' && rootPath[2]==='t1'){
+     caption=['Aussage','Richtig (R) oder falsch (F)','Musterantwort','Übersetzung','Hinweis','Zusatzfrage','Zusatzfrage auf Arabisch','Antwortoptionen','Erklärung'][key]||'Zusatzangabe '+(Number(key)+1);
+    } else if(path.join('.')==='7' && rootPath[2]==='t1'){
+     caption='Antwortoption '+(Number(key)+1);
+    } else if(path[0]==='7' && path.length===2 && rootPath[2]==='t1'){
+     caption=['Antwort auf Deutsch','Antwort auf Arabisch','Richtig (1) oder falsch (0)'][key]||caption;
+    } else if(path[0]==='items' && path.length===2 && rootPath[2]==='t3'){
+     caption=['Aussage','Richtig (R) oder falsch (F)','Übersetzung','Erklärung'][key]||caption;
+    } else caption=(name==='Fragen'||name==='Aufgaben'?'Frage ':'Eintrag ')+(Number(key)+1);
+   }
+   const field=fieldEditor(child,caption,[...path,key],rootPath);
+   pane.append(field.node);
+   return [key,field.read];
+  });
+  return {node:pane,read:()=>isArray?fields.map(([,read])=>read()):Object.fromEntries(fields.map(([key,read])=>[key,read()]))};
+ }
+ const key=path.at(-1);
+ if(value===null || path.some(segment=>structural.has(segment))) {
+  return {node:el('small',name+' · '+(value??'—')),read:()=>value};
+ }
+ const control=typeof value==='boolean'?input('input','checkbox'):
+  typeof value==='number'?input('input','number'):input('textarea',null,30000);
+ if(typeof value==='boolean')control.checked=value;
+ else control.value=value;
+ if(typeof value==='number'){control.required=true;control.step=Number.isInteger(value)?'1':'any';}
+ if(typeof value==='string')control.rows=value.length>120?4:2;
+ return {node:label(name,control),read:()=>typeof value==='boolean'?control.checked:typeof value==='number'?Number(control.value):control.value};
+}
+function detailsEditor(item,target,back){
+ const form=el('form');
+ const title=input('input','text',1000);title.value=item.title;title.required=true;
+ const fields=item.details.map((detail,index)=>{
+  const caption=item.details.length>1 && index>0?'Musterantwort':'Übungsinhalt';
+  return fieldEditor(detail.value,caption,[],detail.path);
+ });
+ const actions=el('div');actions.className='actions';
+ actions.append(button('Änderungen speichern'),button('Zur Themenliste',back));
+ form.append(label('Angezeigter Titel',title),...fields.map(field=>field.node),actions);
+ form.onsubmit=event=>{event.preventDefault();submit(form,async()=>{
+  await api('admin/theme-edit',{id:item.id,title:title.value,details:fields.map(field=>field.read())});
+  back();message('Details gespeichert.');
+ });};
+ target.replaceChildren(el('h2','Thema bearbeiten'),form);
+}
+async function editTheme(id,parts,target,back){
+ try{
+  const item=await api('admin/theme-details',{id});
+  if(item.custom){editor(parts,target,item,back);return;}
+  detailsEditor(item,target,back);
+ }catch(error){message(error.message,true);}
+}
+async function manager(target,parts){
+ const shell=el('section');shell.className='manager';
+ const filters=el('div');filters.className='filter-bar';
+ const search=input('input','search',150);search.placeholder='Thema suchen';search.setAttribute('aria-label','Thema suchen');
+ const section=el('select');section.setAttribute('aria-label','Bereich');addOption(section,'','Alle Bereiche');
+ for(const [key,name] of Object.entries(names))addOption(section,key,name);
+ addOption(section,'prüfung','Probeprüfung');
+ const state=el('select');state.setAttribute('aria-label','Status');addOption(state,'','Alle Status');
+ for(const [key,name] of Object.entries(stateNames))addOption(state,key,name);
+ filters.append(search,section,state);
+ const summary=el('p');summary.className='admin-summary';summary.setAttribute('aria-live','polite');
+ const list=el('div');list.className='theme-list';
+ const pages=el('div');pages.className='pagination';
+ shell.append(el('h2','Themen verwalten'),filters,summary,list,pages);
+ target.replaceChildren(shell);
+ summary.textContent='Themen werden geladen …';
+ let rows;
+ try{rows=await api('admin/themes');}
+ catch(error){summary.textContent=error.message;return;}
+ let page=0;
+ const pageSize=24;
+ function update(){
+  const query=search.value.trim().toLocaleLowerCase();
+  const matches=rows.filter(row=>
+   (state.value?row.status===state.value:row.status!=='deleted') &&
+   (!section.value||row.page===section.value) &&
+   (row.title+' '+(row.category||'')).toLocaleLowerCase().includes(query));
+  const total=Math.max(1,Math.ceil(matches.length/pageSize));
+  page=Math.min(page,total-1);
+  summary.textContent=matches.length+' Themen';
+  list.replaceChildren(...matches.slice(page*pageSize,(page+1)*pageSize).map(row=>{
+   const entry=el('article');entry.className='theme-row';
+   const copy=el('div');
+   copy.append(el('strong',row.title),el('small',(names[row.page]||'Probeprüfung')+' · '+(row.category||(row.part?'Teil '+row.part:'Eigene Übung'))));
+   if(row.status==='active'){
+    const open=el('a','Im Lernstudio öffnen');
+    open.href='/?'+new URLSearchParams({section:row.page,topic:row.id});
+    copy.append(open);
+   }
+   const change=el('select');change.setAttribute('aria-label','Status für '+row.title);
+   for(const [key,caption] of Object.entries(stateNames))addOption(change,key,key==='deleted'?'Löschen · in den Papierkorb':caption);
+   change.value=row.status;
+   change.onchange=async()=>{
+    const next=change.value;
+    change.disabled=true;
+    try{
+     await api('admin/theme-status',{id:row.id,status:next});
+     row.status=next;update();message('Status gespeichert: '+stateNames[next]+'.');
+    }catch(error){change.value=row.status;change.disabled=false;message(error.message,true);}
+   };
+   const controls=el('div');controls.className='theme-actions';
+   controls.append(change,button('Bearbeiten',()=>editTheme(row.id,parts,target,()=>{
+    target.replaceChildren(shell);
+    api('admin/themes').then(updated=>{rows=updated;update();}).catch(error=>message(error.message,true));
+   })));
+   entry.append(copy,controls);
+   return entry;
+  }));
+  if(!matches.length)list.append(el('p','Keine Themen gefunden.'));
+  const previous=button('Zurück',()=>{page--;update();});
+  const next=button('Weiter',()=>{page++;update();});
+  previous.disabled=page===0;next.disabled=page+1>=total;
+  pages.replaceChildren(previous,el('span',(page+1)+' / '+total),next);
+ }
+ search.oninput=section.onchange=state.onchange=()=>{page=0;update();};
+ update();
+}
+function dashboard(parts){
+ const navigation=el('nav');navigation.className='admin-navigation';
+ const target=el('div');
+ const manage=button('Themen verwalten',()=>open('manage'));
+ const add=button('Thema hinzufügen',()=>open('add'));
+ const logout=button('Abmelden',async()=>{try{await api('admin/logout',{});message('');auth({configured:true,parts});}catch(error){message(error.message,true);}});
+ function open(tab){
+  manage.setAttribute('aria-pressed',String(tab==='manage'));
+  add.setAttribute('aria-pressed',String(tab==='add'));
+  message('');
+  if(tab==='manage')manager(target,parts);else editor(parts,target);
+ }
+ navigation.append(manage,add,logout);
+ view.replaceChildren(navigation,target);
+ open('manage');
+}
+auth({parts:partCounts});
+</script></body></html>
