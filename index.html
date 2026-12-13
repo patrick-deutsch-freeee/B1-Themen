@@ -1,0 +1,821 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta name="studio-mode" content="static">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Deutsch B1 · Lernstudio</title>
+<style>
+:root{--accent:#15B4F5;--brand:#123354;--selected:#B9EDFF;--nav:linear-gradient(120deg,#123354,#143D62,#0D3657);--digital:linear-gradient(135deg,#1B5279,#123354,#102A47);--page:#F5FAFD;--card:#FFFFFF;--text:#172131;--muted:#526476;--border:#DBE4EC;color-scheme:light}
+:root[data-dark]{--nav:linear-gradient(120deg,#1D4972,#123354,#163D61);--page:var(--nav);--card:#102E4A;--text:#F4F7FD;--muted:#C1DBF0;--border:#426585;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;min-height:100dvh;display:grid;place-items:center;background:var(--page);color:var(--text);font:16px/1.5 system-ui,sans-serif;isolation:isolate}.halo{position:fixed;z-index:-1;inset:0;pointer-events:none;overflow:hidden}.halo:before,.halo:after{content:"";position:absolute;width:min(68vw,690px);height:290px;border-radius:50%;left:50%;translate:-50% 0;filter:blur(78px)}.halo:before{top:4%;background:#15B4F5;opacity:.31}.halo:after{bottom:4%;background:#B9EDFF;opacity:.46}[data-dark] .halo:after{opacity:.15}button{font:inherit;cursor:pointer}button:focus-visible,h1:focus-visible{outline:3px solid var(--accent);outline-offset:4px}.studio{width:min(760px,100% - 32px);text-align:center;padding:30px 0}.top{display:inline-flex;align-items:center;gap:15px;background:var(--nav);color:#F4F7FD;border-radius:99px;padding:5px 6px 5px 13px;box-shadow:0 10px 24px #12335426}.top button{border:0;color:inherit;background:transparent}.home{padding:2px 4px;font-size:14px;font-weight:750}.top .mode{width:32px;height:32px;background:#ffffff21;border-radius:50%;font-size:18px;line-height:1}.intro{margin:21px auto 22px}h1{font-family:Georgia,serif;font-size:clamp(2.6rem,8vw,5.4rem);line-height:1;letter-spacing:-.06em;margin:0;font-weight:500}.intro p{color:var(--muted);margin:10px auto 0}.board{border-radius:27px;padding:13px;background:color-mix(in srgb,var(--card) 54%,transparent);backdrop-filter:blur(22px);border:1px solid color-mix(in srgb,var(--card) 70%,var(--border));box-shadow:0 18px 55px #12335418}.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}.tiles[data-detail]{grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}.tile{min-width:0;min-height:124px;background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:17px;display:grid;justify-items:center;align-content:center;gap:9px;padding:11px 6px;transition:transform .16s,border-color .16s}.tile:hover{transform:translateY(-3px);border-color:var(--accent)}.tile strong{font-size:1rem}.icon{display:grid;place-items:center;width:48px;height:48px;border-radius:15px;background:#E0F6FF;color:#123354}.icon svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}.secondary{display:flex;justify-content:center;gap:4px;width:max-content;max-width:100%;margin:12px auto 0;border-radius:14px;padding:4px;background:var(--digital);color:#F4F7FD}.secondary button{border:0;border-radius:10px;background:transparent;color:inherit;padding:6px 12px;font-size:14px}.secondary button:hover,.secondary button[aria-current]{background:var(--selected);color:var(--brand)}.preview:empty{display:none}.preview{padding:13px;margin-top:11px;border:1px solid var(--border);background:var(--card);border-radius:14px;color:var(--muted)}.preview strong{display:block;color:var(--text)}.back{margin-top:12px;padding:5px 10px;border:0;background:transparent;color:var(--muted);text-decoration:underline}.back[hidden]{display:none}@media(max-width:540px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.tile{min-height:100px}}
+
+.studio{width:min(860px,100% - 32px)}
+.intro{margin:27px auto 27px}.intro p{font-size:1.05rem}
+h1{font-size:clamp(2.8rem,8vw,5.9rem)}
+.board{padding:16px;border-radius:30px;box-shadow:0 1px 1px #12335408,0 24px 65px #12335419}
+.tiles{gap:10px}
+.tile{min-height:157px;align-content:center;gap:9px;padding:14px 10px}
+.tile small{color:var(--muted);font-size:13px;line-height:1.2}
+.icon{width:50px;height:50px;border-radius:17px;box-shadow:inset 0 1px 0 #fff8}
+.tile:nth-child(2) .icon{background:#CEEFFF}
+.tile:nth-child(3) .icon{background:#E6ECFF}
+.tile:nth-child(4) .icon{background:#DDF5F9}
+.secondary{margin-top:14px;border-radius:999px}
+.secondary button{border-radius:999px;padding-inline:15px}
+.preview p{margin:6px 0 0}.preview{text-align:left;padding:16px 18px}
+@media(max-width:540px){.tile{min-height:122px}.board{padding:10px}.intro{margin-block:22px}}
+@media(prefers-reduced-motion:reduce){.tile{transition:none}}
+.studio:has(.preview:not(:empty)){align-self:start}
+.preview{color:var(--text);padding:clamp(12px,3vw,24px);overflow-wrap:anywhere}
+.preview h2,.preview h3{margin:0 0 10px;line-height:1.2}
+.preview h4{margin:12px 0 5px}.preview p{white-space:pre-wrap;color:var(--text);margin:8px 0 12px}.preview p.muted,.muted{color:var(--muted)}
+.preview input[type=search],.preview textarea{font:inherit;width:100%;color:var(--text);background:var(--card);border:1px solid var(--border);border-radius:10px;padding:10px}
+.preview textarea{min-height:180px;resize:vertical}
+.preview nav,.actions{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}.preview .action{min-height:42px;border-radius:9px;padding:7px 11px;background:var(--digital);color:#fff;border:0}.preview .action[aria-pressed=true]{background:var(--selected);color:var(--brand)}
+.list{display:grid;gap:6px;margin-top:8px}.list button{background:var(--card);color:var(--text);border:1px solid var(--border);padding:8px 12px;border-radius:9px;text-align:left;min-height:42px}.list button:hover{border-color:var(--accent)}
+.preview article{border:1px solid var(--border);border-radius:12px;padding:14px;margin:10px 0}.preview fieldset{border:1px solid var(--border);border-radius:10px;min-width:0;margin:12px 0;padding:10px}.preview legend{font-weight:660;padding:0 5px}.preview label{display:flex;gap:8px;align-items:baseline;margin:5px 0}.preview input[type=radio]{flex:none;accent-color:var(--accent)}
+.preview details{margin:9px 0;border:1px solid var(--border);border-radius:10px;padding:8px 11px}.preview summary{cursor:pointer;font-weight:660}.feedback{font-weight:700}.preview [role=status]{margin-block:10px}.preview ul{margin:6px 0 12px}.preview [lang=ar]{text-align:right}
+.preview .lesson-nav{display:inline-flex;align-items:center;gap:8px;margin:0 0 12px 8px;vertical-align:middle}.lesson-nav span{font-size:14px;font-variant-numeric:tabular-nums}.secondary{width:fit-content;flex-wrap:wrap}.secondary button{white-space:nowrap}
+.catalog-controls{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}.catalog-controls input[type=search]{flex:1 1 160px;width:auto}.catalog-controls select{font:inherit;color:var(--text);background:var(--card);border:1px solid var(--border);border-radius:10px;min-width:0;max-width:100%;padding:8px;flex:1 1 200px}.catalog-group+.catalog-group{margin-top:18px}.catalog-group h3{display:flex;align-items:baseline;gap:8px;padding:8px 0 1px}.catalog-count{font-size:.82rem;color:var(--muted);font-weight:600}.catalog-results .list{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+:root{--correct-text:#126137;--correct-bg:#E3F7EB;--correct-border:#A7D9B8;--incorrect-text:#9D252B;--incorrect-bg:#FCE9E9;--incorrect-border:#E9AFB2}
+:root[data-dark]{--correct-text:#AAEAC0;--correct-bg:#123F35;--correct-border:#417D63;--incorrect-text:#FFD0D2;--incorrect-bg:#532D3A;--incorrect-border:#A76874}
+.preview fieldset label{border:1px solid transparent;border-radius:8px;padding:5px 8px}.preview label[data-answer=correct]{color:var(--correct-text);background:var(--correct-bg);border-color:var(--correct-border);font-weight:700}.preview label[data-answer=incorrect]{color:var(--incorrect-text);background:var(--incorrect-bg);border-color:var(--incorrect-border);font-weight:700}
+.studio:has(.reading-layout){width:min(1120px,100% - 30px)}
+.preview .reading-block{padding:12px}.preview .reading-block>h3{margin:0 0 8px;font-size:1rem}
+.reading-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:9px}.reading-layout-single{grid-template-columns:minmax(0,1fr)}
+.reading-pane{min-width:0;max-height:clamp(270px,51dvh,620px);overflow:auto;scrollbar-gutter:stable;border:1px solid var(--border);border-radius:10px;padding:0 10px 8px;background:var(--card)}
+.preview .reading-pane>h4{position:sticky;top:0;z-index:1;background:var(--card);margin:0;padding:9px 0 6px;border-bottom:1px solid var(--border)}
+.reading-actions{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-top:8px}.reading-actions .action:disabled{opacity:.52;cursor:default}.reading-actions .feedback{margin:0}.reading-jumps{display:none}
+@media(max-width:700px){.reading-layout{grid-template-columns:minmax(0,1fr)}.reading-pane{max-height:42dvh}.reading-jumps{display:flex;gap:6px;margin-bottom:8px}}
+.choices{display:grid;gap:6px;margin-top:3px}.choices-pair{grid-template-columns:repeat(2,minmax(0,1fr))}
+.preview .choices label{display:flex;align-items:center;min-height:44px;margin:0;border:1px solid var(--border);cursor:pointer}.preview .choices label:has(input:checked):not([data-answer]){border-color:var(--accent);background:color-mix(in srgb,var(--accent) 13%,var(--card));font-weight:650}.preview .choices label:focus-within{outline:2px solid var(--accent);outline-offset:1px}.preview .choices input{margin:0}
+.preview .choices label[data-answer=correct]{border-color:var(--correct-border)}.preview .choices label[data-answer=incorrect]{border-color:var(--incorrect-border)}
+.preview .exercise-result{display:block}.preview .exercise-score{text-align:center;font-size:clamp(1.05rem,3vw,1.35rem);padding:12px;border:1px solid var(--border);border-radius:12px;background:color-mix(in srgb,var(--accent) 11%,var(--card))}
+.exercise-actions{display:flex;justify-content:center;align-items:center;gap:8px;flex-wrap:wrap;margin-top:10px}.exercise-progression{display:flex;align-items:center;gap:8px}.exercise-position{color:var(--muted);font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}.preview .action-secondary{background:var(--card);border:1px solid var(--border);color:var(--text)}
+.dashboard-topics{margin:22px 0 0;text-align:left}
+.dashboard-topics h2{margin:0 0 8px;font-size:1.1rem}
+.dashboard-topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.dashboard-topic{display:grid;align-content:start;gap:4px;text-align:left;background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:13px;padding:11px 12px;min-width:0;overflow-wrap:anywhere}
+.dashboard-topic:hover{border-color:var(--accent)}.dashboard-topic span{font-size:.88rem;color:var(--muted)}.dashboard-topic small{font-weight:700}
+@media(max-width:680px){.dashboard-topic-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:400px){.dashboard-topic-grid{grid-template-columns:minmax(0,1fr)}}
+.author-editor{background:var(--card);border:1px solid var(--border);border-radius:15px;padding:12px 14px;margin-bottom:15px}
+.author-editor summary{font-weight:750;cursor:pointer}.author-form{display:grid;gap:10px;margin-top:12px}
+.author-field{display:grid;gap:4px;font-size:.95rem;color:var(--text)}.author-field>span{font-weight:650}
+.author-field input,.author-field select,.author-field textarea{font:inherit;color:var(--text);background:var(--card);border:1px solid var(--border);border-radius:9px;padding:8px;width:100%;min-width:0}
+.author-field textarea{resize:vertical}.author-questions{display:grid;gap:8px}.author-questions fieldset{display:grid;gap:8px;min-width:0;margin:0;border:1px solid var(--border);border-radius:10px;padding:8px 11px 11px}
+.author-questions legend{padding:0 5px;font-weight:700}.author-form .actions{margin:0}.author-form .action-secondary{background:var(--card);color:var(--text);border:1px solid var(--border)}
+.author-status:empty{display:none}.author-status p{margin:0 0 5px}
+.admin-link{display:inline-block;color:var(--muted);margin-bottom:9px;font-size:.88rem}
+
+</style>
+</head>
+<body>
+<div class="halo" aria-hidden="true"></div>
+<main class="studio">
+<header class="top"><button class="home" id="home">Deutsch · B1</button><button class="mode" id="mode" type="button" aria-label="Dunkler Modus" aria-pressed="false">☾</button></header>
+<header class="intro"><h1 id="title" tabindex="-1"></h1><p id="description"></p></header>
+<section class="board" aria-label="Training">
+<div class="tiles" id="tiles"></div>
+<nav class="secondary" id="secondary" aria-label="Weitere Lernbereiche"></nav>
+<section class="preview" id="preview" aria-label="Lerninhalte"></section>
+</section>
+<section class="dashboard-topics" id="dashboard-topics" aria-labelledby="topics-heading" hidden></section>
+<button class="back" id="back" hidden>Zum Lernstudio</button>
+</main>
+
+<script>
+(async()=>{
+
+const sections={
+ home:{title:'Dein Lernstudio',description:'Wähle einen Bereich für dein B1 Training.'},
+ lesen:{title:'Lesen',icon:'<path d="M12 6C8 3 4 4 3 5v14c3-2 6-2 9 0 3-2 6-2 9 0V5c-1-1-5-2-9 1zm0 0v13"/>',items:['Richtig oder falsch','Multiple Choice','Anzeigen zuordnen']},
+ hören:{title:'Hören',icon:'<path d="M3 13v-2a9 9 0 0 1 18 0v2M3 13h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zm18 0h-3a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2z"/>',items:['Durchsagen','Hörtexte','Dialoge']},
+ schreiben:{title:'Schreiben',icon:'<path d="m5 16-1 4 4-1L20 7l-3-3zM14 7l3 3M12 20h8"/>',items:['Persönliche Nachricht','Meinung schreiben','Formelle Nachricht']},
+ sprechen:{title:'Sprechen',icon:'<path d="M20 11a8 8 0 0 1-8 8H4l2-4a8 8 0 1 1 14-4zM9 11h.01M12 11h.01M15 11h.01"/>',items:['Gemeinsam planen','Thema präsentieren']},
+ wortschatz:{title:'Wortschatz',items:['Arbeit','Wohnen','Reisen']},
+ prüfung:{title:'Probeprüfung',items:['Lesen · Prüfung 1','Prüfungsablauf']}
+};
+
+const staticCourse = document.querySelector('meta[name="studio-mode"]')?.content === 'static';
+const data = JSON.parse(document.getElementById('course-data')?.textContent || '{}');
+const training = ['lesen', 'hören', 'schreiben', 'sprechen'];
+const secondary = ['wortschatz', 'prüfung'];
+const captions = {lesen:'Texte verstehen', hören:'Dialoge und Ansagen', schreiben:'Texte verfassen', sprechen:'Gespräche üben'};
+const id = name => document.getElementById(name);
+const preview = id('preview');
+const trueFalse = [['R','Richtig'],['F','Falsch']];
+let timer;
+let questionId = 0;
+let currentPage = 'home';
+let resumeRequest;
+
+function element(tag, text, className) {
+  const node = document.createElement(tag);
+  if (text !== undefined && text !== null) node.textContent = String(text).replace(/ÖSD/gi,'').trim();
+  if (className) node.className = className;
+  return node;
+}
+function button(label, action, className = 'action') {
+  const node = element('button', label, className);
+  node.type = 'button';
+  node.onclick = action;
+  return node;
+}
+function paragraph(text, arabic = false) {
+  const node = element('p', text);
+  node.dir = 'auto';
+  if (arabic) node.lang = 'ar';
+  return node;
+}
+function list(items) {
+  const node = element('ul');
+  node.append(...items.map(item => element('li',item)));
+  return node;
+}
+function details(label, ...nodes) {
+  const node = element('details');
+  node.append(element('summary', label), ...nodes);
+  return node;
+}
+function setView(...nodes) {
+  preview.replaceChildren(...nodes);
+}
+function focusHeading() {
+  const heading = preview.querySelector('h2');
+  if (heading) {
+    heading.tabIndex = -1;
+    heading.focus();
+  }
+}
+function openItem(title, back, ...nodes) {
+  setView(button('Zur Übersicht', back), element('h2', title), ...nodes);
+  focusHeading();
+}
+function exerciseProgress(page, group, itemIndex, item) {
+  if (!item.track || !['lesen','hören'].includes(page)) return null;
+  const key = 'b1-studio-progress-v1:'+page+':'+group+':'+itemIndex;
+  return {
+    read() {
+      try {
+        const saved = JSON.parse(getPreference(key));
+        if (saved?.title === item.title) return saved;
+      } catch {}
+      return {};
+    },
+    save(changes) {
+      return savePreference(key,JSON.stringify({...this.read(),...changes,title:item.title}));
+    }
+  };
+}
+function progressLabel(saved) {
+  if (saved.result) return saved.result.right+' / '+saved.result.total+' richtig';
+  const answered = saved.choices?.filter(choice=>choice !== null).length || 0;
+  if (saved.best) {
+    return 'Beste Runde: '+saved.best.right+' / '+saved.best.total+(answered?' · '+answered+' beantwortet':'');
+  }
+  return answered ? answered+' beantwortet' : '';
+}
+let publishedExercises = [];
+let hiddenTopics = new Set();
+let topicTitles = {};
+const authoredKey = 'b1-studio-authored-v1';
+function authoredExercises() {
+  try {
+    const saved = JSON.parse(getPreference(authoredKey));
+    return Array.isArray(saved) ? saved : [];
+  } catch {
+    return [];
+  }
+}
+function customCatalog(page) {
+  return [...authoredExercises(),...publishedExercises].filter(exercise=>exercise.page===page).map(exercise=>({
+    title:exercise.title,custom:true,part:exercise.part,exerciseId:exercise.id,
+    open(back,navigation) {
+      const answers = [];
+      const prompts = exercise.questions.map(({prompt,solution,choices,correct},index)=>{
+        if (choices) return field({text:prompt,options:keyedOptions(choices),correct,explanation:solution},answers);
+        const card = element('article');
+        const reply = element('textarea');
+        reply.setAttribute('aria-label','Antwort zu Frage '+(index+1));
+        const key = 'b1-studio-authored-reply:'+exercise.id+':'+index;
+        reply.value = getPreference(key) || '';
+        reply.placeholder = 'Deine Antwort';
+        reply.oninput = ()=>savePreference(key,reply.value);
+        card.append(element('h3',prompt),reply);
+        if (solution) card.append(details('Musterlösung',paragraph(solution)));
+        return card;
+      });
+      const content = element('div');
+      content.append(...prompts);
+      if (answers.length) {
+        if (exercise.page === 'hören') answers.forEach(answer=>revealAnswer(answer,true));
+        else content.append(trainingControls(content,answers,navigation));
+      }
+      openItem(exercise.title,back,...(exercise.context?[paragraph(exercise.context)]:[]),content);
+    }
+  }));
+}
+function catalog(title, groups, filter = '', query = '') {
+  const resume = resumeRequest;
+  resumeRequest = undefined;
+  const baseGroupCount = groups.length;
+  const custom = customCatalog(currentPage);
+  const local = custom.filter(item=>!item.part);
+  if (local.length) groups = [...groups,{label:'Eigene Übungen',items:local}];
+  const additions = new Map();
+  for (const item of custom.filter(entry=>entry.part)) {
+    if (!additions.has(item.part)) additions.set(item.part,[]);
+    additions.get(item.part).push(item);
+  }
+  groups = [...groups,...[...additions].map(([part,items])=>({label:'Teil '+part+' · Eigene Übungen',items}))];
+  const topicId = (group,index)=>group<baseGroupCount ? currentPage+':'+group+':'+index : groups[group].items[index].exerciseId;
+  const displayTitle = (group,index,item)=>topicTitles[topicId(group,index)] || item.title;
+  const isVisible = (group,index)=>!hiddenTopics.has(topicId(group,index));
+  const controls = element('div',null,'catalog-controls');
+  const search = element('input');
+  search.type = 'search';
+  search.value = query;
+  search.placeholder = 'Übung suchen';
+  search.setAttribute('aria-label',search.placeholder);
+  controls.append(search);
+  const category = element('select');
+  category.setAttribute('aria-label','Übungstyp');
+  category.append(element('option','Alle Übungstypen'));
+  category.firstElementChild.value = '';
+  groups.forEach((group,i)=>{
+    const option = element('option',group.label);
+    option.value = String(i);
+    category.append(option);
+  });
+  category.value = filter;
+  if (groups.length > 1) controls.append(category);
+  const results = element('div',null,'catalog-results');
+  function update() {
+    const needle = search.value.trim().toLocaleLowerCase();
+    const visible = [];
+    groups.forEach((group,groupIndex)=>{
+      if (category.value !== '' && Number(category.value) !== groupIndex) return;
+      const matching = group.items.flatMap((item,index)=>
+        isVisible(groupIndex,index) && (group.label+' '+displayTitle(groupIndex,index,item)).toLocaleLowerCase().includes(needle) ? [{item,index}] : []);
+      if (!matching.length) return;
+      const section = element('section',null,'catalog-group');
+      const heading = element('h3',group.label);
+      heading.append(element('span',matching.length,'catalog-count'));
+      const items = element('div',null,'list');
+      items.append(...matching.map(({item,index})=>{
+        const entry = button(displayTitle(groupIndex,index,item),()=>openEntry(groupIndex,index),'');
+        const progress = exerciseProgress(currentPage,groupIndex,index,item);
+        const label = progress && progressLabel(progress.read());
+        if (label) entry.append(element('small',' · '+label,'muted'));
+        return entry;
+      }));
+      section.append(heading,items);
+      visible.push(section);
+    });
+    results.replaceChildren(...visible);
+    if (!visible.length) results.append(paragraph('Keine Treffer.'));
+  }
+  function openEntry(groupIndex,index) {
+    const group = groups[groupIndex];
+    const item = group.items[index];
+    if (!item || !isVisible(groupIndex,index)) return;
+    const visibleIndices = group.items.flatMap((_,i)=>isVisible(groupIndex,i)?[i]:[]);
+    const position = visibleIndices.indexOf(index);
+    if (currentPage !== 'prüfung') {
+      savePreference('b1-studio-last',JSON.stringify({page:currentPage,group:groupIndex,item:index,title:displayTitle(groupIndex,index,item),topic:topicId(groupIndex,index)}));
+    }
+    const navigation = {
+      position:(position+1)+' / '+visibleIndices.length,
+      progress:exerciseProgress(currentPage,groupIndex,index,item),
+      repeat:()=>{
+        navigation.progress?.save({choices:[],result:null});
+        openEntry(groupIndex,index);
+      },
+      next:position+1<visibleIndices.length ? ()=>openEntry(groupIndex,visibleIndices[position+1]) : null,
+      back:()=>{
+        catalog(title,groups,category.value,search.value);
+        focusHeading();
+      },
+      section:title
+    };
+    item.open(navigation.back,navigation);
+    if (topicTitles[topicId(groupIndex,index)]) {
+      const label = displayTitle(groupIndex,index,item);
+      const heading = preview.querySelector('h2');
+      if (heading) heading.textContent = label;
+      for (const subheading of preview.querySelectorAll('h3')) {
+        if (subheading.textContent === item.title) subheading.textContent = label;
+      }
+    }
+    if (item.custom || !['lesen','hören','prüfung'].includes(currentPage)) {
+      preview.append(exerciseActions(navigation));
+    }
+  }
+  search.oninput = update;
+  category.onchange = update;
+  update();
+  setView(element('h2',title),controls,results);
+  if (resume?.topic) {
+    for (const [groupIndex,group] of groups.entries()) {
+      const index = group.items.findIndex((_,i)=>topicId(groupIndex,i)===resume.topic);
+      if (index>=0) {openEntry(groupIndex,index);break;}
+    }
+  } else if (groups[resume?.group]?.items[resume.item]) openEntry(resume.group,resume.item);
+}
+function field(question, answers) {
+  const fieldset = element('fieldset');
+  fieldset.append(element('legend', question.text));
+  if (question.translation) fieldset.append(paragraph(question.translation,true));
+  const name = 'question-' + ++questionId;
+  const options = new Map(question.options || []);
+  if (options.has(String(question.correct))) {
+    const choices = element('div',null,options.size === 2 ? 'choices choices-pair' : 'choices');
+    for (const [value, text] of options) {
+      const label = element('label');
+      const input = element('input');
+      input.type = 'radio';
+      input.name = name;
+      input.value = value;
+      label.append(input, element('span', text));
+      choices.append(label);
+    }
+    fieldset.append(choices);
+    const answer = {fieldset, options, correct: String(question.correct), explanation: question.explanation};
+    answers.push(answer);
+  } else {
+    if (options.size) fieldset.append(list([...options.values()]));
+    if (question.explanation) fieldset.append(details('Hinweis oder Musterlösung',paragraph(question.explanation)));
+    else fieldset.append(element('p','Keine eindeutige Lösung in den Kursdaten.','muted'));
+  }
+  return fieldset;
+}
+function revealAnswer({fieldset,options,correct,explanation}, solved = false) {
+  const inputs = [...fieldset.querySelectorAll('input')];
+  const chosen = inputs.find(input=>input.checked);
+  for (const input of inputs) {
+    input.disabled = true;
+    if (input.value === correct) {
+      if (solved) input.checked = true;
+      input.parentElement.dataset.answer = 'correct';
+    } else if (input === chosen) input.parentElement.dataset.answer = 'incorrect';
+  }
+  fieldset.append(element('p','Lösung · '+(options.get(correct)||correct),'feedback'));
+  if (explanation) fieldset.append(details('Erklärung',paragraph(explanation)));
+  return chosen?.value === correct;
+}
+function grade(answers, passing, onResult) {
+  const right = answers.map(answer=>revealAnswer(answer)).filter(Boolean).length;
+  const percent = Math.round(100 * right / answers.length);
+  onResult?.({right,total:answers.length});
+  const text = right + ' von ' + answers.length + ' richtig · ' + percent + '%' +
+    (passing == null ? '' : (percent >= passing ? ' · Bestanden' : ' · Nicht bestanden'));
+  const status = element('p', text, 'feedback');
+  status.setAttribute('role','status');
+  return status;
+}
+function submitFor(answers, passing, beforeGrade, navigation) {
+  const submit = button('Antworten prüfen', () => {
+    if (beforeGrade) beforeGrade();
+    const status = grade(answers, passing);
+    const result = element('div',null,'exercise-result');
+    status.classList.add('exercise-score');
+    result.append(status,exerciseActions(navigation));
+    submit.replaceWith(result);
+    status.tabIndex = -1;
+    status.focus();
+  });
+  return submit;
+}
+function readingBlock(lesson, indices, answers) {
+  const block = element('article',null,'reading-block');
+  block.append(element('h3',lesson.title));
+  const layout = element('div',null,'reading-layout');
+  const passage = element('section',null,'reading-pane');
+  const questions = element('section',null,'reading-pane');
+  passage.setAttribute('aria-label','Lesetext');
+  questions.setAttribute('aria-label','Fragen');
+  passage.tabIndex = 0;
+  questions.tabIndex = 0;
+  const hasPassage = Boolean(lesson.text || lesson.topic || lesson.ads);
+  if (hasPassage) {
+    passage.append(element('h4',lesson.ads ? 'Anzeigen' : 'Lesetext'));
+    if (lesson.text) passage.append(paragraph(lesson.text));
+    if (lesson.topic) passage.append(paragraph(lesson.topic));
+    if (lesson.ads) passage.append(list(Object.entries(lesson.ads).map(([key,text])=>key+' · '+text)));
+    layout.append(passage);
+    const mobileNav = element('div',null,'reading-jumps');
+    mobileNav.append(button('Zum Text',()=>passage.focus()),button('Zu den Fragen',()=>questions.focus()));
+    block.append(mobileNav);
+  } else layout.classList.add('reading-layout-single');
+  questions.append(element('h4','Fragen'));
+  for (const i of indices) {
+    const q = lesson.questions[i];
+    const options = q.options ? Object.entries(q.options) :
+      lesson.type === 'RF' ? trueFalse :
+      lesson.type === 'JN' ? [['Ja','Ja'],['Nein','Nein']] :
+      [...Object.keys(lesson.ads || {}).map(key=>[key,key]),['0','Keine passende Anzeige']];
+    questions.append(field({text:(q.who ? q.who+' · ' : '')+q.q,options,correct:q.correct,explanation:q.explanation},answers));
+  }
+  layout.append(questions);
+  block.append(layout);
+  return block;
+}
+function exerciseActions(navigation) {
+  const actions = element('div',null,'exercise-actions');
+  actions.append(button('Wiederholen',navigation.repeat,'action action-secondary'));
+  const progression = element('div',null,'exercise-progression');
+  progression.append(element('span',navigation.position,'exercise-position'));
+  if (navigation.next) progression.append(button('Nächste',navigation.next));
+  actions.append(progression,button('Zurück zu '+navigation.section,navigation.back,'action action-secondary'));
+  return actions;
+}
+function trainingControls(container,answers,navigation) {
+  if (!answers.length) return exerciseActions(navigation);
+  const actions = element('div',null,'reading-actions');
+  const status = element('p',null,'feedback');
+  status.setAttribute('role','status');
+  const progress = navigation.progress;
+  const saved = progress?.read() || {};
+  const choices = ()=>answers.map(({fieldset})=>fieldset.querySelector('input:checked')?.value ?? null);
+  answers.forEach(({fieldset},index)=>{
+    for (const input of fieldset.querySelectorAll('input')) input.checked = input.value === saved.choices?.[index];
+  });
+  function update() {
+    const selected = choices();
+    const completed = selected.filter(choice=>choice !== null).length;
+    status.textContent = completed+' von '+answers.length+' beantwortet';
+    check.disabled = completed !== answers.length;
+    return selected;
+  }
+  function onChange() {
+    const selected = update();
+    if (progress && !progress.save({choices:selected,result:null})) {
+      status.append(element('small',' · Speichern im Browser nicht möglich'));
+    }
+  }
+  function showResult(store) {
+    const selected = choices();
+    container.removeEventListener('change',onChange);
+    let didSave = true;
+    const score = grade(answers,undefined,result=>{
+      if (!store || !progress) return;
+      const previous = progress.read().best;
+      const best = previous && previous.right/previous.total > result.right/result.total ? previous : result;
+      didSave = progress.save({choices:selected,result,best});
+    });
+    score.classList.add('exercise-score');
+    actions.classList.add('exercise-result');
+    if (!didSave) score.append(element('small',' · Speichern im Browser nicht möglich'));
+    actions.replaceChildren(score,exerciseActions(navigation));
+    if (store) {
+      score.tabIndex = -1;
+      score.focus();
+    }
+  }
+  const check = button('Antworten prüfen',()=>{
+    if (!check.disabled) showResult(true);
+  });
+  actions.append(status,check);
+  update();
+  if (saved.result?.total === answers.length && !check.disabled) showResult(false);
+  else container.addEventListener('change',onChange);
+  return actions;
+}
+function readingTraining(lesson,navigation) {
+  const answers = [];
+  const block = readingBlock(lesson,lesson.questions.map((_,index)=>index),answers);
+  block.append(trainingControls(block,answers,navigation));
+  return block;
+}
+function reading() {
+  const types = ['Richtig oder falsch','Auswahl A, B oder C','Anzeigen zuordnen','Meinungen · Ja oder Nein','Regeln verstehen'];
+  const groups = Object.entries(data.reading.parts).map(([part,lessons],i)=>({
+    label:'Teil '+(i+1)+' · '+types[i],
+    items:lessons.map((lesson,index)=>({title:lesson.title,source:[["reading","parts",part,index]],track:true,open(back,navigation){
+      openItem(lesson.title,back,readingTraining(lesson,navigation));
+    }}))
+  }));
+  groups.push({label:'Wortschatz',items:[{title:'Wörter zum Leseverstehen',source:[['flashcards','readingReferenceVocabulary']],open:(back,navigation)=>openItem(
+    'Wörter zum Leseverstehen',back,...data.flashcards.readingReferenceVocabulary.map(card=>
+      details(card.de,paragraph(card.ar,true),paragraph(card.ex))
+    ),exerciseActions(navigation)
+  )}]});
+  catalog('Lesen',groups);
+}
+function keyedOptions(options) {
+  return options.map((text,i)=>[String(i),text]);
+}
+function listeningContent(part, record) {
+  const notes = [];
+  const questions = [];
+  if (part === 't1') {
+    const [statement,correct,answer,translation,note,question,questionArabic,choices,explanation] = record;
+    questions.push({text:statement, translation, options:trueFalse, correct});
+    questions.push({text:question||'Zweite Aussage', translation:questionArabic,
+      options:keyedOptions(choices.map(([de,ar])=>[de,ar].filter(Boolean).join(' · '))),
+      correct:choices.some(choice=>choice[2]) ? String(choices.findIndex(choice=>choice[2])) : null,
+      explanation:[answer,note,explanation].filter(Boolean).join('\n')});
+  } else if (part === 't2') {
+    if (record.de) notes.push(details('Deutscher Text',paragraph(record.de)));
+    if (record.intro) notes.push(details('Arabischer Text',paragraph(record.intro,true)));
+    for (const q of record.items) {
+      if (q.x) {
+        notes.push(paragraph(q.x));
+      } else {
+        questions.push({text:q.q||q.qa,translation:q.q?q.qa:null, options:keyedOptions(q.o||[]),
+          correct:Number.isInteger(q.c) && q.c>=0 && q.c<(q.o||[]).length ? String(q.c) : null,
+          explanation:[q.a,q.fa,q.u].filter(value=>typeof value==='string').join('\n')});
+      }
+    }
+  } else if (part === 't3') {
+    if (record.sum) notes.push(details('Zusammenfassung',paragraph(record.sum,true)));
+    for (const [text,correct,translation,note] of record.items) {
+      questions.push({text,translation,options:trueFalse,correct,explanation:note});
+    }
+  } else if (part === 't4') {
+    if (record.ar) notes.push(paragraph(record.ar,true));
+    if (record.dialog) notes.push(details(record.dtitle||'Dialog',...record.dialog.map(line=>paragraph(line.join(' · ')))));
+    const speakers = record.blocks.map((block,index)=>[String(index),block.who]);
+    record.blocks.forEach((block,index)=>block.pts.forEach(([number,text,translation,note])=>{
+      questions.push({number,text,translation,options:speakers,correct:String(index),explanation:note});
+    }));
+    questions.sort((a,b)=>a.number-b.number);
+  } else {
+    for (const q of record.items) {
+      const options = q.opts ? q.opts.map((text,i)=>[String.fromCharCode(97+i),text]) :
+        [['richtig','Richtig'],['falsch','Falsch']];
+      questions.push({text:q.text,options,correct:q.sol?.toLowerCase()});
+    }
+  }
+  return {notes,questions};
+}
+function listening() {
+  const parts = data.listening.parts;
+  const types = ['Aussagen und Antworten','Hörtexte und Fragen','Dialoge verstehen','Diskussionen und Meinungen'];
+  const groups = ['t1','t2','t3','t4','t1s'].map((key,i)=>({
+    label:i<4?'Teil '+(i+1)+' · '+types[i]:'Teil 1 · Zusätzliche Hörübungen',
+    items:parts[key].map((record,index)=>{
+      const title = record.title || record[0];
+      return {title,source:[["listening","parts",key,index]],track:true,open(back,navigation){
+        const {notes,questions} = listeningContent(key,record);
+        const limitation = element('p','Für diese Aufgaben enthält das Datenpaket keine Audiodateien.','muted');
+        const block = element('div');
+        function show(practice = false, focus = false) {
+          const answers = [];
+          const fields = questions.map(q=>field(q,answers));
+          const attempt = element('div');
+          attempt.append(...fields);
+          let toggle;
+          if (answers.length) {
+            toggle = button(practice ? 'Lösungen anzeigen' : 'Selbst beantworten',()=>{
+              navigation.progress?.save({practice:!practice});
+              show(!practice,true);
+            });
+          }
+          if (practice) {
+            attempt.append(trainingControls(attempt,answers,{...navigation,repeat:()=>{
+              navigation.progress?.save({choices:[],result:null,practice:true});
+              show(true,true);
+            }}));
+          } else {
+            answers.forEach(answer=>revealAnswer(answer,true));
+            attempt.append(exerciseActions(navigation));
+          }
+          block.replaceChildren(limitation,...(toggle?[toggle]:[]),...notes,attempt);
+          if (focus) (attempt.querySelector('input:not(:disabled)') || toggle)?.focus();
+        }
+        show(navigation.progress?.read().practice === true);
+        openItem(title,back,block);
+      }};
+    })
+  }));
+  groups.push({label:'Zusammenfassungen',items:parts.__ord.map(title=>({
+    title,source:[["listening","parts","__sum",title]],open:(back,navigation)=>openItem(title,back,paragraph(parts.__sum[title],true),exerciseActions(navigation))
+  }))});
+  catalog('Hören',groups);
+}
+function writing() {
+  const types = {'1':'Persönliche E-Mail','2':'Meinung im Forum','3':'Formelle E-Mail'};
+  const groups = Object.entries(data.writing.parts).map(([part,tasks])=>({
+    label:'Teil '+part+' · '+types[part],items:tasks.map((task,i)=>({title:task.title,source:[["writing","parts",part,i]],open(back){
+      const key = 'b1-writing-'+part+'-'+i;
+      const draft = element('textarea');
+      draft.setAttribute('aria-label','Dein Entwurf');
+      draft.placeholder = 'Dein Entwurf';
+      draft.value = getPreference(key) || '';
+      const status = element('span',null,'muted');
+      status.setAttribute('role','status');
+      const controls = element('div',null,'actions');
+      controls.append(button('Entwurf speichern',()=>{
+        status.textContent = savePreference(key,draft.value) ? 'Entwurf in diesem Browser gespeichert.' : 'Lokaler Speicher ist nicht verfügbar.';
+      }));
+      const statement = task.opinion ? [paragraph([task.name,task.age].filter(Boolean).join(', ')),paragraph(task.opinion)] : [];
+      openItem(task.title,back,...(task.intro?[paragraph(task.intro)]:[]),...statement,
+        ...(task.to?[paragraph(task.to)]:[]),...(task.points?[list(task.points)]:[]),draft,controls,status);
+    }}))
+  }));
+  groups.push({label:'Redemittel',items:data.writing.referencePatterns.map(([,example],i)=>({
+    title:example,source:[['writing','referencePatterns',i,1]],open:back=>openItem('Redemittel',back,paragraph(example))
+  }))});
+  catalog('Schreiben',groups);
+}
+function speaking() {
+  const {topics,presentations,modelResponses} = data.speaking;
+  const planning = topics.cat1.map((label,cat)=>({label:'Gemeinsam planen · '+label,items:topics.t1.flatMap((task,i)=>task.cat===cat?[{
+    title:task.sit,source:[['speaking','topics','t1',i],...(modelResponses[i]?[['speaking','modelResponses',i]]:[])],open:back=>openItem('Gemeinsam planen',back,paragraph(task.sit),list(task.points),
+      details('Musterantwort',list(modelResponses[i]||[])))
+  }]:[])}));
+  const included = new Set(topics.cat2.flatMap(group=>group.topics));
+  const presentationItem = title=>({title,source:presentations[title]?[['speaking','presentations',title]]:[],open:back=>openItem(title,back,
+    ...(presentations[title]?[element('h3','Musterpräsentation'),list(presentations[title])]:[]))});
+  const presenting = topics.cat2.map(group=>({label:'Präsentieren · '+group.cat,items:group.topics.map(presentationItem)}));
+  const other = Object.keys(presentations).filter(title=>!included.has(title));
+  if (other.length) presenting.push({label:'Weitere Präsentationen',items:other.map(presentationItem)});
+  const guideTypes = ['Gespräch planen · Redemittel','Präsentieren · Redemittel','Fragen und Rückmeldung'];
+  const guides = ['guide1','guide2','guide3'].map((key,i)=>({label:guideTypes[i],items:topics[key].map((guide,index)=>({
+    title:guide.label,source:[['speaking','topics',key,index]],open:back=>openItem(guide.label,back,paragraph(guide.hint,true),list(guide.lines))
+  }))}));
+  catalog('Sprechen',[...planning,...presenting,...guides]);
+}
+function vocabulary() {
+  const items = data.flashcards.topics.map((topic,index)=>({title:topic.topic+' · '+topic.cards.length,source:[['flashcards','topics',index]],open(back){
+    const cards = topic.cards.map(card=>details(card.german,paragraph(card.arabic,true),
+      ...(card.synonym?[paragraph(card.synonym)]:[])));
+    openItem(topic.topic,back,...cards);
+  }}));
+  catalog('Wortschatz',[{label:'Lernkarten nach Thema',items}]);
+}
+function exam() {
+  const {durationSeconds,passingScore,exams} = data.readingMockExams;
+  const items = exams.map((test,index)=>({title:'Leseprüfung '+test.number,source:[['readingMockExams','exams',index]],open(back,navigation){
+    openItem('Leseprüfung '+test.number,back,paragraph(durationSeconds/60+' Minuten · Bestehensgrenze '+passingScore+' %'),
+      button('Prüfung starten',()=>{
+        const answers = [];
+        const clock = element('p',null,'feedback');
+        const deadline = Date.now()+durationSeconds*1000;
+        const blocks = test.sections.flatMap(section=>section.blocks.map(block=>readingBlock(block.text,block.questionIndices,answers)));
+        function stop() {clearInterval(timer);clock.remove();}
+        const submit = submitFor(answers,passingScore,stop,navigation);
+        const exit = ()=>{clearInterval(timer);back();};
+        openItem('Leseprüfung '+test.number,exit,clock,...blocks,submit);
+        function tick() {
+          const seconds = Math.max(0,Math.ceil((deadline-Date.now())/1000));
+          clock.textContent = 'Restzeit · '+Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0');
+          if (!seconds) submit.click();
+        }
+        tick();
+        timer = setInterval(tick,1000);
+      }));
+  }}));
+  catalog('Probeprüfung',[{label:'Lesen · Prüfungssimulation',items}]);
+}
+function getPreference(key) {
+  try {return localStorage.getItem(key);} catch {return null;}
+}
+function savePreference(key,value) {
+  try {localStorage.setItem(key,value);return true;} catch {return false;}
+}
+const modules = {lesen:reading,hören:listening,schreiben:writing,sprechen:speaking,wortschatz:vocabulary,prüfung:exam};
+function readLastExercise() {
+  try {
+    const entry = JSON.parse(getPreference('b1-studio-last'));
+    return entry && Object.hasOwn(modules,entry.page) ? entry : null;
+  } catch {
+    return null;
+  }
+}
+function dashboardTopics(visible) {
+  const panel = id('dashboard-topics');
+  panel.hidden = !visible;
+  if (!visible || panel.children.length) return;
+  const read = Object.values(data.reading.parts)[0][0];
+  const hear = data.listening.parts.t1[0];
+  const write = data.writing.parts['1'][0];
+  const talk = data.speaking.topics.cat2[0].topics[0];
+  const topic = data.flashcards.topics[0];
+  const test = data.readingMockExams.exams[0];
+  const block = test.sections[0].blocks[0];
+  const examples = [
+    ['lesen',read.title,read.questions[0].q,0],
+    ['hören',hear[0],hear[5],0],
+    ['schreiben',write.title,write.intro,0],
+    ['sprechen',talk,'Stelle das Thema vor und beschreibe deine persönlichen Erfahrungen.',data.speaking.topics.cat1.length],
+    ['wortschatz',topic.topic,'Was bedeutet „'+topic.cards[0].german+'“?',0],
+    ['prüfung','Leseprüfung '+test.number,block.text.questions[block.questionIndices[0]].q,0]
+  ];
+  const heading = element('h2','Themen und Aufgaben');
+  heading.id = 'topics-heading';
+  const grid = element('div',null,'dashboard-topic-grid');
+  for (const [page,title,prompt,group] of examples) {
+    if (hiddenTopics.has(page+':'+group+':0')) continue;
+    const card = button('',()=>{
+      resumeRequest = {group,item:0};
+      render(page,false);
+    },'dashboard-topic');
+    card.append(element('small',sections[page].title,'muted'),element('strong',topicTitles[page+':'+group+':0'] || title),element('span',prompt));
+    grid.append(card);
+  }
+  if (!staticCourse && (location.protocol === 'http:' || location.protocol === 'https:')) {
+    const adminLink = element('a','Admin-Dashboard','admin-link');
+    adminLink.href = '/admin';
+    panel.append(adminLink);
+  }
+  panel.append(heading,grid);
+}
+function render(page, focus = true) {
+  clearInterval(timer);
+  currentPage = page;
+  const home = page === 'home';
+  const active = sections[page];
+  dashboardTopics(home);
+  id('title').textContent = active.title;
+  id('description').textContent = home ? 'Wähle einen Bereich für dein B1-Training.' : 'Wähle eine Kategorie und öffne eine Übung.';
+  const tiles = id('tiles');
+  tiles.hidden = !home;
+  tiles.style.display = home ? '' : 'none';
+  id('back').hidden = home;
+  tiles.replaceChildren(...(home ? training.map(key=>{
+    const section = sections[key];
+    const tile = button('',()=>render(key),'tile');
+    const icon = element('span',null,'icon');
+    icon.setAttribute('aria-hidden','true');
+    icon.innerHTML = '<svg viewBox="0 0 24 24">'+section.icon+'</svg>';
+    tile.append(icon,element('strong',section.title),element('small',captions[key]));
+    return tile;
+  }) : []));
+  id('secondary').replaceChildren(...(home ? secondary : [...training,...secondary]).map(key=>{
+    const item = button(sections[key].title,()=>render(key),'');
+    if (key===page) item.setAttribute('aria-current','page');
+    return item;
+  }));
+  if (home) {
+    const last = readLastExercise();
+    if (last) {
+      const resume = button('Weiterlernen · ' + last.title,()=>{
+        resumeRequest = last;
+        render(last.page,false);
+      });
+      setView(resume);
+    } else setView();
+  } else modules[page]();
+  if (focus) id('title').focus();
+}
+function setTheme(dark) {
+  document.documentElement.toggleAttribute('data-dark',dark);
+  id('mode').textContent = dark ? '☀' : '☾';
+  id('mode').setAttribute('aria-pressed',String(dark));
+}
+id('home').onclick = id('back').onclick = ()=>render('home');
+id('mode').onclick = ()=>{
+  const dark = !document.documentElement.hasAttribute('data-dark');
+  setTheme(dark);
+  savePreference('b1-studio-theme',dark?'dark':'light');
+};
+setTheme(getPreference('b1-studio-theme')==='dark');
+function loadSnapshot(exercises,hidden,titles,details) {
+  if (Array.isArray(exercises)) publishedExercises = exercises;
+  if (Array.isArray(details)) {
+    for (const {path,value} of details) {
+      const parent = path.slice(0,-1).reduce((node,key)=>node[key],data);
+      parent[path.at(-1)] = value;
+    }
+  }
+  if (Array.isArray(hidden)) hiddenTopics = new Set(hidden);
+  if (titles && !Array.isArray(titles) && typeof titles === 'object') topicTitles = titles;
+  const params = new URLSearchParams(location.search);
+  const page = params.get('section');
+  const topic = params.get('topic');
+  if (page && topic && Object.hasOwn(modules,page)) {
+    resumeRequest = {topic};
+    render(page,false);
+  } else {
+    const dashboard = id('dashboard-topics');
+    dashboard.replaceChildren();
+    if (currentPage === 'home' || preview.querySelector('.catalog-results')) render(currentPage,false);
+  }
+}
+async function readJson(path) {
+  const response = await fetch(path);
+  if (!response.ok) throw Error('Kursdaten konnten nicht geladen werden.');
+  return response.json();
+}
+if (staticCourse) {
+  readJson('./course.json').then(({base,exercises,hidden,titles,details})=>{
+    Object.assign(data,base);
+    loadSnapshot(exercises,hidden,titles,details);
+  }).catch(()=>{id('title').textContent='Kurs konnte nicht geladen werden';});
+} else {
+  render('home',false);
+  if (location.protocol === 'http:' || location.protocol === 'https:') {
+    Promise.all([readJson('/api/course'),readJson('/api/visibility'),readJson('/api/topic-titles'),readJson('/api/topic-details')])
+      .then(args=>loadSnapshot(...args)).catch(()=>{});
+  }
+}
+
+
+})().catch(()=>{document.getElementById('title').textContent='Kurs konnte nicht geladen werden';});
+</script>
+</body>
+</html>
