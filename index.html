@@ -51,7 +51,7 @@ h1{font-size:clamp(2.8rem,8vw,5.9rem)}
 .preview .reading-pane>h4{position:sticky;top:0;z-index:1;background:var(--card);margin:0;padding:9px 0 6px;border-bottom:1px solid var(--border)}
 .reading-actions{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-top:8px}.reading-actions .action:disabled{opacity:.52;cursor:default}.reading-actions .feedback{margin:0}.reading-jumps{display:none}
 .preview .chatgpt-link{display:inline-flex;align-items:center;justify-self:start;width:fit-content;text-decoration:none}.preview .chatgpt-link:hover{text-decoration:underline}
-@media(max-width:700px){.reading-layout{grid-template-columns:minmax(0,1fr)}.reading-pane{max-height:42dvh}.reading-jumps{display:flex;gap:6px;margin-bottom:8px}}
+
 .choices{display:grid;gap:6px;margin-top:3px}.choices-pair{grid-template-columns:repeat(2,minmax(0,1fr))}
 .preview .choices label{display:flex;align-items:center;min-height:44px;margin:0;border:1px solid var(--border);cursor:pointer}.preview .choices label:has(input:checked):not([data-answer]){border-color:var(--accent);background:color-mix(in srgb,var(--accent) 13%,var(--card));font-weight:650}.preview .choices label:focus-within{outline:2px solid var(--accent);outline-offset:1px}.preview .choices input{margin:0}
 .preview .choices label[data-answer=correct]{border-color:var(--correct-border)}.preview .choices label[data-answer=incorrect]{border-color:var(--incorrect-border)}
@@ -88,6 +88,12 @@ h1{font-size:clamp(2.8rem,8vw,5.9rem)}
   .mobile-nav button{display:grid;place-items:center;align-content:center;gap:1px;min-height:48px;border:0;border-radius:10px;background:transparent;color:var(--muted);font-size:.8rem;font-weight:700}
   .mobile-nav button[aria-current="page"]{background:var(--selected);color:var(--brand)}
   .mobile-nav svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .studio:has(.reading-layout){width:100%}
+  .preview .reading-block{padding:8px}
+  .reading-layout{grid-template-columns:minmax(0,1fr)}
+  .reading-pane{max-height:none;overflow:visible;scrollbar-gutter:auto;scroll-margin-top:calc(58px + env(safe-area-inset-top))}
+  .preview .reading-pane>h4{position:static}
+  .reading-jumps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-bottom:8px;position:sticky;top:env(safe-area-inset-top);z-index:2;padding:6px 0;background:var(--card)}
   .studio:has(.tiles[hidden]) .secondary{display:none}
   .studio:has(.tiles[hidden]) .preview{margin-top:0}
   .catalog-controls{display:grid;grid-template-columns:minmax(0,1fr)}
@@ -452,7 +458,11 @@ function readingBlock(lesson, indices, answers) {
     if (lesson.ads) passage.append(list(Object.entries(lesson.ads).map(([key,text])=>key+' · '+text)));
     layout.append(passage);
     const mobileNav = element('div',null,'reading-jumps');
-    mobileNav.append(button('Zum Text',()=>passage.focus()),button('Zu den Fragen',()=>questions.focus()));
+    const jumpTo = pane=>{
+      pane.focus({preventScroll:true});
+      pane.scrollIntoView({block:'start'});
+    };
+    mobileNav.append(button('Zum Text',()=>jumpTo(passage)),button('Zu den Fragen',()=>jumpTo(questions)));
     block.append(mobileNav);
   } else layout.classList.add('reading-layout-single');
   questions.append(element('h4','Fragen'));
