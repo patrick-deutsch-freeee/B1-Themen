@@ -3,7 +3,10 @@
 <head>
 <meta name="studio-mode" content="static">
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#123354">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./assets/b1-app-192.png">
 <title>Deutsch B1 · Lernstudio</title>
 <style>
 :root{--accent:#15B4F5;--brand:#123354;--selected:#B9EDFF;--nav:linear-gradient(120deg,#123354,#143D62,#0D3657);--digital:linear-gradient(135deg,#1B5279,#123354,#102A47);--page:#F5FAFD;--card:#FFFFFF;--text:#172131;--muted:#526476;--border:#DBE4EC;color-scheme:light}
@@ -70,6 +73,23 @@ h1{font-size:clamp(2.8rem,8vw,5.9rem)}
 .author-status:empty{display:none}.author-status p{margin:0 0 5px}
 .admin-link{display:inline-block;color:var(--muted);margin-bottom:9px;font-size:.88rem}
 
+.mobile-nav{display:none}
+#mobile-menu{width:min(420px,calc(100% - 32px));max-height:80dvh;overflow:auto;padding:18px;border:1px solid var(--border);border-radius:18px;color:var(--text);background:var(--card)}
+#mobile-menu::backdrop{background:#102A4770}
+#mobile-menu h2{margin:0;font-size:1.2rem}
+.mobile-menu-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+.mobile-menu-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#mobile-menu button{min-height:44px;border:1px solid var(--border);background:var(--page);color:var(--text);border-radius:10px;padding:6px 10px}
+@media(max-width:700px),(display-mode:standalone){
+  html{scroll-padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+  body{place-items:start center}
+  .studio{width:100%;max-width:860px;padding:max(14px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) calc(76px + env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left))}
+  .mobile-nav:not([hidden]){display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;position:fixed;z-index:5;inset:auto 0 0;background:var(--card);border-top:1px solid var(--border);padding:6px max(10px,env(safe-area-inset-right)) calc(6px + env(safe-area-inset-bottom)) max(10px,env(safe-area-inset-left))}
+  .mobile-nav button{display:grid;place-items:center;align-content:center;gap:1px;min-height:48px;border:0;border-radius:10px;background:transparent;color:var(--muted);font-size:.8rem;font-weight:700}
+  .mobile-nav button[aria-current="page"]{background:var(--selected);color:var(--brand)}
+  .mobile-nav svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .catalog-controls input[type=search]{font-size:16px;min-height:44px}
+}
 </style>
 </head>
 <body>
@@ -85,6 +105,18 @@ h1{font-size:clamp(2.8rem,8vw,5.9rem)}
 <section class="dashboard-topics" id="dashboard-topics" aria-labelledby="topics-heading" hidden></section>
 <button class="back" id="back" hidden>Zum Lernstudio</button>
 </main>
+<nav class="mobile-nav" id="mobile-nav" aria-label="Hauptnavigation" hidden>
+  <button id="mobile-home" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 11 9-8 9 8M5 10v10h14V10m-9 10v-6h4v6"/></svg>Start</button>
+  <button id="mobile-sections" type="button" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Bereiche</button>
+  <button id="mobile-search" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg>Suche</button>
+</nav>
+<dialog id="mobile-menu" aria-labelledby="mobile-menu-title">
+  <div class="mobile-menu-heading">
+    <h2 id="mobile-menu-title">Lernbereiche</h2>
+    <form method="dialog"><button type="submit" aria-label="Schließen">✕</button></form>
+  </div>
+  <div id="mobile-menu-options" class="mobile-menu-options"></div>
+</dialog>
 
 <script>
 (async()=>{
@@ -801,8 +833,34 @@ function render(page, focus = true) {
       setView(resume);
     } else setView();
   } else modules[page]();
+  for (const [name,active] of [['mobile-home',home],['mobile-sections',!home]]) {
+    if (active) id(name).setAttribute('aria-current','page');
+    else id(name).removeAttribute('aria-current');
+  }
+  id('mobile-nav').hidden = false;
   if (focus) id('title').focus();
 }
+function openMobileMenu(searching) {
+  const menu = id('mobile-menu');
+  id('mobile-menu-title').textContent = searching ? 'Bereich für die Suche wählen' : 'Lernbereiche';
+  id('mobile-menu-options').replaceChildren(...[...training,...secondary].map(key=>
+    button(sections[key].title,()=>{
+      menu.close();
+      render(key,!searching);
+      if (searching) preview.querySelector('input[type="search"]')?.focus();
+    },'')));
+  menu.showModal();
+}
+id('mobile-home').onclick = ()=>render('home');
+id('mobile-sections').onclick = ()=>openMobileMenu(false);
+id('mobile-search').onclick = ()=>{
+  if (currentPage === 'home') {
+    openMobileMenu(true);
+    return;
+  }
+  if (!preview.querySelector('.catalog-controls')) render(currentPage,false);
+  preview.querySelector('.catalog-controls input[type="search"]')?.focus();
+};
 function setTheme(dark) {
   document.documentElement.toggleAttribute('data-dark',dark);
   id('mode').textContent = dark ? '☀' : '☾';
@@ -843,6 +901,7 @@ async function readJson(path) {
   return response.json();
 }
 if (staticCourse) {
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(()=>{});
   Promise.all([
     readJson('./course.json?v='+Date.now()),
     readJson('./assets/oesd-speaking-answers.json').catch(()=>({}))
