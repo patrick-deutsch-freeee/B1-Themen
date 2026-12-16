@@ -628,14 +628,30 @@ function writing() {
   }))});
   catalog('Schreiben',groups);
 }
+let speakingAnswers = {};
+function speakingAnswer(answer, part) {
+  if (!answer) return [];
+  const pdf = element('a','Im PDF öffnen');
+  pdf.href = (part === 1
+    ? './assets/OeSD_B1_Sprechen_40_Teil1.pdf'
+    : './assets/OeSD_B1_Teil_2_54_Praesentationen.pdf') + '#page=' + answer.page;
+  const content = part === 1
+    ? answer.sections.flatMap(section=>[element('h3',section.heading),list(section.turns)])
+    : answer.paragraphs.map(text=>paragraph(text));
+  const link = element('p');
+  link.append(pdf);
+  return [details(part === 1 ? 'Antworten · Modelldialog' : 'Antworten · Modellpräsentation',...content,link)];
+}
 function speaking() {
   const {topics,presentations,modelResponses} = data.speaking;
   const planning = topics.cat1.map((label,cat)=>({label:'Gemeinsam planen · '+label,items:topics.t1.flatMap((task,i)=>task.cat===cat?[{
     title:task.sit,source:[['speaking','topics','t1',i],...(modelResponses[i]?[['speaking','modelResponses',i]]:[])],open:back=>openItem('Gemeinsam planen',back,paragraph(task.sit),list(task.points),
+      ...speakingAnswer(speakingAnswers.dialogs?.[task.sit],1),
       details('Musterantwort',list(modelResponses[i]||[])))
   }]:[])}));
   const included = new Set(topics.cat2.flatMap(group=>group.topics));
   const presentationItem = title=>({title,source:presentations[title]?[['speaking','presentations',title]]:[],open:back=>openItem(title,back,
+    ...speakingAnswer(speakingAnswers.presentations?.[title],2),
     ...(presentations[title]?[element('h3','Musterpräsentation'),list(presentations[title])]:[]))});
   const presenting = topics.cat2.map(group=>({label:'Präsentieren · '+group.cat,items:group.topics.map(presentationItem)}));
   const other = Object.keys(presentations).filter(title=>!included.has(title));
@@ -809,7 +825,11 @@ async function readJson(path) {
   return response.json();
 }
 if (staticCourse) {
-  readJson('./course.json?v='+Date.now()).then(({base,exercises,hidden,titles,details})=>{
+  Promise.all([
+    readJson('./course.json?v='+Date.now()),
+    readJson('./assets/oesd-speaking-answers.json').catch(()=>({}))
+  ]).then(([{base,exercises,hidden,titles,details},answers])=>{
+    speakingAnswers = answers;
     Object.assign(data,base);
     loadSnapshot(exercises,hidden,titles,details);
   }).catch(()=>{id('title').textContent='Kurs konnte nicht geladen werden';});

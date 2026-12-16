@@ -1,0 +1,3221 @@
+{
+  "dialogs": {
+    "Eine Kursteilnehmerin aus Ihrem Deutschkurs hat Geburtstag. Sie möchten mit Ihren Freunden eine Überraschungsparty für sie organisieren.": {
+      "title": "Überraschungsparty",
+      "sections": [
+        {
+          "heading": "Einleitung",
+          "turns": [
+            "P1: Hallo! Du weißt ja, dass unsere Kursteilnehmerin bald Geburtstag hat. Wir möchten eine Überraschungsparty für sie organisieren. Was meinst du?",
+            "P2: Das ist eine gute Idee. Lass uns gemeinsam überlegen."
+          ]
+        },
+        {
+          "heading": "Wann?",
+          "turns": [
+            "P1: Wann könnten wir das machen?",
+            "P2: Ich schlage vor, dass wir das am Samstag um 18 Uhr machen, weil wir dann genug Zeit haben. Was meinst du?",
+            "P1: Das klingt gut, aber mir würde Sonntag um 19 Uhr besser passen.",
+            "P2: Kein Problem. Dann machen wir es so."
+          ]
+        },
+        {
+          "heading": "Wo?",
+          "turns": [
+            "P1: Wo könnten wir das machen?",
+            "P2: Wie wäre es, wenn wir das bei mir zu Hause machen? Ich denke, dass dieser Ort gut geeignet ist. Was hältst du davon?",
+            "P1: Damit bin ich einverstanden, weil wir dadurch Geld sparen können."
+          ]
+        },
+        {
+          "heading": "Geschenk",
+          "turns": [
+            "P1: Welches Geschenk sollten wir kaufen?",
+            "P2: Wir könnten einen Blumenstrauß und ein Buch als Geschenk kaufen. Ich denke, dass sie sich darüber freuen würde. Was meinst du?",
+            "P1: Das finde ich gut. Außerdem könnten wir eine persönliche Karte schreiben."
+          ]
+        },
+        {
+          "heading": "Essen",
+          "turns": [
+            "P1: Was könnten wir zum Essen vorbereiten?",
+            "P2: Ich schlage vor, dass wir einen Kuchen zubereiten, weil das lecker ist und nicht viel Zeit kostet. Was hältst du davon?",
+            "P1: Das klingt gut. Zusätzlich könnten wir Pizza bestellen."
+          ]
+        },
+        {
+          "heading": "Getränke",
+          "turns": [
+            "P1: Welche Getränke sollten wir besorgen?",
+            "P2: Was hältst du davon, wenn wir Wasser und Orangensaft besorgen? Dann haben wir genug zu trinken.",
+            "P1: Das ist eine gute Idee. Ich kann mich darum kümmern."
+          ]
+        },
+        {
+          "heading": "Programm / Aktivitäten",
+          "turns": [
+            "P1: Was könnten wir für das Programm organisieren?",
+            "P2: Wie wäre es, wenn wir ein paar lustige Spiele organisieren? Dadurch können alle Spaß haben. Was meinst du?",
+            "P1: Außerdem könnten wir Musik hören und zusammen tanzen.",
+            "P2: Ja, gerne!"
+          ]
+        },
+        {
+          "heading": "Zusammenfassung und Abschluss",
+          "turns": [
+            "P1: Also, ich denke, wir haben alles besprochen. Wir feiern am Sonntag um 19 Uhr bei dir zu Hause. Wir kaufen Blumen und ein Buch, bestellen Pizza und organisieren Spiele.",
+            "P2: Genau, dann machen wir es so. Ich freue mich schon!",
+            "P1: Ich freue mich auch schon. Bis dann!"
+          ]
+        }
+      ],
+      "page": 2
+    },
+    "Der Deutschkurs ist fast zu Ende und Ihre Lehrerin möchte in Ihre Stadt reisen. Planen Sie mit Ihrer Freundin eine Abschiedsparty für Ihre Lehrerin.": {
+      "title": "Abschiedsparty für die Lehrerin",
+      "sections": [
+        {
+          "heading": "Einleitung",
+          "turns": [
+            "P1: Hallo! Du weißt ja, dass unser Deutschkurs bald zu Ende geht. Wir möchten eine Abschiedsparty für unsere Lehrerin organisieren. Was meinst du?",
+            "P2: Das ist eine gute Idee. Lass uns gemeinsam überlegen."
+          ]
+        },
+        {
+          "heading": "Wann?",
+          "turns": [
+            "P1: Wann könnten wir das machen?",
+            "P2: Ich schlage vor, dass wir das am Freitag um 17 Uhr machen, weil wir dann genug Zeit haben. Was meinst du?",
+            "P1: Das klingt gut, aber mir würde Samstag um 18 Uhr besser passen.",
+            "P2: Kein Problem. Dann machen wir es so."
+          ]
+        },
+        {
+          "heading": "Wo?",
+          "turns": [
+            "P1: Wo könnten wir das machen?",
+            "P2: Wie wäre es, wenn wir das in unserer Sprachschule machen? Ich denke, dass dieser Ort gut geeignet ist. Was hältst du davon?",
+            "P1: Damit bin ich einverstanden, weil wir dadurch Geld sparen können."
+          ]
+        },
+        {
+          "heading": "Hilfe",
+          "turns": [
+            "P1: Wer könnte uns helfen?",
+            "P2: Wir könnten unsere Kursteilnehmer um Hilfe bitten. Dadurch können wir Zeit sparen und alles schneller erledigen. Was hältst du davon?",
+            "P1: So können wir die Aufgaben untereinander aufteilen."
+          ]
+        },
+        {
+          "heading": "Einladung",
+          "turns": [
+            "P1: Wen sollten wir einladen und wie?",
+            "P2: Ich würde vorschlagen, dass wir alle Kursteilnehmer und Lehrer einladen und ihnen über WhatsApp eine Einladung schicken. Das wäre einfach und praktisch.",
+            "P1: Ich kann mich um die Einladungen kümmern."
+          ]
+        },
+        {
+          "heading": "Essen",
+          "turns": [
+            "P1: Was könnten wir zum Essen vorbereiten?",
+            "P2: Ich schlage vor, dass wir einen Kuchen zubereiten, weil das lecker ist und nicht viel Zeit kostet. Was hältst du davon?",
+            "P1: Zusätzlich könnten wir Pizza bestellen."
+          ]
+        },
+        {
+          "heading": "Getränke",
+          "turns": [
+            "P1: Welche Getränke sollten wir besorgen?",
+            "P2: Was hältst du davon, wenn wir Wasser und Orangensaft besorgen? Dann haben wir genug zu trinken.",
+            "P1: Ich kann mich darum kümmern."
+          ]
+        },
+        {
+          "heading": "Geschenk",
+          "turns": [
+            "P1: Welches Geschenk sollten wir kaufen?",
+            "P2: Wir könnten einen Blumenstrauß und ein Fotoalbum als Geschenk kaufen. Ich denke, dass sie sich darüber freuen würde. Was meinst du?",
+            "P1: Außerdem könnten wir eine persönliche Karte schreiben."
+          ]
+        },
+        {
+          "heading": "Zusammenfassung und Abschluss",
+          "turns": [
+            "P1: Also, ich denke, wir haben alles besprochen. Wir feiern am Samstag um 18 Uhr in der Sprachschule. Ich kümmere mich um Einladungen und Getränke, du um Essen und Geschenk.",
+            "P2: Genau, dann machen wir es so. Ich freue mich schon!",
+            "P1: Ich freue mich auch schon. Bis dann!"
+          ]
+        }
+      ],
+      "page": 3
+    },
+    "Eine Arbeitskollegin geht nächsten Monat in Rente. Ihr Kollege und Sie möchten sie mit einem kleinen Fest überraschen.": {
+      "title": "Rentenfeier",
+      "sections": [
+        {
+          "heading": "Einleitung",
+          "turns": [
+            "P1: Hallo! Du weißt ja, dass unsere Arbeitskollegin nächsten Monat in Rente geht. Wir möchten ein kleines Fest für sie organisieren. Was meinst du?",
+            "P2: Das ist eine gute Idee. Lass uns gemeinsam überlegen."
+          ]
+        },
+        {
+          "heading": "Wann?",
+          "turns": [
+            "P1: Wann könnten wir das machen?",
+            "P2: Ich schlage vor, dass wir das am Freitag um 17 Uhr machen, weil wir dann genug Zeit haben. Was meinst du?",
+            "P1: Freitag passt mir gut."
+          ]
+        },
+        {
+          "heading": "Wo?",
+          "turns": [
+            "P1: Wo könnten wir das machen?",
+            "P2: Wie wäre es, wenn wir das im Pausenraum unserer Firma machen? Ich denke, dass dieser Ort gut geeignet ist. Was hältst du davon?",
+            "P1: Dort haben wir genug Platz."
+          ]
+        },
+        {
+          "heading": "Geschenk",
+          "turns": [
+            "P1: Welches Geschenk sollten wir kaufen?",
+            "P2: Wir könnten einen Blumenstrauß und ein Fotoalbum als Geschenk kaufen. Ich denke, dass sie sich darüber freuen würde. Was meinst du?",
+            "P1: Das ist eine schöne Erinnerung."
+          ]
+        },
+        {
+          "heading": "Überraschung",
+          "turns": [
+            "P1: Welche andere Überraschung könnten wir vorbereiten?",
+            "P2: Wie wäre es, wenn wir zusätzlich ein Video mit persönlichen Nachrichten vorbereiten? Das wäre bestimmt eine schöne Überraschung.",
+            "P1: Gute Idee! Ich kann die Nachrichten sammeln."
+          ]
+        },
+        {
+          "heading": "Einladung",
+          "turns": [
+            "P1: Wen sollten wir einladen und wie?",
+            "P2: Ich würde vorschlagen, dass wir alle Kollegen einladen und ihnen über WhatsApp eine Einladung schicken. Das wäre einfach und praktisch.",
+            "P1: Wir sollten auch unsere ehemaligen Kollegen fragen."
+          ]
+        },
+        {
+          "heading": "Zusammenfassung und Abschluss",
+          "turns": [
+            "P1: Also, ich denke, wir haben alles besprochen. Wir feiern am Freitag um 17 Uhr im Pausenraum. Wir laden die Kollegen ein und bereiten ein Geschenk und ein Video vor.",
+            "P2: Genau, dann machen wir es so. Ich freue mich schon!",
+            "P1: Ich freue mich auch schon. Bis dann!"
+          ]
+        }
+      ],
+      "page": 4
+    },
+    "Sie sind in eine neue Wohnung gezogen und wollen eine Einweihungsparty feiern.": {
+      "title": "Einweihungsparty",
+      "sections": [
+        {
+          "heading": "Einleitung",
+          "turns": [
+            "P1: Hallo! Du weißt ja, dass ich in eine neue Wohnung gezogen bin. Ich möchte eine Einweihungsparty feiern. Was meinst du?",
+            "P2: Das ist eine gute Idee. Lass uns gemeinsam überlegen."
+          ]
+        },
+        {
+          "heading": "Wann?",
+          "turns": [
+            "P1: Wann könnten wir das machen?",
+            "P2: Ich schlage vor, dass wir das am Samstag um 18 Uhr machen, weil wir dann genug Zeit haben. Was meinst du?",
+            "P1: Das passt mir gut."
+          ]
+        },
+        {
+          "heading": "Personenzahl",
+          "turns": [
+            "P1: Wie viele Leute sollten wir einladen?",
+            "P2: Ich denke, dass wir ungefähr 10 Personen einladen sollten, damit die Organisation nicht zu kompliziert wird. Was meinst du?",
+            "P1: Das ist eine gute Anzahl für deine Wohnung."
+          ]
+        },
+        {
+          "heading": "Essen",
+          "turns": [
+            "P1: Was könnten wir zum Essen vorbereiten?",
+            "P2: Ich schlage vor, dass wir einen Salat und kleine Snacks zubereiten, weil das lecker ist und nicht viel Zeit kostet. Was hältst du davon?",
+            "P1: Ich könnte zusätzlich einen Kuchen mitbringen."
+          ]
+        },
+        {
+          "heading": "Getränke",
+          "turns": [
+            "P1: Welche Getränke sollten wir besorgen?",
+            "P2: Was hältst du davon, wenn wir Wasser und Saft besorgen? Dann haben wir genug zu trinken.",
+            "P1: Einverstanden."
+          ]
+        },
+        {
+          "heading": "Nachbarn",
+          "turns": [
+            "P1: Sollen wir die Nachbarn einladen?",
+            "P2: Ja, wir könnten sie persönlich einladen, damit wir uns besser kennenlernen.",
+            "P1: Das finde ich gut."
+          ]
+        },
+        {
+          "heading": "Aufgabenverteilung",
+          "turns": [
+            "P1: Wer übernimmt welche Aufgabe?",
+            "P2: Damit wir Zeit sparen, könnten wir die Aufgaben untereinander aufteilen. Ich kümmere mich um die Getränke und du könntest die Einladungen übernehmen. Bist du damit einverstanden?",
+            "P1: Ja, ich übernehme die Einladungen."
+          ]
+        },
+        {
+          "heading": "Zusammenfassung und Abschluss",
+          "turns": [
+            "P1: Also, ich denke, wir haben alles besprochen. Wir feiern am Samstag mit zehn Gästen, laden die Nachbarn ein und teilen die Aufgaben auf.",
+            "P2: Genau, dann machen wir es so. Ich freue mich schon!",
+            "P1: Ich freue mich auch schon. Bis dann!"
+          ]
+        }
+      ],
+      "page": 5
+    },
+    "Sie wohnen in einem Hochhaus und haben wenig Kontakt zu Ihren Nachbarn. Sie wollen eine Party machen, um sie besser kennenzulernen.": {
+      "title": "Nachbarschaftsfest",
+      "sections": [
+        {
+          "heading": "Einleitung",
+          "turns": [
+            "P1: Hallo! Du weißt ja, dass wir unsere Nachbarn besser kennenlernen möchten. Deshalb wollen wir eine Party machen. Was meinst du?",
+            "P2: Das ist eine gute Idee. Lass uns gemeinsam überlegen."
+          ]
+        },
+        {
+          "heading": "Wann?",
+          "turns": [
+            "P1: Wann könnten wir das machen?",
+            "P2: Ich schlage vor, dass wir das am Samstag um 16 Uhr machen, weil wir dann genug Zeit haben. Was meinst du?",
+            "P1: Da haben viele Nachbarn Zeit."
+          ]
+        },
+        {
+          "heading": "Wo?",
+          "turns": [
+            "P1: Wo könnten wir das machen?",
+            "P2: Wie wäre es, wenn wir das im Gemeinschaftsraum machen? Ich denke, dass dieser Ort gut geeignet ist. Was hältst du davon?",
+            "P1: Dort haben wir genug Platz."
+          ]
+        },
+        {
+          "heading": "Werbung",
+          "turns": [
+            "P1: Wie könnten wir darauf aufmerksam machen?",
+            "P2: Wir könnten über einen Aushang im Treppenhaus Werbung machen, damit möglichst viele Menschen davon erfahren. Was hältst du davon?",
+            "P1: Ich kann den Aushang vorbereiten."
+          ]
+        },
+        {
+          "heading": "Essen",
+          "turns": [
+            "P1: Was könnten wir zum Essen vorbereiten?",
+            "P2: Ich schlage vor, dass wir kleine Snacks zubereiten, weil das lecker ist und nicht viel Zeit kostet. Was hältst du davon?",
+            "P1: Jeder könnte auch etwas mitbringen."
+          ]
+        },
+        {
+          "heading": "Getränke",
+          "turns": [
+            "P1: Welche Getränke sollten wir besorgen?",
+            "P2: Was hältst du davon, wenn wir Wasser und Saft besorgen? Dann haben wir genug zu trinken.",
+            "P1: Gute Idee."
+          ]
+        },
+        {
+          "heading": "Programm / Aktivitäten",
+          "turns": [
+            "P1: Was könnten wir für das Programm organisieren?",
+            "P2: Wie wäre es, wenn wir ein Kennenlernspiel organisieren? Dadurch können alle Spaß haben. Was meinst du?",
+            "P1: So kommen wir leichter ins Gespräch."
+          ]
+        },
+        {
+          "heading": "Zusammenfassung und Abschluss",
+          "turns": [
+            "P1: Also, ich denke, wir haben alles besprochen. Wir feiern am Samstag im Gemeinschaftsraum, informieren die Nachbarn und bereiten Snacks, Getränke und ein Spiel vor.",
+            "P2: Genau, dann machen wir es so. Ich freue mich schon!",
+            "P1: Ich freue mich auch schon. Bis dann!"
+          ]
+        }
+      ],
+      "page": 6
+    },
+    "Am nächsten Samstag ist in Ihrem Haus ein Hoffest. Jeder soll etwas dazu beitragen. Sie möchten mit Ihrer Gesprächspartnerin an diesem Hoffest teilnehmen.": {
+      "title": "Hoffest",
+      "sections": [
+        {
+          "heading": "Einleitung",
+          "turns": [
+            "P1: Hallo! Du weißt ja, dass am nächsten Samstag unser Hoffest stattfindet. Wir möchten etwas dazu beitragen. Was meinst du?",
+            "P2: Das ist eine gute Idee. Lass uns gemeinsam überlegen."
+          ]
+        },
+        {
+          "heading": "Essen",
+          "turns": [
+            "P1: Was könnten wir zum Essen vorbereiten?",
+            "P2: Ich schlage vor, dass wir einen Kartoffelsalat zubereiten, weil das lecker ist und nicht viel Zeit kostet. Was hältst du davon?",
+            "P1: Ich könnte auch einen Kuchen backen."
+          ]
+        },
+        {
+          "heading": "Getränke",
+          "turns": [
+            "P1: Welche Getränke sollten wir besorgen?",
+            "P2: Was hältst du davon, wenn wir Wasser und Limonade besorgen? Dann haben wir genug zu trinken.",
+            "P1: Das reicht bestimmt."
+          ]
+        },
+        {
+          "heading": "Einkaufen",
+          "turns": [
+            "P1: Wer kauft was und wo?",
+            "P2: Ich könnte die Zutaten bei einem Supermarkt kaufen, weil es dort eine gute Auswahl gibt. Könntest du dich um die Getränke kümmern?",
+            "P1: Ja, das übernehme ich."
+          ]
+        },
+        {
+          "heading": "Kosten",
+          "turns": [
+            "P1: Wie viel sollte jeder bezahlen?",
+            "P2: Wir könnten die Kosten untereinander aufteilen. Ich denke, dass 10 Euro pro Person ausreichen würden. Bist du damit einverstanden?",
+            "P1: Das passt zu meinem Budget."
+          ]
+        },
+        {
+          "heading": "Programm / Aktivitäten",
+          "turns": [
+            "P1: Was könnten wir für das Programm organisieren?",
+            "P2: Wie wäre es, wenn wir ein Spiel für die Kinder organisieren? Dadurch können alle Spaß haben. Was meinst du?",
+            "P1: Das macht das Fest interessanter."
+          ]
+        },
+        {
+          "heading": "Schlechtes Wetter",
+          "turns": [
+            "P1: Was machen wir, wenn das Wetter schlecht wird?",
+            "P2: Falls das Wetter schlecht wird, könnten wir stattdessen im Gemeinschaftsraum feiern. So haben wir eine Alternative. Was meinst du?",
+            "P1: Gut, dann sind wir vorbereitet."
+          ]
+        },
+        {
+          "heading": "Zusammenfassung und Abschluss",
+          "turns": [
+            "P1: Also, ich denke, wir haben alles besprochen. Wir bringen Salat, Kuchen und Getränke mit, teilen die Kosten und haben einen Plan für Regen.",
+            "P2: Genau, dann machen wir es so. Ich freue mich schon!",
+            "P1: Ich freue mich auch schon. Bis dann!"
+          ]
+        }
+      ],
+      "page": 7
+    },
+    "Sie wollen am letzten Kurstag in der Schule zusammen feiern. Gemeinsam mit Ihrer Prüfungspartnerin wollen Sie für diese Party etwas kochen.": {
+      "title": "Feier am letzten Kurstag",
+      "sections": [
+        {
+          "heading": "Einleitung",
+          "turns": [
+            "P1: Hallo! Du weißt ja, dass unser Kurs bald endet. Wir möchten für die Feier etwas kochen. Was meinst du?",
+            "P2: Das ist eine gute Idee. Lass uns gemeinsam überlegen."
+          ]
+        },
+        {
+          "heading": "Essen",
+          "turns": [
+            "P1: Was könnten wir zum Essen vorbereiten?",
+            "P2: Ich schlage vor, dass wir Nudelsalat zubereiten, weil das lecker ist und nicht viel Zeit kostet. Was hältst du davon?",
+            "P1: Das lässt sich gut transportieren."
+          ]
+        },
+        {
+          "heading": "Einkaufen",
+          "turns": [
+            "P1: Wer kauft was und wo?",
+            "P2: Ich könnte die Zutaten bei einem Supermarkt kaufen, weil es dort eine gute Auswahl gibt. Könntest du dich um die Getränke kümmern?",
+            "P1: Ja, ich besorge sie."
+          ]
+        },
+        {
+          "heading": "Getränke",
+          "turns": [
+            "P1: Welche Getränke sollten wir besorgen?",
+            "P2: Was hältst du davon, wenn wir Wasser und Orangensaft besorgen? Dann haben wir genug zu trinken.",
+            "P1: Das klingt gut."
+          ]
+        },
+        {
+          "heading": "Programm / Aktivitäten",
+          "turns": [
+            "P1: Was könnten wir für das Programm organisieren?",
+            "P2: Wie wäre es, wenn wir ein Quiz über unseren Deutschkurs organisieren? Dadurch können alle Spaß haben. Was meinst du?",
+            "P1: Wir könnten auch gemeinsame Fotos machen."
+          ]
+        },
+        {
+          "heading": "Zusammenfassung und Abschluss",
+          "turns": [
+            "P1: Also, ich denke, wir haben alles besprochen. Wir machen Nudelsalat, kaufen Getränke und organisieren ein Quiz.",
+            "P2: Genau, dann machen wir es so. Ich freue mich schon!",
+            "P1: Ich freue mich auch schon. Bis dann!"
+          ]
+        }
+      ],
+      "page": 8
+    },
+    "Die Sprachschule hat bald 10-jähriges Jubiläum. Deshalb soll es ein großes Fest geben. Sie organisieren zusammen, was Ihr Kurs für dieses Fest macht.": {
+      "title": "Jubiläum der Sprachschule",
+      "sections": [
+        {
+          "heading": "Einleitung",
+          "turns": [
+            "P1: Hallo! Du weißt ja, dass unsere Sprachschule bald ihr zehnjähriges Jubiläum feiert. Unser Kurs möchte etwas beitragen. Was meinst du?",
+            "P2: Das ist eine gute Idee. Lass uns gemeinsam überlegen."
+          ]
+        },
+        {
+          "heading": "Essen",
+          "turns": [
+            "P1: Was könnten wir zum Essen vorbereiten?",
+            "P2: Ich schlage vor, dass wir einen Kuchen zubereiten, weil das lecker ist und nicht viel Zeit kostet. Was hältst du davon?",
+            "P1: Wir könnten auch kleine Snacks mitbringen."
+          ]
+        },
+        {
+          "heading": "Getränke",
+          "turns": [
+            "P1: Welche Getränke sollten wir besorgen?",
+            "P2: Was hältst du davon, wenn wir Wasser und Saft besorgen? Dann haben wir genug zu trinken.",
+            "P1: Das passt gut."
+          ]
+        },
+        {
+          "heading": "Programm / Aktivitäten",
+          "turns": [
+            "P1: Was könnten wir für das Programm organisieren?",
+            "P2: Wie wäre es, wenn wir ein Sprachquiz organisieren? Dadurch können alle Spaß haben. Was meinst du?",
+            "P1: Das ist eine tolle Idee."
+          ]
+        },
+        {
+          "heading": "Musik",
+          "turns": [
+            "P1: Welche Musik könnten wir spielen?",
+            "P2: Wir könnten einen Musiker aus unserem Kurs einladen oder fröhliche Musik spielen, damit eine gute Stimmung entsteht. Was hältst du davon?",
+            "P1: Ich würde lieber Musik aus verschiedenen Ländern spielen.",
+            "P2: Einverstanden."
+          ]
+        },
+        {
+          "heading": "Aufgabenverteilung",
+          "turns": [
+            "P1: Wer übernimmt welche Aufgabe?",
+            "P2: Damit wir Zeit sparen, könnten wir die Aufgaben untereinander aufteilen. Ich kümmere mich um das Essen und du könntest die Musik und das Quiz übernehmen. Bist du damit einverstanden?",
+            "P1: Ja, das mache ich."
+          ]
+        },
+        {
+          "heading": "Zusammenfassung und Abschluss",
+          "turns": [
+            "P1: Also, ich denke, wir haben alles besprochen. Unser Kurs bringt Essen und Getränke mit. Wir organisieren Musik und ein Quiz und teilen die Aufgaben.",
+            "P2: Genau, dann machen wir es so. Ich freue mich schon!",
+            "P1: Ich freue mich auch schon. Bis dann!"
+          ]
+        }
+      ],
+      "page": 9
+    },
+    "Sie sind beide am folgenden Wochenende zu einer Hochzeitsfeier eingeladen. Die Hochzeit findet in Neuburg statt, das etwa 100 km von Ihnen entfernt liegt.": {
+      "title": "Hochzeitsfeier in Neuburg",
+      "sections": [
+        {
+          "heading": "Einleitung",
+          "turns": [
+            "P1: Hallo! Du weißt ja, dass wir am Wochenende zur Hochzeit in Neuburg eingeladen sind. Wir müssen die Fahrt vorbereiten. Was meinst du?",
+            "P2: Das ist eine gute Idee. Lass uns gemeinsam überlegen."
+          ]
+        },
+        {
+          "heading": "Verkehrsmittel",
+          "turns": [
+            "P1: Wie könnten wir dorthin fahren?",
+            "P2: Ich schlage vor, dass wir mit dem Zug fahren, weil das für uns praktisch ist. Was hältst du davon?",
+            "P1: Das ist bequem, aber wir sollten die Verbindung prüfen."
+          ]
+        },
+        {
+          "heading": "Stadtplan / Weg",
+          "turns": [
+            "P1: Wie finden wir den richtigen Weg?",
+            "P2: Ich schlage vor, dass wir eine Karten-App benutzen, damit wir uns besser orientieren können und den richtigen Weg finden.",
+            "P1: Dann finden wir den Veranstaltungsort leichter."
+          ]
+        },
+        {
+          "heading": "Geschenk",
+          "turns": [
+            "P1: Welches Geschenk sollten wir kaufen?",
+            "P2: Wir könnten ein Geldgeschenk als Geschenk kaufen. Ich denke, dass das Brautpaar sich darüber freuen würde. Was meinst du?",
+            "P1: Das finde ich gut."
+          ]
+        },
+        {
+          "heading": "Kleidung",
+          "turns": [
+            "P1: Was sollten wir anziehen?",
+            "P2: Ich würde vorschlagen, dass wir elegante Kleidung tragen, weil das gut zu diesem Anlass passt.",
+            "P1: Ich habe schon etwas Passendes."
+          ]
+        },
+        {
+          "heading": "Treffpunkt",
+          "turns": [
+            "P1: Wo und wann könnten wir uns treffen?",
+            "P2: Wir könnten uns am Bahnhof um 10 Uhr treffen, weil dieser Ort für uns gut erreichbar ist. Passt dir das?",
+            "P1: Ja, dann können wir gemeinsam losfahren."
+          ]
+        },
+        {
+          "heading": "Zusammenfassung und Abschluss",
+          "turns": [
+            "P1: Also, ich denke, wir haben alles besprochen. Wir treffen uns um 10 Uhr am Bahnhof, fahren mit dem Zug und nehmen ein Geldgeschenk mit.",
+            "P2: Genau, dann machen wir es so. Ich freue mich schon!",
+            "P1: Ich freue mich auch schon. Bis dann!"
+          ]
+        }
+      ],
+      "page": 10
+    },
+    "Am Samstag ist der Kindertag. Da Sie Kinder sehr lieben, möchten Sie ein Kinderfest für sie organisieren.": {
+      "title": "Kinderfest",
+      "sections": [
+        {
+          "heading": "Einleitung",
+          "turns": [
+            "P1: Hallo! Du weißt ja, dass am Samstag Kindertag ist. Wir möchten ein Fest für die Kinder organisieren. Was meinst du?",
+            "P2: Das ist eine gute Idee. Lass uns gemeinsam überlegen."
+          ]
+        },
+        {
+          "heading": "Wann?",
+          "turns": [
+            "P1: Wann könnten wir das machen?",
+            "P2: Ich schlage vor, dass wir das am Samstag um 14 Uhr machen, weil wir dann genug Zeit haben. Was meinst du?",
+            "P1: Das passt gut zum Kindertag."
+          ]
+        },
+        {
+          "heading": "Wo?",
+          "turns": [
+            "P1: Wo könnten wir das machen?",
+            "P2: Wie wäre es, wenn wir das im Stadtpark machen? Ich denke, dass dieser Ort gut geeignet ist. Was hältst du davon?",
+            "P1: Dort können die Kinder draußen spielen."
+          ]
+        },
+        {
+          "heading": "Programm / Aktivitäten",
+          "turns": [
+            "P1: Was könnten wir für das Programm organisieren?",
+            "P2: Wie wäre es, wenn wir lustige Spiele und einen Malwettbewerb organisieren? Dadurch können alle Spaß haben. Was meinst du?",
+            "P1: Wir sollten auch kleine Preise vorbereiten."
+          ]
+        },
+        {
+          "heading": "Was mitbringen?",
+          "turns": [
+            "P1: Was sollten wir mitbringen?",
+            "P2: Ich denke, dass wir Spielmaterial, Snacks und Wasser mitbringen sollten, weil wir das wahrscheinlich brauchen werden. Fällt dir noch etwas ein?",
+            "P1: Ich bringe die Malstifte mit."
+          ]
+        },
+        {
+          "heading": "Hilfe",
+          "turns": [
+            "P1: Wer könnte uns helfen?",
+            "P2: Wir könnten unsere Freunde um Hilfe bitten. Dadurch können wir Zeit sparen und alles schneller erledigen. Was hältst du davon?",
+            "P1: Dann können wir die Kinder besser betreuen."
+          ]
+        },
+        {
+          "heading": "Zusammenfassung und Abschluss",
+          "turns": [
+            "P1: Also, ich denke, wir haben alles besprochen. Wir feiern am Samstag um 14 Uhr im Park und organisieren Spiele, Malen und kleine Snacks.",
+            "P2: Genau, dann machen wir es so. Ich freue mich schon!",
+            "P1: Ich freue mich auch schon. Bis dann!"
+          ]
+        }
+      ],
+      "page": 11
+    },
+    "Der Kurs geht zu Ende. Sie möchten mit anderen Kursteilnehmenden ein Picknick in den Ferien veranstalten. Als Überraschungsgast möchten Sie einen Musiker einladen.": {
+      "title": "Picknick mit Überraschungsgast",
+      "sections": [
+        {
+          "heading": "Einleitung",
+          "turns": [
+            "P1: Hallo! Du weißt ja, dass unser Kurs bald zu Ende geht. Wir möchten in den Ferien ein Picknick mit einem Musiker organisieren. Was meinst du?",
+            "P2: Das ist eine gute Idee. Lass uns gemeinsam überlegen."
+          ]
+        },
+        {
+          "heading": "Wann?",
+          "turns": [
+            "P1: Wann könnten wir das machen?",
+            "P2: Ich schlage vor, dass wir das am Samstag um 12 Uhr machen, weil wir dann genug Zeit haben. Was meinst du?",
+            "P1: Das passt mir gut."
+          ]
+        },
+        {
+          "heading": "Wo?",
+          "turns": [
+            "P1: Wo könnten wir das machen?",
+            "P2: Wie wäre es, wenn wir das im Stadtpark machen? Ich denke, dass dieser Ort gut geeignet ist. Was hältst du davon?",
+            "P1: Dort gibt es viel Platz."
+          ]
+        },
+        {
+          "heading": "Verkehrsmittel",
+          "turns": [
+            "P1: Wie könnten wir dorthin fahren?",
+            "P2: Ich schlage vor, dass wir mit dem Bus fahren, weil das für uns praktisch ist. Was hältst du davon?",
+            "P1: Einverstanden."
+          ]
+        },
+        {
+          "heading": "Was mitbringen?",
+          "turns": [
+            "P1: Was sollten wir mitbringen?",
+            "P2: Ich denke, dass wir Decken, Sandwiches und Wasser mitbringen sollten, weil wir das wahrscheinlich brauchen werden. Fällt dir noch etwas ein?",
+            "P1: Ich bringe auch Obst mit."
+          ]
+        },
+        {
+          "heading": "Musik",
+          "turns": [
+            "P1: Welche Musik könnten wir spielen?",
+            "P2: Wir könnten einen Gitarristen aus unserem Bekanntenkreis einladen oder ruhige Musik spielen, damit eine gute Stimmung entsteht. Was hältst du davon?",
+            "P1: Live-Musik wäre besonders schön.",
+            "P2: Dann fragen wir ihn."
+          ]
+        },
+        {
+          "heading": "Zusammenfassung und Abschluss",
+          "turns": [
+            "P1: Also, ich denke, wir haben alles besprochen. Wir machen am Samstag ein Picknick im Park, fahren mit dem Bus und fragen den Gitarristen.",
+            "P2: Genau, dann machen wir es so. Ich freue mich schon!",
+            "P1: Ich freue mich auch schon. Bis dann!"
+          ]
+        }
+      ],
+      "page": 12
+    },
+    "Sie wollen am Wochenende mit Freunden grillen. Planen Sie gemeinsam mit Ihrer Gesprächspartnerin, was Sie tun müssen.": {
+      "title": "Grillen mit Freunden",
+      "sections": [
+        {
+          "heading": "Einleitung",
+          "turns": [
+            "P1: Hallo! Du weißt ja, dass wir am Wochenende mit Freunden grillen möchten. Wir müssen alles planen. Was meinst du?",
+            "P2: Das ist eine gute Idee. Lass uns gemeinsam überlegen."
+          ]
+        },
+        {
+          "heading": "Wo?",
+          "turns": [
+            "P1: Wo könnten wir das machen?",
+            "P2: Wie wäre es, wenn wir das auf einem öffentlichen Grillplatz machen? Ich denke, dass dieser Ort gut geeignet ist. Was hältst du davon?",
+            "P1: Wir sollten prüfen, ob Grillen dort erlaubt ist."
+          ]
+        },
+        {
+          "heading": "Wann?",
+          "turns": [
+            "P1: Wann könnten wir das machen?",
+            "P2: Ich schlage vor, dass wir das am Samstag um 16 Uhr machen, weil wir dann genug Zeit haben. Was meinst du?",
+            "P1: Das passt gut."
+          ]
+        },
+        {
+          "heading": "Grillen",
+          "turns": [
+            "P1: Was könnten wir grillen?",
+            "P2: Ich schlage vor, dass wir Gemüse und Würstchen grillen, weil das lecker ist und nicht viel Zeit kostet. Was hältst du davon?",
+            "P1: Gute Idee. Ich bringe auch Brot mit."
+          ]
+        },
+        {
+          "heading": "Personenzahl",
+          "turns": [
+            "P1: Wie viele Leute sollten wir einladen?",
+            "P2: Ich denke, dass wir ungefähr 8 Personen einladen sollten, damit die Organisation nicht zu kompliziert wird. Was meinst du?",
+            "P1: Das ist überschaubar."
+          ]
+        },
+        {
+          "heading": "Getränke",
+          "turns": [
+            "P1: Welche Getränke sollten wir besorgen?",
+            "P2: Was hältst du davon, wenn wir Wasser und Limonade besorgen? Dann haben wir genug zu trinken.",
+            "P1: Ich kann die Getränke besorgen."
+          ]
+        },
+        {
+          "heading": "Zusammenfassung und Abschluss",
+          "turns": [
+            "P1: Also, ich denke, wir haben alles besprochen. Wir grillen am Samstag um 16 Uhr mit acht Freunden und bringen Gemüse, Würstchen und Getränke mit.",
+            "P2: Genau, dann machen wir es so. Ich freue mich schon!",
+            "P1: Ich freue mich auch schon. Bis dann!"
+          ]
+        }
+      ],
+      "page": 13
+    },
+    "Sie wollen mit einem Freund am nächsten Samstag einen Ausflug machen. Planen Sie, was Sie tun möchten.": {
+      "title": "Ausflug mit einem Freund",
+      "sections": [
+        {
+          "heading": "Einleitung",
+          "turns": [
+            "P1: Hallo! Du weißt ja, dass wir am nächsten Samstag einen Ausflug machen möchten. Wir müssen unser Ziel und die Aktivitäten planen. Was meinst du?",
+            "P2: Das ist eine gute Idee. Lass uns gemeinsam überlegen."
+          ]
+        },
+        {
+          "heading": "Wohin?",
+          "turns": [
+            "P1: Wohin könnten wir fahren?",
+            "P2: Ich würde vorschlagen, dass wir nach Ifrane fahren, weil es dort viel zu entdecken gibt. Was meinst du?",
+            "P1: Dort ist die Natur sehr schön."
+          ]
+        },
+        {
+          "heading": "Wie lange?",
+          "turns": [
+            "P1: Wie lange sollten wir dafür einplanen?",
+            "P2: Meiner Meinung nach wären sechs Stunden genug, damit wir alles in Ruhe machen können. Was denkst du?",
+            "P1: Das reicht für einen Tagesausflug."
+          ]
+        },
+        {
+          "heading": "Verkehrsmittel",
+          "turns": [
+            "P1: Wie könnten wir dorthin fahren?",
+            "P2: Ich schlage vor, dass wir mit dem Bus fahren, weil das für uns praktisch ist. Was hältst du davon?",
+            "P1: Das ist günstig."
+          ]
+        },
+        {
+          "heading": "Aktivitäten",
+          "turns": [
+            "P1: Was könnten wir dort machen?",
+            "P2: Wir könnten spazieren gehen und Fotos machen. Was meinst du?",
+            "P1: Gerne, ich mag die Natur."
+          ]
+        },
+        {
+          "heading": "Was mitbringen?",
+          "turns": [
+            "P1: Was sollten wir mitbringen?",
+            "P2: Ich denke, dass wir Wasser, Snacks und eine Jacke mitbringen sollten, weil wir das wahrscheinlich brauchen werden. Fällt dir noch etwas ein?",
+            "P1: Ich nehme auch meine Kamera mit."
+          ]
+        },
+        {
+          "heading": "Aufgabenverteilung",
+          "turns": [
+            "P1: Wer übernimmt welche Aufgabe?",
+            "P2: Damit wir Zeit sparen, könnten wir die Aufgaben untereinander aufteilen. Ich kümmere mich um die Busverbindung und du könntest die Verpflegung übernehmen. Bist du damit einverstanden?",
+            "P1: Einverstanden."
+          ]
+        },
+        {
+          "heading": "Zusammenfassung und Abschluss",
+          "turns": [
+            "P1: Also, ich denke, wir haben alles besprochen. Wir fahren am Samstag mit dem Bus nach Ifrane, bleiben etwa sechs Stunden und teilen die Vorbereitung auf.",
+            "P2: Genau, dann machen wir es so. Ich freue mich schon!",
+            "P1: Ich freue mich auch schon. Bis dann!"
+          ]
+        }
+      ],
+      "page": 14
+    },
+    "Mit deiner Schulklasse und deinem Lehrer möchtet ihr eine Klassenfahrt machen. Es ist aber noch nicht klar, wohin die Fahrt gehen soll.": {
+      "title": "Klassenfahrt",
+      "sections": [
+        {
+          "heading": "Einleitung",
+          "turns": [
+            "P1: Hallo! Du weißt ja, dass wir mit unserer Klasse und unserem Lehrer eine Klassenfahrt machen möchten. Das Ziel steht noch nicht fest. Was meinst du?",
+            "P2: Das ist eine gute Idee. Lass uns gemeinsam überlegen."
+          ]
+        },
+        {
+          "heading": "Wohin?",
+          "turns": [
+            "P1: Wohin könnten wir fahren?",
+            "P2: Ich würde vorschlagen, dass wir nach Rabat fahren, weil es dort viel zu entdecken gibt. Was meinst du?",
+            "P1: Dort gibt es viele Sehenswürdigkeiten."
+          ]
+        },
+        {
+          "heading": "Wann?",
+          "turns": [
+            "P1: Wann könnten wir das machen?",
+            "P2: Ich schlage vor, dass wir das am Freitag um 8 Uhr machen, weil wir dann genug Zeit haben. Was meinst du?",
+            "P1: Das passt gut."
+          ]
+        },
+        {
+          "heading": "Wie lange?",
+          "turns": [
+            "P1: Wie lange sollten wir dafür einplanen?",
+            "P2: Meiner Meinung nach wären zwei Tage genug, damit wir alles in Ruhe machen können. Was denkst du?",
+            "P1: Dann haben wir genug Zeit."
+          ]
+        },
+        {
+          "heading": "Übernachtung",
+          "turns": [
+            "P1: Wo könnten wir übernachten?",
+            "P2: Wie wäre es, wenn wir in einer Jugendherberge übernachten? Wir könnten uns vorher über die Preise informieren. Was meinst du?",
+            "P1: Das ist meist günstiger als ein Hotel."
+          ]
+        },
+        {
+          "heading": "Kosten",
+          "turns": [
+            "P1: Wie viel sollte jeder bezahlen?",
+            "P2: Wir könnten die Kosten untereinander aufteilen. Ich denke, dass 50 Euro pro Person ausreichen würden. Bist du damit einverstanden?",
+            "P1: Wir sollten vorher die tatsächlichen Preise prüfen."
+          ]
+        },
+        {
+          "heading": "Abendprogramm",
+          "turns": [
+            "P1: Was könnten wir am Abend machen?",
+            "P2: Am Abend könnten wir gemeinsam essen und danach einen Spaziergang machen. So können wir den Tag schön ausklingen lassen.",
+            "P1: Das gefällt mir."
+          ]
+        },
+        {
+          "heading": "Zusammenfassung und Abschluss",
+          "turns": [
+            "P1: Also, ich denke, wir haben alles besprochen. Wir planen zwei Tage in Rabat ab Freitag, suchen eine Jugendherberge und prüfen die Kosten.",
+            "P2: Genau, dann machen wir es so. Ich freue mich schon!",
+            "P1: Ich freue mich auch schon. Bis dann!"
+          ]
+        }
+      ],
+      "page": 15
+    },
+    "Sie möchten eine zweitägige Wanderung in die Berge mit unseren Freunden machen.": {
+      "title": "Wanderung in den Bergen",
+      "sections": [
+        {
+          "heading": "Einleitung",
+          "turns": [
+            "P1: Hallo! Du weißt ja, dass wir mit unseren Freunden eine zweitägige Wanderung in die Berge machen möchten. Lass uns gemeinsam alles planen. Was meinst du?",
+            "P2: Das ist eine gute Idee. Lass uns gemeinsam überlegen."
+          ]
+        },
+        {
+          "heading": "Wann?",
+          "turns": [
+            "P1: Wann könnten wir das machen?",
+            "P2: Ich schlage vor, dass wir das am Samstag um 8 Uhr machen, weil wir dann genug Zeit haben. Was meinst du?",
+            "P1: So können wir früh starten."
+          ]
+        },
+        {
+          "heading": "Wo?",
+          "turns": [
+            "P1: Wo könnten wir das machen?",
+            "P2: Wie wäre es, wenn wir das im Mittleren Atlas machen? Ich denke, dass dieser Ort gut geeignet ist. Was hältst du davon?",
+            "P1: Dort gibt es schöne Wanderwege."
+          ]
+        },
+        {
+          "heading": "Camping / Zelt",
+          "turns": [
+            "P1: Wo und wie könnten wir campen?",
+            "P2: Wie wäre es, wenn wir auf einem offiziellen Campingplatz in Zelten übernachten? Wir könnten uns vorher über die Preise informieren.",
+            "P1: Gute Idee, wir sollten auch Schlafsäcke mitnehmen."
+          ]
+        },
+        {
+          "heading": "Abendprogramm",
+          "turns": [
+            "P1: Was könnten wir am Abend machen?",
+            "P2: Am Abend könnten wir gemeinsam essen und danach Gesellschaftsspiele spielen. So können wir den Tag schön ausklingen lassen.",
+            "P1: Das wäre gemütlich."
+          ]
+        },
+        {
+          "heading": "Zusammenfassung und Abschluss",
+          "turns": [
+            "P1: Also, ich denke, wir haben alles besprochen. Wir starten Samstag um 8 Uhr, wandern zwei Tage und übernachten auf einem Campingplatz.",
+            "P2: Genau, dann machen wir es so. Ich freue mich schon!",
+            "P1: Ich freue mich auch schon. Bis dann!"
+          ]
+        }
+      ],
+      "page": 16
+    },
+    "Werden viele Konzerte bald stattfinden und Sie möchten ein Konzert besuchen.": {
+      "title": "Konzertbesuch",
+      "sections": [
+        {
+          "heading": "Einleitung",
+          "turns": [
+            "P1: Hallo! Du weißt ja, dass bald viele Konzerte stattfinden. Wir möchten gemeinsam eines besuchen. Was meinst du?",
+            "P2: Das ist eine gute Idee. Lass uns gemeinsam überlegen."
+          ]
+        },
+        {
+          "heading": "Konzert",
+          "turns": [
+            "P1: Welches Konzert sollten wir besuchen?",
+            "P2: Wie wäre es mit einem Rockkonzert? Ich finde diese Musik besonders interessant.",
+            "P1: Das klingt gut."
+          ]
+        },
+        {
+          "heading": "Tickets",
+          "turns": [
+            "P1: Wo sollten wir die Tickets kaufen?",
+            "P2: Wir könnten die Tickets im Internet kaufen. So können wir alles im Voraus organisieren. Was meinst du?",
+            "P1: Dann müssen wir nicht an der Abendkasse warten."
+          ]
+        },
+        {
+          "heading": "Kleidung",
+          "turns": [
+            "P1: Was sollten wir anziehen?",
+            "P2: Ich würde vorschlagen, dass wir bequeme Kleidung tragen, weil das gut zu diesem Anlass passt.",
+            "P1: Das passt zu einem Rockkonzert."
+          ]
+        },
+        {
+          "heading": "Treffpunkt",
+          "turns": [
+            "P1: Wo und wann könnten wir uns treffen?",
+            "P2: Wir könnten uns vor dem Konzertsaal um 19 Uhr treffen, weil dieser Ort für uns gut erreichbar ist. Passt dir das?",
+            "P1: Ja, so kommen wir pünktlich."
+          ]
+        },
+        {
+          "heading": "Zusammenfassung und Abschluss",
+          "turns": [
+            "P1: Also, ich denke, wir haben alles besprochen. Wir besuchen ein Rockkonzert, kaufen die Tickets online und treffen uns um 19 Uhr vor dem Konzertsaal.",
+            "P2: Genau, dann machen wir es so. Ich freue mich schon!",
+            "P1: Ich freue mich auch schon. Bis dann!"
+          ]
+        }
+      ],
+      "page": 17
+    },
+    "Morgen findet der Tag der offenen Tür der Museen in Ihrer Stadt statt, und Ihr Freund und Sie möchten einen Museumsbesuch organisieren.": {
+      "title": "Museumsbesuch",
+      "sections": [
+        {
+          "heading": "Einleitung",
+          "turns": [
+            "P1: Hallo! Du weißt ja, dass morgen der Tag der offenen Tür der Museen stattfindet. Wir möchten ein Museum besuchen. Was meinst du?",
+            "P2: Das ist eine gute Idee. Lass uns gemeinsam überlegen."
+          ]
+        },
+        {
+          "heading": "Treffpunkt",
+          "turns": [
+            "P1: Wo und wann könnten wir uns treffen?",
+            "P2: Wir könnten uns vor dem Museum um 10 Uhr treffen, weil dieser Ort für uns gut erreichbar ist. Passt dir das?",
+            "P1: Das passt mir gut."
+          ]
+        },
+        {
+          "heading": "Museum",
+          "turns": [
+            "P1: Welches Museum sollten wir besuchen?",
+            "P2: Wir könnten das Stadtmuseum besichtigen, weil dieser Ort besonders interessant ist. Was hältst du davon?",
+            "P1: Gerne, ich interessiere mich für Geschichte."
+          ]
+        },
+        {
+          "heading": "Was mitbringen?",
+          "turns": [
+            "P1: Was sollten wir mitbringen?",
+            "P2: Ich denke, dass wir Wasser und belegte Brote mitbringen sollten, weil wir das wahrscheinlich brauchen werden. Fällt dir noch etwas ein?",
+            "P1: Das ist praktisch."
+          ]
+        },
+        {
+          "heading": "Informationen",
+          "turns": [
+            "P1: Wo können wir Informationen finden?",
+            "P2: Ich schlage vor, dass wir uns über das Museumsprogramm im Internet informieren, weil wir dort viele Informationen finden können.",
+            "P1: Ich schaue heute Abend nach."
+          ]
+        },
+        {
+          "heading": "Zusammenfassung und Abschluss",
+          "turns": [
+            "P1: Also, ich denke, wir haben alles besprochen. Wir besuchen morgen das Stadtmuseum, treffen uns um 10 Uhr und informieren uns vorher über das Programm.",
+            "P2: Genau, dann machen wir es so. Ich freue mich schon!",
+            "P1: Ich freue mich auch schon. Bis dann!"
+          ]
+        }
+      ],
+      "page": 18
+    },
+    "Unser neuer Kollege hat sich in unserem Kurs angemeldet, und ich möchte am Wochenende mit ihm spazieren gehen.": {
+      "title": "Spaziergang mit einem neuen Kollegen",
+      "sections": [
+        {
+          "heading": "Einleitung",
+          "turns": [
+            "P1: Hallo! Du weißt ja, dass wir einen neuen Kollegen im Deutschkurs haben. Wir möchten am Wochenende mit ihm spazieren gehen. Was meinst du?",
+            "P2: Das ist eine gute Idee. Lass uns gemeinsam überlegen."
+          ]
+        },
+        {
+          "heading": "Ort",
+          "turns": [
+            "P1: Welchen Ort sollten wir für den Spaziergang wählen?",
+            "P2: Wie wäre es, wenn wir im Stadtpark spazieren gehen? Dort ist es ruhig.",
+            "P1: Das finde ich gut."
+          ]
+        },
+        {
+          "heading": "Treffpunkt",
+          "turns": [
+            "P1: Wo und wann könnten wir uns treffen?",
+            "P2: Wir könnten uns am Eingang des Stadtparks um 15 Uhr treffen, weil dieser Ort für uns gut erreichbar ist. Passt dir das?",
+            "P1: Passt gut."
+          ]
+        },
+        {
+          "heading": "Wie lange?",
+          "turns": [
+            "P1: Wie lange sollten wir dafür einplanen?",
+            "P2: Meiner Meinung nach wären zwei Stunden genug, damit wir alles in Ruhe machen können. Was denkst du?",
+            "P1: Das ist genug."
+          ]
+        },
+        {
+          "heading": "Schlechtes Wetter",
+          "turns": [
+            "P1: Was machen wir, wenn das Wetter schlecht wird?",
+            "P2: Falls das Wetter schlecht wird, könnten wir stattdessen in einem Café zusammensitzen. So haben wir eine Alternative. Was meinst du?",
+            "P1: So können wir uns trotzdem kennenlernen."
+          ]
+        },
+        {
+          "heading": "Zusammenfassung und Abschluss",
+          "turns": [
+            "P1: Also, ich denke, wir haben alles besprochen. Wir treffen uns am Wochenende um 15 Uhr am Parkeingang und gehen zwei Stunden spazieren. Bei Regen gehen wir ins Café.",
+            "P2: Genau, dann machen wir es so. Ich freue mich schon!",
+            "P1: Ich freue mich auch schon. Bis dann!"
+          ]
+        }
+      ],
+      "page": 19
+    },
+    "Ihre neue Mitschülerin im Sprachkurs weiß nichts in der Stadt, und Sie möchten eine Stadtführung und eine Willkommensparty für sie machen.": {
+      "title": "Stadtführung und Willkommensparty",
+      "sections": [
+        {
+          "heading": "Einleitung",
+          "turns": [
+            "P1: Hallo! Du weißt ja, dass unsere neue Mitschülerin die Stadt noch nicht kennt. Wir möchten ihr die Stadt zeigen und sie willkommen heißen. Was meinst du?",
+            "P2: Das ist eine gute Idee. Lass uns gemeinsam überlegen."
+          ]
+        },
+        {
+          "heading": "Route",
+          "turns": [
+            "P1: Welchen Weg könnten wir nehmen?",
+            "P2: Wir könnten am Hauptplatz beginnen und dann durch die Altstadt gehen.",
+            "P1: Das ist eine schöne Route."
+          ]
+        },
+        {
+          "heading": "Wie lange?",
+          "turns": [
+            "P1: Wie lange sollten wir dafür einplanen?",
+            "P2: Meiner Meinung nach wären drei Stunden genug, damit wir alles in Ruhe machen können. Was denkst du?",
+            "P1: Dann bleibt noch Zeit für die Party."
+          ]
+        },
+        {
+          "heading": "Sehenswürdigkeiten",
+          "turns": [
+            "P1: Was könnten wir besichtigen?",
+            "P2: Wir könnten das Stadtmuseum besichtigen, weil es dort viel zu entdecken gibt. Was hältst du davon?",
+            "P1: Dort lernt sie etwas über die Geschichte."
+          ]
+        },
+        {
+          "heading": "Essen",
+          "turns": [
+            "P1: Was könnten wir zum Essen vorbereiten?",
+            "P2: Ich schlage vor, dass wir kleine Snacks zubereiten, weil das lecker ist und nicht viel Zeit kostet. Was hältst du davon?",
+            "P1: Ich bringe einen Kuchen mit."
+          ]
+        },
+        {
+          "heading": "Getränke",
+          "turns": [
+            "P1: Welche Getränke sollten wir besorgen?",
+            "P2: Was hältst du davon, wenn wir Wasser und Saft besorgen? Dann haben wir genug zu trinken.",
+            "P1: Einverstanden."
+          ]
+        },
+        {
+          "heading": "Programm / Aktivitäten",
+          "turns": [
+            "P1: Was könnten wir für das Programm organisieren?",
+            "P2: Wie wäre es, wenn wir ein Kennenlernspiel organisieren? Dadurch können alle Spaß haben. Was meinst du?",
+            "P1: Wir könnten auch Musik über einen Lautsprecher abspielen."
+          ]
+        },
+        {
+          "heading": "Zusammenfassung und Abschluss",
+          "turns": [
+            "P1: Also, ich denke, wir haben alles besprochen. Wir zeigen ihr die Altstadt und das Museum und feiern danach mit Snacks, Musik und einem Spiel.",
+            "P2: Genau, dann machen wir es so. Ich freue mich schon!",
+            "P1: Ich freue mich auch schon. Bis dann!"
+          ]
+        }
+      ],
+      "page": 20
+    },
+    "Ein deutscher Fotograf möchte Ihre Stadt besuchen und Ihre Landmarken sehen.": {
+      "title": "Besuch eines deutschen Fotografen",
+      "sections": [
+        {
+          "heading": "Einleitung",
+          "turns": [
+            "P1: Hallo! Du weißt ja, dass ein deutscher Fotograf unsere Stadt besuchen möchte. Wir wollen seinen Besuch planen. Was meinst du?",
+            "P2: Das ist eine gute Idee. Lass uns gemeinsam überlegen."
+          ]
+        },
+        {
+          "heading": "Abholen",
+          "turns": [
+            "P1: Wer könnte unseren Gast abholen?",
+            "P2: Ich könnte ihn am Bahnhof um 10 Uhr abholen. Könntest du inzwischen einen Stadtplan vorbereiten?",
+            "P1: Ja, das kann ich machen."
+          ]
+        },
+        {
+          "heading": "Übernachtung",
+          "turns": [
+            "P1: Wo könnten wir übernachten?",
+            "P2: Wie wäre es, wenn wir in einem Hotel in der Altstadt übernachten? Wir könnten uns vorher über die Preise informieren. Was meinst du?",
+            "P1: Dort ist er nah an den Sehenswürdigkeiten."
+          ]
+        },
+        {
+          "heading": "Sehenswürdigkeiten",
+          "turns": [
+            "P1: Was könnten wir besichtigen?",
+            "P2: Wir könnten die Altstadt besichtigen, weil es dort viel zu entdecken gibt. Was hältst du davon?",
+            "P1: Dort kann er schöne Fotos machen."
+          ]
+        },
+        {
+          "heading": "Abendprogramm",
+          "turns": [
+            "P1: Was könnten wir am Abend machen?",
+            "P2: Am Abend könnten wir in einem traditionellen Restaurant essen und danach einen Spaziergang machen. So können wir den Tag schön ausklingen lassen.",
+            "P1: Das ist eine gute Idee."
+          ]
+        },
+        {
+          "heading": "Zusammenfassung und Abschluss",
+          "turns": [
+            "P1: Also, ich denke, wir haben alles besprochen. Wir holen ihn um 10 Uhr ab, schlagen ein Hotel in der Altstadt vor und zeigen ihm die Stadt.",
+            "P2: Genau, dann machen wir es so. Ich freue mich schon!",
+            "P1: Ich freue mich auch schon. Bis dann!"
+          ]
+        }
+      ],
+      "page": 21
+    },
+    "Eine Freundin von Ihnen ist für ein Wochenende in den Urlaub gefahren. Sie und Ihr Gesprächspartner sollen in dieser Zeit auf ihren 6-jährigen Sohn Philipp aufpassen.": {
+      "title": "Auf Philipp aufpassen",
+      "sections": [
+        {
+          "heading": "Einleitung",
+          "turns": [
+            "P1: Hallo! Du weißt ja, dass unsere Freundin am Wochenende verreist ist. Wir sollen auf ihren sechsjährigen Sohn Philipp aufpassen. Was meinst du?",
+            "P2: Das ist eine gute Idee. Lass uns gemeinsam überlegen."
+          ]
+        },
+        {
+          "heading": "Gutes Wetter",
+          "turns": [
+            "P1: Was könnten wir bei gutem Wetter machen?",
+            "P2: Wenn das Wetter schön ist, könnten wir draußen Ballspiele machen. Das wäre bestimmt eine gute Idee.",
+            "P1: Wir könnten auch auf den Spielplatz gehen."
+          ]
+        },
+        {
+          "heading": "Schlechtes Wetter",
+          "turns": [
+            "P1: Was machen wir, wenn das Wetter schlecht wird?",
+            "P2: Falls das Wetter schlecht wird, könnten wir stattdessen zu Hause malen und Brettspiele spielen. So haben wir eine Alternative. Was meinst du?",
+            "P1: Das macht ihm bestimmt Spaß."
+          ]
+        },
+        {
+          "heading": "Essen",
+          "turns": [
+            "P1: Was könnten wir zum Essen vorbereiten?",
+            "P2: Ich schlage vor, dass wir Nudeln mit Gemüse zubereiten, weil das lecker ist und nicht viel Zeit kostet. Was hältst du davon?",
+            "P1: Wir sollten vorher seine Mutter nach Allergien fragen."
+          ]
+        },
+        {
+          "heading": "Getränke",
+          "turns": [
+            "P1: Welche Getränke sollten wir besorgen?",
+            "P2: Was hältst du davon, wenn wir Wasser und Saft besorgen? Dann haben wir genug zu trinken.",
+            "P1: Einverstanden."
+          ]
+        },
+        {
+          "heading": "Abendprogramm",
+          "turns": [
+            "P1: Was könnten wir am Abend machen?",
+            "P2: Am Abend könnten wir eine Geschichte vorlesen und danach ihn zur vereinbarten Zeit ins Bett bringen. So können wir den Tag schön ausklingen lassen.",
+            "P1: Gut, wir halten uns an seine gewohnte Schlafenszeit."
+          ]
+        },
+        {
+          "heading": "Zusammenfassung und Abschluss",
+          "turns": [
+            "P1: Also, ich denke, wir haben alles besprochen. Wir spielen mit Philipp, sorgen für Essen und Getränke und halten uns an die Absprachen mit seiner Mutter.",
+            "P2: Genau, dann machen wir es so. Ich freue mich schon!",
+            "P1: Ich freue mich auch schon. Bis dann!"
+          ]
+        }
+      ],
+      "page": 22
+    },
+    "Eine befreundete Familie mit zwei kleinen Kindern zieht in eine neue Wohnung. Sie haben versprochen, beim Umzug zu helfen.": {
+      "title": "Einer Familie beim Umzug helfen",
+      "sections": [
+        {
+          "heading": "Einleitung",
+          "turns": [
+            "P1: Hallo! Du weißt ja, dass eine befreundete Familie mit zwei kleinen Kindern umzieht. Wir haben Hilfe versprochen. Was meinst du?",
+            "P2: Das ist eine gute Idee. Lass uns gemeinsam überlegen."
+          ]
+        },
+        {
+          "heading": "Wann?",
+          "turns": [
+            "P1: Wann könnten wir das machen?",
+            "P2: Ich schlage vor, dass wir das am Samstag um 9 Uhr machen, weil wir dann genug Zeit haben. Was meinst du?",
+            "P1: Da habe ich Zeit."
+          ]
+        },
+        {
+          "heading": "Möbeltransport",
+          "turns": [
+            "P1: Wie könnten wir die Möbel transportieren?",
+            "P2: Wir könnten einen kleinen Lkw mieten, um die Möbel und die anderen Sachen zu transportieren. Das wäre praktischer.",
+            "P1: Wir sollten vorher den Preis prüfen."
+          ]
+        },
+        {
+          "heading": "Hilfe",
+          "turns": [
+            "P1: Wer könnte uns helfen?",
+            "P2: Wir könnten zwei Freunde um Hilfe bitten. Dadurch können wir Zeit sparen und alles schneller erledigen. Was hältst du davon?",
+            "P1: Dann sind wir schneller fertig."
+          ]
+        },
+        {
+          "heading": "Essen",
+          "turns": [
+            "P1: Was könnten wir zum Essen vorbereiten?",
+            "P2: Ich schlage vor, dass wir Sandwiches zubereiten, weil das lecker ist und nicht viel Zeit kostet. Was hältst du davon?",
+            "P1: Das ist praktisch für die Helfer."
+          ]
+        },
+        {
+          "heading": "Getränke",
+          "turns": [
+            "P1: Welche Getränke sollten wir besorgen?",
+            "P2: Was hältst du davon, wenn wir Wasser und Saft besorgen? Dann haben wir genug zu trinken.",
+            "P1: Ich bringe die Getränke mit."
+          ]
+        },
+        {
+          "heading": "Kinderbetreuung",
+          "turns": [
+            "P1: Wer kümmert sich um die Kinder?",
+            "P2: Ich schlage vor, dass die Großmutter auf die Kinder aufpasst, während wir uns um den Umzug kümmern.",
+            "P1: Wenn sie Zeit hat, wäre das sehr hilfreich."
+          ]
+        },
+        {
+          "heading": "Zusammenfassung und Abschluss",
+          "turns": [
+            "P1: Also, ich denke, wir haben alles besprochen. Wir helfen Samstag ab 9 Uhr, mieten einen Lkw, fragen Freunde und organisieren Verpflegung und Kinderbetreuung.",
+            "P2: Genau, dann machen wir es so. Ich freue mich schon!",
+            "P1: Ich freue mich auch schon. Bis dann!"
+          ]
+        }
+      ],
+      "page": 23
+    },
+    "Am Wochenende möchten Sie und Ihre Mitschüler einen Kochevent mit Schülern einer anderen Klasse veranstalten.": {
+      "title": "Kochevent mit einer anderen Klasse",
+      "sections": [
+        {
+          "heading": "Einleitung",
+          "turns": [
+            "P1: Hallo! Du weißt ja, dass wir am Wochenende mit einer anderen Klasse ein Kochevent veranstalten möchten. Lass uns gemeinsam alles planen. Was meinst du?",
+            "P2: Das ist eine gute Idee. Lass uns gemeinsam überlegen."
+          ]
+        },
+        {
+          "heading": "Essen",
+          "turns": [
+            "P1: Was könnten wir zum Essen vorbereiten?",
+            "P2: Ich schlage vor, dass wir Nudeln mit Gemüse zubereiten, weil das lecker ist und nicht viel Zeit kostet. Was hältst du davon?",
+            "P1: Wir könnten auch einen Salat machen."
+          ]
+        },
+        {
+          "heading": "Wann?",
+          "turns": [
+            "P1: Wann könnten wir das machen?",
+            "P2: Ich schlage vor, dass wir das am Samstag um 14 Uhr machen, weil wir dann genug Zeit haben. Was meinst du?",
+            "P1: Das passt."
+          ]
+        },
+        {
+          "heading": "Wo?",
+          "turns": [
+            "P1: Wo könnten wir das machen?",
+            "P2: Wie wäre es, wenn wir das in der Schulküche machen? Ich denke, dass dieser Ort gut geeignet ist. Was hältst du davon?",
+            "P1: Wir sollten vorher um Erlaubnis bitten."
+          ]
+        },
+        {
+          "heading": "Einkaufen",
+          "turns": [
+            "P1: Wer kauft was und wo?",
+            "P2: Ich könnte die Nudeln und das Gemüse bei einem Supermarkt kaufen, weil es dort eine gute Auswahl gibt. Könntest du dich um die Getränke kümmern?",
+            "P1: Ja, das mache ich."
+          ]
+        },
+        {
+          "heading": "Aufgabenverteilung",
+          "turns": [
+            "P1: Wer übernimmt welche Aufgabe?",
+            "P2: Damit wir Zeit sparen, könnten wir die Aufgaben untereinander aufteilen. Ich kümmere mich um die Zutaten und du könntest die Tischvorbereitung übernehmen. Bist du damit einverstanden?",
+            "P1: Einverstanden."
+          ]
+        },
+        {
+          "heading": "Zusammenfassung und Abschluss",
+          "turns": [
+            "P1: Also, ich denke, wir haben alles besprochen. Wir kochen Samstag um 14 Uhr in der Schulküche, falls sie verfügbar ist, und teilen Einkauf und Vorbereitung auf.",
+            "P2: Genau, dann machen wir es so. Ich freue mich schon!",
+            "P1: Ich freue mich auch schon. Bis dann!"
+          ]
+        }
+      ],
+      "page": 24
+    },
+    "Sie möchten ein Abendessen für Ihre Freunde veranstalten.": {
+      "title": "Abendessen für Freunde",
+      "sections": [
+        {
+          "heading": "Einleitung",
+          "turns": [
+            "P1: Hallo! Du weißt ja, dass wir ein Abendessen für unsere Freunde veranstalten möchten. Lass uns gemeinsam alles planen. Was meinst du?",
+            "P2: Das ist eine gute Idee. Lass uns gemeinsam überlegen."
+          ]
+        },
+        {
+          "heading": "Wann?",
+          "turns": [
+            "P1: Wann könnten wir das machen?",
+            "P2: Ich schlage vor, dass wir das am Samstag um 19 Uhr machen, weil wir dann genug Zeit haben. Was meinst du?",
+            "P1: Das ist eine gute Zeit."
+          ]
+        },
+        {
+          "heading": "Wo?",
+          "turns": [
+            "P1: Wo könnten wir das machen?",
+            "P2: Wie wäre es, wenn wir das bei mir zu Hause machen? Ich denke, dass dieser Ort gut geeignet ist. Was hältst du davon?",
+            "P1: Einverstanden."
+          ]
+        },
+        {
+          "heading": "Rezept",
+          "turns": [
+            "P1: Welches Rezept könnten wir verwenden?",
+            "P2: Wie wäre es mit einem Rezept für Gemüselasagne? Es ist einfach und wir brauchen nicht viele Zutaten.",
+            "P1: Das schmeckt bestimmt gut."
+          ]
+        },
+        {
+          "heading": "Einkaufen",
+          "turns": [
+            "P1: Wer kauft was und wo?",
+            "P2: Ich könnte die Zutaten bei einem Supermarkt kaufen, weil es dort eine gute Auswahl gibt. Könntest du dich um die Getränke kümmern?",
+            "P1: Ja, ich besorge sie."
+          ]
+        },
+        {
+          "heading": "Einladung",
+          "turns": [
+            "P1: Wen sollten wir einladen und wie?",
+            "P2: Ich würde vorschlagen, dass wir unsere Freunde einladen und ihnen über WhatsApp eine Einladung schicken. Das wäre einfach und praktisch.",
+            "P1: Ich kann die Nachricht schreiben."
+          ]
+        },
+        {
+          "heading": "Zusammenfassung und Abschluss",
+          "turns": [
+            "P1: Also, ich denke, wir haben alles besprochen. Wir laden unsere Freunde für Samstag um 19 Uhr ein und bereiten Gemüselasagne zu.",
+            "P2: Genau, dann machen wir es so. Ich freue mich schon!",
+            "P1: Ich freue mich auch schon. Bis dann!"
+          ]
+        }
+      ],
+      "page": 25
+    },
+    "Sie haben einige Bekannte aus Ihrem Deutschkurs am Wochenende zu sich nach Hause eingeladen, weil Sie gemeinsam Deutsch lernen möchten.": {
+      "title": "Gemeinsam Deutsch lernen",
+      "sections": [
+        {
+          "heading": "Einleitung",
+          "turns": [
+            "P1: Hallo! Du weißt ja, dass wir am Wochenende mit einigen Bekannten aus unserem Deutschkurs lernen möchten. Lass uns gemeinsam alles planen. Was meinst du?",
+            "P2: Das ist eine gute Idee. Lass uns gemeinsam überlegen."
+          ]
+        },
+        {
+          "heading": "Wann?",
+          "turns": [
+            "P1: Wann könnten wir das machen?",
+            "P2: Ich schlage vor, dass wir das am Samstag um 10 Uhr machen, weil wir dann genug Zeit haben. Was meinst du?",
+            "P1: Da kann ich mich gut konzentrieren."
+          ]
+        },
+        {
+          "heading": "Lernmittel",
+          "turns": [
+            "P1: Welche Lernmittel sollten wir benutzen?",
+            "P2: Wir könnten unser B1-Lehrbuch und ein Grammatikbuch zum Lernen benutzen, weil wir damit selbstständig üben können. Was meinst du?",
+            "P1: Wir sollten besonders die Übungen zum Sprechen machen."
+          ]
+        },
+        {
+          "heading": "Lernmaterial / Computer",
+          "turns": [
+            "P1: Brauchen wir noch andere Lernmaterialien?",
+            "P2: Wir könnten einen Laptop und Online-Übungen zum Lernen benutzen, weil wir damit selbstständig üben können.",
+            "P1: Ich bringe meinen Laptop mit."
+          ]
+        },
+        {
+          "heading": "Essen",
+          "turns": [
+            "P1: Was könnten wir zum Essen vorbereiten?",
+            "P2: Ich schlage vor, dass wir kleine Snacks zubereiten, weil das lecker ist und nicht viel Zeit kostet. Was hältst du davon?",
+            "P1: Das reicht für die Pause."
+          ]
+        },
+        {
+          "heading": "Getränke",
+          "turns": [
+            "P1: Welche Getränke sollten wir besorgen?",
+            "P2: Was hältst du davon, wenn wir Wasser und Tee besorgen? Dann haben wir genug zu trinken.",
+            "P1: Gut, ich kümmere mich darum."
+          ]
+        },
+        {
+          "heading": "Zusammenfassung und Abschluss",
+          "turns": [
+            "P1: Also, ich denke, wir haben alles besprochen. Wir lernen Samstag um 10 Uhr bei dir zu Hause mit Büchern und einem Laptop und bereiten Snacks und Getränke vor.",
+            "P2: Genau, dann machen wir es so. Ich freue mich schon!",
+            "P1: Ich freue mich auch schon. Bis dann!"
+          ]
+        }
+      ],
+      "page": 26
+    },
+    "Ihre Firma benötigt neue Möbel und der Chef hat Sie beauftragt, Vorschläge dafür zu erstellen.": {
+      "title": "Neue Möbel für die Firma",
+      "sections": [
+        {
+          "heading": "Einleitung",
+          "turns": [
+            "P1: Hallo! Du weißt ja, dass unsere Firma neue Möbel benötigt. Unser Chef hat uns gebeten, Vorschläge zu machen. Was meinst du?",
+            "P2: Das ist eine gute Idee. Lass uns gemeinsam überlegen."
+          ]
+        },
+        {
+          "heading": "Neue Möbel",
+          "turns": [
+            "P1: Welche Möbel sollten wir kaufen?",
+            "P2: Meiner Meinung nach sollten wir neue Schreibtische und Bürostühle kaufen, weil wir diese Möbel am dringendsten brauchen.",
+            "P1: Das ist wichtig für die Mitarbeiter."
+          ]
+        },
+        {
+          "heading": "Alte Möbel",
+          "turns": [
+            "P1: Was machen wir mit den alten Möbeln?",
+            "P2: Wir könnten die alten Möbel im Internet verkaufen. Dadurch könnten wir etwas Geld bekommen und Platz sparen.",
+            "P1: Wir könnten die Preise vorher vergleichen."
+          ]
+        },
+        {
+          "heading": "Dekoration",
+          "turns": [
+            "P1: Wie könnten wir den Raum dekorieren?",
+            "P2: Ich schlage vor, dass wir den Raum mit Bildern und Pflanzen dekorieren, damit er schöner und gemütlicher aussieht.",
+            "P1: Dann wirkt das Büro freundlicher."
+          ]
+        },
+        {
+          "heading": "Präsentationstermin",
+          "turns": [
+            "P1: Wann sollten wir unsere Vorschläge präsentieren?",
+            "P2: Ich schlage vor, dass wir das am Freitag um 10 Uhr machen, weil wir dann genug Zeit haben. Was meinst du?",
+            "P1: Das passt, ich bereite eine Liste vor."
+          ]
+        },
+        {
+          "heading": "Zusammenfassung und Abschluss",
+          "turns": [
+            "P1: Also, ich denke, wir haben alles besprochen. Wir schlagen neue Schreibtische und Stühle vor, verkaufen alte Möbel und präsentieren unsere Ideen Freitag um 10 Uhr.",
+            "P2: Genau, dann machen wir es so. Ich freue mich schon!",
+            "P1: Ich freue mich auch schon. Bis dann!"
+          ]
+        }
+      ],
+      "page": 27
+    },
+    "Ihr Lehrer hat Ihnen die Aufgabe gegeben, eine Präsentation über eine Stadt in Deutschland zu halten.": {
+      "title": "Präsentation über eine deutsche Stadt",
+      "sections": [
+        {
+          "heading": "Einleitung",
+          "turns": [
+            "P1: Hallo! Du weißt ja, dass unser Lehrer uns gebeten hat, eine deutsche Stadt vorzustellen. Lass uns gemeinsam alles planen. Was meinst du?",
+            "P2: Das ist eine gute Idee. Lass uns gemeinsam überlegen."
+          ]
+        },
+        {
+          "heading": "Präsentationsthema",
+          "turns": [
+            "P1: Worüber könnten wir eine Präsentation halten?",
+            "P2: Wie wäre es, wenn wir eine Präsentation über Berlin halten? Ich finde dieses Thema besonders interessant.",
+            "P1: Berlin finde ich auch interessant."
+          ]
+        },
+        {
+          "heading": "Inhalt",
+          "turns": [
+            "P1: Welche Informationen sollten wir präsentieren?",
+            "P2: Wir könnten über die Bevölkerung, die Sehenswürdigkeiten und die Natur sprechen und außerdem eine Stadtkarte zeigen, damit die Präsentation interessanter wird.",
+            "P1: Das gibt einen guten Überblick."
+          ]
+        },
+        {
+          "heading": "Informationen",
+          "turns": [
+            "P1: Wo können wir Informationen finden?",
+            "P2: Ich schlage vor, dass wir uns über Berlin auf offiziellen Webseiten im Internet informieren, weil wir dort viele Informationen finden können.",
+            "P1: Dann haben wir zuverlässige Informationen."
+          ]
+        },
+        {
+          "heading": "Aufgabenverteilung",
+          "turns": [
+            "P1: Wer übernimmt welche Aufgabe?",
+            "P2: Damit wir Zeit sparen, könnten wir die Aufgaben untereinander aufteilen. Ich kümmere mich um die Sehenswürdigkeiten und du könntest die Informationen zur Bevölkerung und Natur übernehmen. Bist du damit einverstanden?",
+            "P1: Ja, ich übernehme das."
+          ]
+        },
+        {
+          "heading": "Zusammenfassung und Abschluss",
+          "turns": [
+            "P1: Also, ich denke, wir haben alles besprochen. Wir präsentieren Berlin, recherchieren im Internet und teilen die Informationen untereinander auf.",
+            "P2: Genau, dann machen wir es so. Ich freue mich schon!",
+            "P1: Ich freue mich auch schon. Bis dann!"
+          ]
+        }
+      ],
+      "page": 28
+    },
+    "Sie sollen in Ihrem Deutschkurs Ihr Heimatland vorstellen. Planen Sie gemeinsam die Präsentation.": {
+      "title": "Das Heimatland vorstellen",
+      "sections": [
+        {
+          "heading": "Einleitung",
+          "turns": [
+            "P1: Hallo! Du weißt ja, dass wir im Deutschkurs unser Heimatland vorstellen sollen. Wir müssen die Präsentation vorbereiten. Was meinst du?",
+            "P2: Das ist eine gute Idee. Lass uns gemeinsam überlegen."
+          ]
+        },
+        {
+          "heading": "Treffpunkt",
+          "turns": [
+            "P1: Wo und wann könnten wir uns treffen?",
+            "P2: Wir könnten uns in der Bibliothek um 15 Uhr treffen, weil dieser Ort für uns gut erreichbar ist. Passt dir das?",
+            "P1: Das passt mir gut."
+          ]
+        },
+        {
+          "heading": "Tag",
+          "turns": [
+            "P1: An welchem Tag treffen wir uns?",
+            "P2: Ich schlage vor, dass wir das am Samstag um 15 Uhr machen, weil wir dann genug Zeit haben. Was meinst du?",
+            "P1: Einverstanden."
+          ]
+        },
+        {
+          "heading": "Informationen",
+          "turns": [
+            "P1: Wo können wir Informationen finden?",
+            "P2: Ich schlage vor, dass wir uns über Marokko auf offiziellen Webseiten im Internet informieren, weil wir dort viele Informationen finden können.",
+            "P1: Das ist eine gute Quelle."
+          ]
+        },
+        {
+          "heading": "Aufgabenverteilung",
+          "turns": [
+            "P1: Wer übernimmt welche Aufgabe?",
+            "P2: Damit wir Zeit sparen, könnten wir die Aufgaben untereinander aufteilen. Ich kümmere mich um die Geschichte und die Sehenswürdigkeiten und du könntest die Informationen zur Kultur und zum Essen übernehmen. Bist du damit einverstanden?",
+            "P1: Das übernehme ich."
+          ]
+        },
+        {
+          "heading": "Fotos / Videos",
+          "turns": [
+            "P1: Welche Medien könnten wir verwenden?",
+            "P2: Ich würde vorschlagen, dass wir Fotos und kurze Musikbeispiele verwenden, damit die Zuschauer alles besser verstehen können.",
+            "P1: Wir könnten auch eine kleine Kostprobe mitbringen."
+          ]
+        },
+        {
+          "heading": "Zusammenfassung und Abschluss",
+          "turns": [
+            "P1: Also, ich denke, wir haben alles besprochen. Wir treffen uns Samstag um 15 Uhr in der Bibliothek, teilen die Recherche auf und verwenden Fotos und Musik.",
+            "P2: Genau, dann machen wir es so. Ich freue mich schon!",
+            "P1: Ich freue mich auch schon. Bis dann!"
+          ]
+        }
+      ],
+      "page": 29
+    },
+    "Der Lehrer des Deutschkurses hat Sie gebeten, ein kurzes Video über Ihre Stadt aufzunehmen, um den Touristen mehr über Ihre Stadt zu vermitteln.": {
+      "title": "Video über unsere Stadt",
+      "sections": [
+        {
+          "heading": "Einleitung",
+          "turns": [
+            "P1: Hallo! Du weißt ja, dass unser Lehrer uns gebeten hat, ein kurzes Video für Touristen aufzunehmen. Lass uns gemeinsam alles planen. Was meinst du?",
+            "P2: Das ist eine gute Idee. Lass uns gemeinsam überlegen."
+          ]
+        },
+        {
+          "heading": "Wo?",
+          "turns": [
+            "P1: Wo könnten wir das machen?",
+            "P2: Wie wäre es, wenn wir das in der Altstadt machen? Ich denke, dass dieser Ort gut geeignet ist. Was hältst du davon?",
+            "P1: Dort können wir viel zeigen."
+          ]
+        },
+        {
+          "heading": "Wann?",
+          "turns": [
+            "P1: Wann könnten wir das machen?",
+            "P2: Ich schlage vor, dass wir das am Samstag um 10 Uhr machen, weil wir dann genug Zeit haben. Was meinst du?",
+            "P1: Dann ist es schön hell."
+          ]
+        },
+        {
+          "heading": "Touristentipps",
+          "turns": [
+            "P1: Welche Tipps könnten wir den Touristen geben?",
+            "P2: Ich würde den Touristen empfehlen, die Altstadt zu besuchen und traditionelles Essen auszuprobieren, damit sie unsere Stadt besser kennenlernen.",
+            "P1: Das sind gute Tipps."
+          ]
+        },
+        {
+          "heading": "Schlechtes Wetter",
+          "turns": [
+            "P1: Was machen wir, wenn das Wetter schlecht wird?",
+            "P2: Falls das Wetter schlecht wird, könnten wir stattdessen in einem Museum filmen, wenn wir eine Erlaubnis bekommen. So haben wir eine Alternative. Was meinst du?",
+            "P1: Gute Alternative."
+          ]
+        },
+        {
+          "heading": "Zusammenfassung und Abschluss",
+          "turns": [
+            "P1: Also, ich denke, wir haben alles besprochen. Wir drehen Samstag um 10 Uhr in der Altstadt und geben Tipps. Bei Regen fragen wir in einem Museum nach.",
+            "P2: Genau, dann machen wir es so. Ich freue mich schon!",
+            "P1: Ich freue mich auch schon. Bis dann!"
+          ]
+        }
+      ],
+      "page": 30
+    },
+    "Ihre Klasse hat beschlossen, einen Pausenkursraum einzurichten. Sie möchten Ideen sammeln und dann die Aktion planen.": {
+      "title": "Pausenraum einrichten",
+      "sections": [
+        {
+          "heading": "Einleitung",
+          "turns": [
+            "P1: Hallo! Du weißt ja, dass unsere Klasse einen Pausenraum einrichten möchte. Wir sollen Ideen sammeln und die Aktion planen. Was meinst du?",
+            "P2: Das ist eine gute Idee. Lass uns gemeinsam überlegen."
+          ]
+        },
+        {
+          "heading": "Umfrage",
+          "turns": [
+            "P1: Wie könnten wir Ideen sammeln?",
+            "P2: Wir könnten eine Umfrage unter den Kursteilnehmern machen, um herauszufinden, welche Wünsche und Ideen sie haben.",
+            "P1: Ich könnte die Umfrage leiten und die Antworten sammeln."
+          ]
+        },
+        {
+          "heading": "Neue Möbel",
+          "turns": [
+            "P1: Welche Möbel sollten wir kaufen?",
+            "P2: Meiner Meinung nach sollten wir ein Sofa und kleine Tische kaufen, weil wir diese Möbel am dringendsten brauchen.",
+            "P1: Das macht den Raum gemütlich."
+          ]
+        },
+        {
+          "heading": "Dekoration",
+          "turns": [
+            "P1: Wie könnten wir den Raum dekorieren?",
+            "P2: Ich schlage vor, dass wir den Raum mit Pflanzen und Bildern dekorieren, damit er schöner und gemütlicher aussieht.",
+            "P1: Gute Idee."
+          ]
+        },
+        {
+          "heading": "Materialien / Farben",
+          "turns": [
+            "P1: Welche Materialien und Farben brauchen wir?",
+            "P2: Wir könnten Pinsel und Farbe besorgen und die Wände in einem hellen Beige streichen, damit der Raum freundlicher aussieht.",
+            "P1: Das wirkt freundlich."
+          ]
+        },
+        {
+          "heading": "Lernecke",
+          "turns": [
+            "P1: Wie könnten wir eine Lernecke einrichten?",
+            "P2: Wie wäre es, wenn wir eine kleine Lernecke mit einem Tisch, Stühlen und Büchern einrichten? Dort könnten die Teilnehmer in Ruhe lernen.",
+            "P1: Dann können wir auch in der Pause lernen."
+          ]
+        },
+        {
+          "heading": "Zusammenfassung und Abschluss",
+          "turns": [
+            "P1: Also, ich denke, wir haben alles besprochen. Wir befragen die Klasse, planen Möbel und Dekoration und richten eine kleine Lernecke ein.",
+            "P2: Genau, dann machen wir es so. Ich freue mich schon!",
+            "P1: Ich freue mich auch schon. Bis dann!"
+          ]
+        }
+      ],
+      "page": 31
+    },
+    "Der Sportverein plant eine Veranstaltung, um neue Mitglieder zu gewinnen, und Ihr Freund und Sie möchten gerne eine Feier vorbereiten.": {
+      "title": "Veranstaltung im Sportverein",
+      "sections": [
+        {
+          "heading": "Einleitung",
+          "turns": [
+            "P1: Hallo! Du weißt ja, dass unser Sportverein neue Mitglieder gewinnen möchte. Wir wollen eine Feier vorbereiten. Was meinst du?",
+            "P2: Das ist eine gute Idee. Lass uns gemeinsam überlegen."
+          ]
+        },
+        {
+          "heading": "Wann?",
+          "turns": [
+            "P1: Wann könnten wir das machen?",
+            "P2: Ich schlage vor, dass wir das am Samstag um 14 Uhr machen, weil wir dann genug Zeit haben. Was meinst du?",
+            "P1: Da können viele Familien kommen."
+          ]
+        },
+        {
+          "heading": "Wo?",
+          "turns": [
+            "P1: Wo könnten wir das machen?",
+            "P2: Wie wäre es, wenn wir das in der Sporthalle machen? Ich denke, dass dieser Ort gut geeignet ist. Was hältst du davon?",
+            "P1: Dort haben wir viel Platz."
+          ]
+        },
+        {
+          "heading": "Einladung",
+          "turns": [
+            "P1: Wen sollten wir einladen und wie?",
+            "P2: Ich würde vorschlagen, dass wir interessierte Familien einladen und ihnen über die Vereinswebseite eine Einladung schicken. Das wäre einfach und praktisch.",
+            "P1: Wir könnten auch eine Anzeige in der Zeitung veröffentlichen."
+          ]
+        },
+        {
+          "heading": "Werbung",
+          "turns": [
+            "P1: Wie könnten wir darauf aufmerksam machen?",
+            "P2: Wir könnten über Broschüren und soziale Medien Werbung machen, damit möglichst viele Menschen davon erfahren. Was hältst du davon?",
+            "P1: Eine kleine Sportschau wäre auch gut."
+          ]
+        },
+        {
+          "heading": "Essen",
+          "turns": [
+            "P1: Was könnten wir zum Essen vorbereiten?",
+            "P2: Ich schlage vor, dass wir kleine Snacks zubereiten, weil das lecker ist und nicht viel Zeit kostet. Was hältst du davon?",
+            "P1: Das ist einfach."
+          ]
+        },
+        {
+          "heading": "Getränke",
+          "turns": [
+            "P1: Welche Getränke sollten wir besorgen?",
+            "P2: Was hältst du davon, wenn wir Wasser und Saft besorgen? Dann haben wir genug zu trinken.",
+            "P1: Ich kann mich darum kümmern."
+          ]
+        },
+        {
+          "heading": "Zusammenfassung und Abschluss",
+          "turns": [
+            "P1: Also, ich denke, wir haben alles besprochen. Wir organisieren Samstag um 14 Uhr eine Feier in der Sporthalle mit Werbung, einer Sportschau und Verpflegung.",
+            "P2: Genau, dann machen wir es so. Ich freue mich schon!",
+            "P1: Ich freue mich auch schon. Bis dann!"
+          ]
+        }
+      ],
+      "page": 32
+    },
+    "Sie möchten mit Ihrem Partner an einem sozialen Projekt teilnehmen, um den Familien, die viele Kinder haben, zu helfen.": {
+      "title": "Soziales Projekt für Familien",
+      "sections": [
+        {
+          "heading": "Einleitung",
+          "turns": [
+            "P1: Hallo! Du weißt ja, dass wir Familien mit vielen Kindern helfen möchten. Wir wollen ein soziales Projekt planen. Was meinst du?",
+            "P2: Das ist eine gute Idee. Lass uns gemeinsam überlegen."
+          ]
+        },
+        {
+          "heading": "Spenden",
+          "turns": [
+            "P1: Wie könnten wir den Familien helfen?",
+            "P2: Ich schlage vor, dass wir Geld und gut erhaltene Kleidung sammeln, um den Familien zu helfen. Wir könnten auch unsere Freunde um Unterstützung bitten.",
+            "P1: Das ist eine sinnvolle Hilfe."
+          ]
+        },
+        {
+          "heading": "Sammlung",
+          "turns": [
+            "P1: Wie könnten wir die Spenden sammeln?",
+            "P2: Wir könnten eine Sammelstelle im Gemeindezentrum einrichten, damit die Menschen ihre Spenden abgeben können.",
+            "P1: Ich frage dort nach einer Erlaubnis."
+          ]
+        },
+        {
+          "heading": "Werbung",
+          "turns": [
+            "P1: Wie könnten wir darauf aufmerksam machen?",
+            "P2: Wir könnten über das Internet und das lokale Radio Werbung machen, damit möglichst viele Menschen davon erfahren. Was hältst du davon?",
+            "P1: So erfahren viele Menschen davon."
+          ]
+        },
+        {
+          "heading": "Hilfe",
+          "turns": [
+            "P1: Wer könnte uns helfen?",
+            "P2: Wir könnten Nachbarn und Freiwillige um Hilfe bitten. Dadurch können wir Zeit sparen und alles schneller erledigen. Was hältst du davon?",
+            "P1: Dann können wir die Spenden gemeinsam sortieren."
+          ]
+        },
+        {
+          "heading": "Zusammenfassung und Abschluss",
+          "turns": [
+            "P1: Also, ich denke, wir haben alles besprochen. Wir sammeln Geld und Kleidung, informieren die Öffentlichkeit und bitten Freiwillige um Hilfe.",
+            "P2: Genau, dann machen wir es so. Ich freue mich schon!",
+            "P1: Ich freue mich auch schon. Bis dann!"
+          ]
+        }
+      ],
+      "page": 33
+    },
+    "Der Kulturverein in Ihrer Region ist nicht mehr aktiv, deshalb möchten Sie diesen Verein aktualisieren.": {
+      "title": "Kulturverein wieder aktiv machen",
+      "sections": [
+        {
+          "heading": "Einleitung",
+          "turns": [
+            "P1: Hallo! Du weißt ja, dass unser Kulturverein nicht mehr aktiv ist. Wir möchten ihn wiederbeleben. Was meinst du?",
+            "P2: Das ist eine gute Idee. Lass uns gemeinsam überlegen."
+          ]
+        },
+        {
+          "heading": "Webseite",
+          "turns": [
+            "P1: Was könnten wir für den Verein machen?",
+            "P2: Wir könnten die Webseite aktualisieren und dort Informationen über neue Veranstaltungen veröffentlichen. So erreichen wir mehr Menschen.",
+            "P1: Ich kann auch unsere Bekannten persönlich informieren."
+          ]
+        },
+        {
+          "heading": "Werbung",
+          "turns": [
+            "P1: Wie könnten wir darauf aufmerksam machen?",
+            "P2: Wir könnten über das Internet und das lokale Radio Werbung machen, damit möglichst viele Menschen davon erfahren. Was hältst du davon?",
+            "P1: So erreichen wir mehr Interessierte."
+          ]
+        },
+        {
+          "heading": "Fest",
+          "turns": [
+            "P1: Welche Veranstaltung könnten wir organisieren?",
+            "P2: Wie wäre es, wenn wir ein Kulturfest organisieren? Dadurch können alle Spaß haben. Was meinst du?",
+            "P1: Das finde ich gut."
+          ]
+        },
+        {
+          "heading": "Musik",
+          "turns": [
+            "P1: Welche Musik könnten wir spielen?",
+            "P2: Wir könnten lokale Musiker einladen oder traditionelle Musik spielen, damit eine gute Stimmung entsteht. Was hältst du davon?",
+            "P1: Das passt zum Kulturfest."
+          ]
+        },
+        {
+          "heading": "Essen",
+          "turns": [
+            "P1: Was könnten wir zum Essen vorbereiten?",
+            "P2: Ich schlage vor, dass wir kleine traditionelle Gerichte zubereiten, weil das lecker ist und nicht viel Zeit kostet. Was hältst du davon?",
+            "P1: Wir könnten die Mitglieder um Beiträge bitten."
+          ]
+        },
+        {
+          "heading": "Zusammenfassung und Abschluss",
+          "turns": [
+            "P1: Also, ich denke, wir haben alles besprochen. Wir aktualisieren die Webseite, machen Werbung und organisieren ein Kulturfest mit Musik und Essen.",
+            "P2: Genau, dann machen wir es so. Ich freue mich schon!",
+            "P1: Ich freue mich auch schon. Bis dann!"
+          ]
+        }
+      ],
+      "page": 34
+    },
+    "Sie und Ihre Partnerin / Ihr Partner wollen neue Möbel kaufen.": {
+      "title": "Neue Möbel kaufen",
+      "sections": [
+        {
+          "heading": "Einleitung",
+          "turns": [
+            "P1: Hallo! Du weißt ja, dass wir neue Möbel kaufen möchten. Wir müssen den Einkauf planen. Was meinst du?",
+            "P2: Das ist eine gute Idee. Lass uns gemeinsam überlegen."
+          ]
+        },
+        {
+          "heading": "Wann?",
+          "turns": [
+            "P1: Wann könnten wir das machen?",
+            "P2: Ich schlage vor, dass wir das am Samstag um 10 Uhr machen, weil wir dann genug Zeit haben. Was meinst du?",
+            "P1: Das passt mir gut."
+          ]
+        },
+        {
+          "heading": "Geschäft",
+          "turns": [
+            "P1: Wohin könnten wir zum Einkaufen gehen?",
+            "P2: Wir könnten zu einem Möbelhaus in der Nähe fahren, weil es dort eine gute Auswahl gibt.",
+            "P1: Dann können wir mehrere Modelle vergleichen."
+          ]
+        },
+        {
+          "heading": "Neue Möbel",
+          "turns": [
+            "P1: Welche Möbel sollten wir kaufen?",
+            "P2: Meiner Meinung nach sollten wir einen Tisch und vier Stühle kaufen, weil wir diese Möbel am dringendsten brauchen.",
+            "P1: Die brauchen wir wirklich."
+          ]
+        },
+        {
+          "heading": "Hilfe",
+          "turns": [
+            "P1: Wer könnte uns helfen?",
+            "P2: Wir könnten einen Freund um Hilfe bitten. Dadurch können wir Zeit sparen und alles schneller erledigen. Was hältst du davon?",
+            "P1: Er kann uns beim Tragen helfen."
+          ]
+        },
+        {
+          "heading": "Möbeltransport",
+          "turns": [
+            "P1: Wie könnten wir die Möbel transportieren?",
+            "P2: Wir könnten einen Transporter mieten, um die Möbel und die anderen Sachen zu transportieren. Das wäre praktischer.",
+            "P1: Wir sollten vorher die Kosten prüfen."
+          ]
+        },
+        {
+          "heading": "Zusammenfassung und Abschluss",
+          "turns": [
+            "P1: Also, ich denke, wir haben alles besprochen. Wir fahren Samstag um 10 Uhr zum Möbelhaus, kaufen einen Tisch und Stühle und organisieren den Transport.",
+            "P2: Genau, dann machen wir es so. Ich freue mich schon!",
+            "P1: Ich freue mich auch schon. Bis dann!"
+          ]
+        }
+      ],
+      "page": 35
+    },
+    "Sie und Ihr Partner haben immer sehr viel Stress. Sie möchten gesünder leben. Machen Sie zusammen einen Plan.": {
+      "title": "Gesünder leben",
+      "sections": [
+        {
+          "heading": "Einleitung",
+          "turns": [
+            "P1: Hallo! Du weißt ja, dass wir im Alltag viel Stress haben. Wir möchten gesünder leben. Was meinst du?",
+            "P2: Das ist eine gute Idee. Lass uns gemeinsam überlegen."
+          ]
+        },
+        {
+          "heading": "Sport",
+          "turns": [
+            "P1: Welchen Sport sollten wir machen und wann?",
+            "P2: Ich würde vorschlagen, dass wir Ausdauersport machen, und zwar drei Mal pro Woche. Das wäre gut für unsere Gesundheit.",
+            "P1: Wir könnten montags, mittwochs und freitags spazieren gehen."
+          ]
+        },
+        {
+          "heading": "Gesundes Essen",
+          "turns": [
+            "P1: Wie könnten wir uns gesünder ernähren?",
+            "P2: Wir sollten mehr Obst und Gemüse essen und weniger Süßigkeiten konsumieren, damit wir uns gesünder ernähren.",
+            "P1: Ich möchte auch mehr selbst kochen."
+          ]
+        },
+        {
+          "heading": "Entspannung",
+          "turns": [
+            "P1: Wie und wann könnten wir uns entspannen?",
+            "P2: Wie wäre es, wenn wir jeden Abend für 15 Minuten Entspannungsübungen machen? Dadurch könnten wir Stress abbauen.",
+            "P1: Das kann uns helfen, besser abzuschalten."
+          ]
+        },
+        {
+          "heading": "Zusammenfassung und Abschluss",
+          "turns": [
+            "P1: Also, ich denke, wir haben alles besprochen. Wir bewegen uns dreimal pro Woche, essen ausgewogener und machen jeden Abend Entspannungsübungen.",
+            "P2: Genau, dann machen wir es so. Ich freue mich schon!",
+            "P1: Ich freue mich auch schon. Bis dann!"
+          ]
+        }
+      ],
+      "page": 36
+    },
+    "Sie möchten mit Ihrem Freund eine neue Sprache lernen.": {
+      "title": "Eine neue Sprache lernen",
+      "sections": [
+        {
+          "heading": "Einleitung",
+          "turns": [
+            "P1: Hallo! Du weißt ja, dass wir gemeinsam eine neue Sprache lernen möchten. Wir müssen einen Lernplan machen. Was meinst du?",
+            "P2: Das ist eine gute Idee. Lass uns gemeinsam überlegen."
+          ]
+        },
+        {
+          "heading": "Sprache",
+          "turns": [
+            "P1: Welche Sprache sollten wir lernen?",
+            "P2: Ich schlage vor, dass wir Englisch lernen, weil diese Sprache für unsere Zukunft nützlich sein könnte.",
+            "P1: Das ist auch im Beruf nützlich."
+          ]
+        },
+        {
+          "heading": "Wo?",
+          "turns": [
+            "P1: Wo könnten wir das machen?",
+            "P2: Wie wäre es, wenn wir das in der Bibliothek machen? Ich denke, dass dieser Ort gut geeignet ist. Was hältst du davon?",
+            "P1: Dort können wir in Ruhe lernen."
+          ]
+        },
+        {
+          "heading": "Wann?",
+          "turns": [
+            "P1: Wann könnten wir das machen?",
+            "P2: Ich schlage vor, dass wir das am Samstag um 10 Uhr machen, weil wir dann genug Zeit haben. Was meinst du?",
+            "P1: Wir könnten uns jede Woche treffen."
+          ]
+        },
+        {
+          "heading": "Lernmittel",
+          "turns": [
+            "P1: Welche Lernmittel sollten wir benutzen?",
+            "P2: Wir könnten ein Lehrbuch, eine Lern-App und Hörübungen zum Lernen benutzen, weil wir damit selbstständig üben können. Was meinst du?",
+            "P1: Wir sollten auch miteinander sprechen."
+          ]
+        },
+        {
+          "heading": "Zusammenfassung und Abschluss",
+          "turns": [
+            "P1: Also, ich denke, wir haben alles besprochen. Wir lernen Englisch, treffen uns samstags um 10 Uhr in der Bibliothek und nutzen Bücher und digitale Übungen.",
+            "P2: Genau, dann machen wir es so. Ich freue mich schon!",
+            "P1: Ich freue mich auch schon. Bis dann!"
+          ]
+        }
+      ],
+      "page": 37
+    },
+    "Im Sommer soll ein Klassentreffen an Ihrer alten Schule stattfinden.": {
+      "title": "Klassentreffen",
+      "sections": [
+        {
+          "heading": "Einleitung",
+          "turns": [
+            "P1: Hallo! Du weißt ja, dass im Sommer ein Klassentreffen an unserer alten Schule stattfinden soll. Lass uns gemeinsam alles planen. Was meinst du?",
+            "P2: Das ist eine gute Idee. Lass uns gemeinsam überlegen."
+          ]
+        },
+        {
+          "heading": "Wann?",
+          "turns": [
+            "P1: Wann könnten wir das machen?",
+            "P2: Ich schlage vor, dass wir das am Samstag um 16 Uhr machen, weil wir dann genug Zeit haben. Was meinst du?",
+            "P1: Ein Samstag im Juli wäre gut."
+          ]
+        },
+        {
+          "heading": "Wo?",
+          "turns": [
+            "P1: Wo könnten wir das machen?",
+            "P2: Wie wäre es, wenn wir das in unserer alten Schule machen? Ich denke, dass dieser Ort gut geeignet ist. Was hältst du davon?",
+            "P1: Wir sollten zuerst die Schulleitung fragen."
+          ]
+        },
+        {
+          "heading": "Einladung",
+          "turns": [
+            "P1: Wen sollten wir einladen und wie?",
+            "P2: Ich würde vorschlagen, dass wir unsere ehemaligen Mitschüler und Lehrer einladen und ihnen über WhatsApp eine Einladung schicken. Das wäre einfach und praktisch.",
+            "P1: Ich kann die Kontakte sammeln."
+          ]
+        },
+        {
+          "heading": "Programm / Aktivitäten",
+          "turns": [
+            "P1: Was könnten wir für das Programm organisieren?",
+            "P2: Wie wäre es, wenn wir ein Quiz über unsere Schulzeit organisieren? Dadurch können alle Spaß haben. Was meinst du?",
+            "P1: Wir könnten auch alte Fotos zeigen."
+          ]
+        },
+        {
+          "heading": "Zusammenfassung und Abschluss",
+          "turns": [
+            "P1: Also, ich denke, wir haben alles besprochen. Wir planen das Klassentreffen für einen Samstag im Juli um 16 Uhr, fragen die Schule und organisieren ein Quiz.",
+            "P2: Genau, dann machen wir es so. Ich freue mich schon!",
+            "P1: Ich freue mich auch schon. Bis dann!"
+          ]
+        }
+      ],
+      "page": 38
+    },
+    "Ihre Freundin hat ein Baby bekommen und Sie möchten sie besuchen.": {
+      "title": "Besuch bei einer Freundin mit Baby",
+      "sections": [
+        {
+          "heading": "Einleitung",
+          "turns": [
+            "P1: Hallo! Du weißt ja, dass unsere Freundin ein Baby bekommen hat. Wir möchten sie besuchen. Was meinst du?",
+            "P2: Das ist eine gute Idee. Lass uns gemeinsam überlegen."
+          ]
+        },
+        {
+          "heading": "Wann?",
+          "turns": [
+            "P1: Wann könnten wir das machen?",
+            "P2: Ich schlage vor, dass wir das am Sonntag um 15 Uhr machen, weil wir dann genug Zeit haben. Was meinst du?",
+            "P1: Wir sollten sie vorher fragen, ob es ihr passt."
+          ]
+        },
+        {
+          "heading": "Geschenk",
+          "turns": [
+            "P1: Welches Geschenk sollten wir kaufen?",
+            "P2: Wir könnten Babykleidung und einen Blumenstrauß als Geschenk kaufen. Ich denke, dass sie sich darüber freuen würde. Was meinst du?",
+            "P1: Das ist eine schöne Idee."
+          ]
+        },
+        {
+          "heading": "Kosten",
+          "turns": [
+            "P1: Wie viel sollte jeder bezahlen?",
+            "P2: Wir könnten die Kosten untereinander aufteilen. Ich denke, dass 20 Euro pro Person ausreichen würden. Bist du damit einverstanden?",
+            "P1: Das ist für mich in Ordnung."
+          ]
+        },
+        {
+          "heading": "Einkaufsort",
+          "turns": [
+            "P1: Wo könnten wir das Geschenk kaufen?",
+            "P2: Ich könnte die Babykleidung bei einem Babyfachgeschäft kaufen, weil es dort eine gute Auswahl gibt. Könntest du dich um die Blumen kümmern?",
+            "P1: Ja, gerne."
+          ]
+        },
+        {
+          "heading": "Zusammenfassung und Abschluss",
+          "turns": [
+            "P1: Also, ich denke, wir haben alles besprochen. Wir fragen unsere Freundin nach einem Besuch am Sonntag um 15 Uhr und kaufen Babykleidung und Blumen.",
+            "P2: Genau, dann machen wir es so. Ich freue mich schon!",
+            "P1: Ich freue mich auch schon. Bis dann!"
+          ]
+        }
+      ],
+      "page": 39
+    },
+    "Sie haben ein neues Zimmer gefunden, und Sie möchten bald umziehen.": {
+      "title": "Umzug in ein neues Zimmer",
+      "sections": [
+        {
+          "heading": "Einleitung",
+          "turns": [
+            "P1: Hallo! Du weißt ja, dass ich ein neues Zimmer gefunden habe. Ich möchte bald umziehen und brauche deine Hilfe. Was meinst du?",
+            "P2: Das ist eine gute Idee. Lass uns gemeinsam überlegen."
+          ]
+        },
+        {
+          "heading": "Wann?",
+          "turns": [
+            "P1: Wann könnten wir das machen?",
+            "P2: Ich schlage vor, dass wir das am Samstag um 9 Uhr machen, weil wir dann genug Zeit haben. Was meinst du?",
+            "P1: Da kann ich dir helfen."
+          ]
+        },
+        {
+          "heading": "Wie lange?",
+          "turns": [
+            "P1: Wie lange sollten wir dafür einplanen?",
+            "P2: Meiner Meinung nach wären vier Stunden genug, damit wir alles in Ruhe machen können. Was denkst du?",
+            "P1: Das sollte für die wichtigsten Sachen reichen."
+          ]
+        },
+        {
+          "heading": "Möbeltransport",
+          "turns": [
+            "P1: Wie könnten wir die Möbel transportieren?",
+            "P2: Wir könnten einen Transporter mieten, um die Möbel und die anderen Sachen zu transportieren. Das wäre praktischer.",
+            "P1: Dann können wir alles auf einmal mitnehmen."
+          ]
+        },
+        {
+          "heading": "Ablauf / Programm",
+          "turns": [
+            "P1: Wie sollten wir den Umzug organisieren?",
+            "P2: Wir könnten zuerst die Kartons packen, danach die Möbel transportieren und am Ende das Zimmer einrichten.",
+            "P1: Das ist ein guter Plan."
+          ]
+        },
+        {
+          "heading": "Hilfe",
+          "turns": [
+            "P1: Wer könnte uns helfen?",
+            "P2: Wir könnten zwei Freunde um Hilfe bitten. Dadurch können wir Zeit sparen und alles schneller erledigen. Was hältst du davon?",
+            "P1: Ich frage sie heute."
+          ]
+        },
+        {
+          "heading": "Zusammenfassung und Abschluss",
+          "turns": [
+            "P1: Also, ich denke, wir haben alles besprochen. Wir ziehen Samstag ab 9 Uhr um, planen vier Stunden ein, mieten einen Transporter und fragen Freunde.",
+            "P2: Genau, dann machen wir es so. Ich freue mich schon!",
+            "P1: Ich freue mich auch schon. Bis dann!"
+          ]
+        }
+      ],
+      "page": 40
+    },
+    "Ihr Deutschlehrer hat Sie gebeten, eine Präsentation zu halten. Sie müssen die Vorbereitung der Präsentation gemeinsam planen.": {
+      "title": "Eine Präsentation vorbereiten",
+      "sections": [
+        {
+          "heading": "Einleitung",
+          "turns": [
+            "P1: Hallo! Du weißt ja, dass unser Deutschlehrer uns gebeten hat, eine Präsentation zu halten. Wir haben einen Monat Zeit. Was meinst du?",
+            "P2: Das ist eine gute Idee. Lass uns gemeinsam überlegen."
+          ]
+        },
+        {
+          "heading": "Präsentationsthema",
+          "turns": [
+            "P1: Worüber könnten wir eine Präsentation halten?",
+            "P2: Wie wäre es, wenn wir eine Präsentation über unsere Erfahrungen im Praktikum halten? Ich finde dieses Thema besonders interessant.",
+            "P1: Das ist ein interessantes und persönliches Thema."
+          ]
+        },
+        {
+          "heading": "Zeitplan",
+          "turns": [
+            "P1: Wann sollten wir die Präsentation vorbereiten?",
+            "P2: Ich schlage vor, dass wir am Samstag um 10 Uhr anfangen, weil wir dann genug Zeit haben. Was meinst du?",
+            "P1: Gut, wir könnten eine Woche vor Kursende fertig sein."
+          ]
+        },
+        {
+          "heading": "Aufgabenverteilung",
+          "turns": [
+            "P1: Wer übernimmt welche Aufgabe?",
+            "P2: Damit wir Zeit sparen, könnten wir die Aufgaben untereinander aufteilen. Ich kümmere mich um die Gliederung und den Text und du könntest die Bilder und Videos übernehmen. Bist du damit einverstanden?",
+            "P1: Ja, das übernehme ich."
+          ]
+        },
+        {
+          "heading": "Inhalt",
+          "turns": [
+            "P1: Welche Informationen sollten wir präsentieren?",
+            "P2: Wir könnten über unsere Aufgaben und Erfahrungen im Praktikum sprechen und außerdem Bilder und kurze Videos zeigen, damit die Präsentation interessanter wird.",
+            "P1: So wird die Präsentation lebendiger."
+          ]
+        },
+        {
+          "heading": "Zusammenfassung und Abschluss",
+          "turns": [
+            "P1: Also, ich denke, wir haben alles besprochen. Wir beginnen Samstag um 10 Uhr, teilen die Vorbereitung auf und wollen eine Woche vor Kursende fertig sein.",
+            "P2: Genau, dann machen wir es so. Ich freue mich schon!",
+            "P1: Ich freue mich auch schon. Bis dann!"
+          ]
+        }
+      ],
+      "page": 41
+    }
+  },
+  "presentations": {
+    "Leben auf dem Land oder in der Stadt": {
+      "title": "Leben auf dem Land oder in der Stadt",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Leben auf dem Land oder in der Stadt“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich mich auf dem Land besonders wohlfühle. Wenn ich in die Stadt fahre, kann ich dort einkaufen oder Freunde treffen.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass viele Menschen in größere Städte ziehen, um Arbeit oder eine Ausbildung zu finden.",
+        "Einerseits gibt es Vorteile: Das Leben auf dem Land bietet Ruhe, frische Luft und oft günstigere Wohnungen. Andererseits gibt es auch Nachteile: Auf dem Land gibt es weniger Arbeitsplätze und Busverbindungen.",
+        "Im Vergleich dazu: In der Stadt sind viele Einrichtungen leichter erreichbar, allerdings gibt es mehr Lärm und Verkehr.",
+        "Was meine persönliche Meinung betrifft, würde ich lieber in der Nähe einer Stadt wohnen, damit ich die Vorteile beider Lebensformen genießen kann.",
+        "Alles in allem lässt sich sagen, dass beide Wohnorte ihre Vor- und Nachteile haben.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 4
+    },
+    "Wohnung oder WG": {
+      "title": "Wohnung oder WG",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Wohnung oder WG“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich beim Wohnen sowohl Ruhe als auch Kontakt zu anderen Menschen wichtig finde. Eine gemeinsame Küche kann zum Beispiel ein guter Treffpunkt sein.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass viele junge Menschen bei ihrer Familie wohnen oder sich während des Studiums eine Wohnung teilen.",
+        "Einerseits gibt es Vorteile: In einer WG kann man die Miete teilen und neue Freunde finden. Andererseits gibt es auch Nachteile: Es gibt manchmal Streit über Ordnung, Besuch oder die Hausarbeit.",
+        "Im Vergleich dazu: Eine eigene Wohnung bietet mehr Privatsphäre, kostet aber häufig mehr.",
+        "Was meine persönliche Meinung betrifft, würde ich zunächst in einer WG wohnen, um Geld zu sparen und selbstständiger zu werden.",
+        "Alles in allem lässt sich sagen, dass die Wahl von der finanziellen und persönlichen Situation abhängt.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 5
+    },
+    "Kinder ab 18 Jahre allein wohnen": {
+      "title": "Mit 18 allein wohnen",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Mit 18 allein wohnen“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich gerne selbst entscheide, aber auch die Unterstützung meiner Familie schätze. Selbstständig zu wohnen bedeutet für mich auch, Verantwortung zu übernehmen.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass viele junge Erwachsene bis zum Ende ihrer Ausbildung bei ihren Eltern bleiben.",
+        "Einerseits gibt es Vorteile: Wer früh auszieht, lernt, selbst zu kochen und mit Geld umzugehen. Andererseits gibt es auch Nachteile: Miete und andere Ausgaben können junge Menschen finanziell belasten.",
+        "Im Vergleich dazu: Bei den Eltern zu wohnen ist oft günstiger, bietet aber manchmal weniger Freiheit.",
+        "Was meine persönliche Meinung betrifft, würde ich erst ausziehen, wenn ich genug Geld verdiene und gut vorbereitet bin.",
+        "Alles in allem lässt sich sagen, dass nicht das Alter allein, sondern die persönliche Reife entscheidend ist.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 6
+    },
+    "Kontakt mit Nachbarn": {
+      "title": "Kontakt mit Nachbarn",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Kontakt mit Nachbarn“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich es schön finde, meine Nachbarn zu grüßen und gelegentlich mit ihnen zu sprechen. Bei kleinen Problemen kann man sich gegenseitig helfen.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass Nachbarn in vielen Wohnvierteln regelmäßig miteinander sprechen und sich bei besonderen Anlässen besuchen.",
+        "Einerseits gibt es Vorteile: Gute Nachbarschaft schafft Vertrauen und Sicherheit. Andererseits gibt es auch Nachteile: Zu viel Kontakt kann die Privatsphäre stören, und manchmal entstehen Konflikte.",
+        "Im Vergleich dazu: Ein freundlicher, aber respektvoller Kontakt ist angenehmer als ständiger Besuch.",
+        "Was meine persönliche Meinung betrifft, würde ich meine Nachbarn besser kennenlernen, ohne ihre Privatsphäre zu stören.",
+        "Alles in allem lässt sich sagen, dass Respekt und Hilfsbereitschaft eine gute Nachbarschaft ausmachen.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 7
+    },
+    "Fertig essen": {
+      "title": "Fertigessen",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Fertigessen“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich manchmal Fertiggerichte esse, wenn ich wenig Zeit habe. Am liebsten koche ich jedoch selbst.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass viele Familien traditionelle Gerichte zu Hause kochen, während Fertiggerichte besonders im Alltag praktisch sein können.",
+        "Einerseits gibt es Vorteile: Fertiggerichte sparen Zeit und sind leicht zuzubereiten. Andererseits gibt es auch Nachteile: Manche enthalten viel Salz, Zucker oder Fett und verursachen Verpackungsmüll.",
+        "Im Vergleich dazu: Selbst gekochtes Essen braucht mehr Zeit, aber man kann die Zutaten selbst auswählen.",
+        "Was meine persönliche Meinung betrifft, würde ich Fertiggerichte nur gelegentlich essen und häufiger frisch kochen.",
+        "Alles in allem lässt sich sagen, dass Fertigessen praktisch sein kann, eine ausgewogene Ernährung aber wichtig bleibt.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 8
+    },
+    "Vegetarische Ernährung": {
+      "title": "Vegetarische Ernährung",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Vegetarische Ernährung“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich gerne Gemüse, Linsen und Bohnen esse. Man kann auch ohne Fleisch viele leckere Gerichte zubereiten.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass viele traditionelle Gerichte Gemüse und Hülsenfrüchte enthalten, Fleisch aber ebenfalls beliebt ist.",
+        "Einerseits gibt es Vorteile: Eine abwechslungsreiche vegetarische Ernährung kann gesund sein und die Umwelt entlasten. Andererseits gibt es auch Nachteile: Man muss darauf achten, genügend wichtige Nährstoffe aufzunehmen.",
+        "Im Vergleich dazu: Wer Fleisch isst, hat andere Möglichkeiten bei der Auswahl von Lebensmitteln, sollte aber ebenfalls ausgewogen essen.",
+        "Was meine persönliche Meinung betrifft, würde ich weniger Fleisch essen und verschiedene pflanzliche Gerichte ausprobieren.",
+        "Alles in allem lässt sich sagen, dass eine gut geplante, abwechslungsreiche Ernährung wichtiger als ein strenges Verbot ist.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 9
+    },
+    "Bio Essen": {
+      "title": "Bio-Essen",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Bio-Essen“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich beim Einkaufen auf frische Lebensmittel und ihre Herkunft achte. Auf dem Markt kann man oft saisonales Gemüse finden.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass frische Produkte auf Märkten beliebt sind und zertifizierte Bio-Produkte nicht überall gleich leicht erhältlich sind.",
+        "Einerseits gibt es Vorteile: Ökologischer Anbau kann Umwelt und Artenvielfalt schützen. Andererseits gibt es auch Nachteile: Bio-Produkte sind oft teurer und nicht überall erhältlich.",
+        "Im Vergleich dazu: Konventionelle Lebensmittel sind häufig günstiger; auch hier kann man bewusst regional und saisonal einkaufen.",
+        "Was meine persönliche Meinung betrifft, würde ich Bio-Produkte kaufen, wenn sie bezahlbar sind, und generell weniger Lebensmittel verschwenden.",
+        "Alles in allem lässt sich sagen, dass bewusstes Einkaufen auch mit einem kleinen Budget möglich ist.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 10
+    },
+    "Fast Food": {
+      "title": "Fast Food",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Fast Food“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich gelegentlich Fast Food esse, wenn ich unterwegs bin. Für jeden Tag würde ich es jedoch nicht wählen.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass Fast-Food-Restaurants besonders in größeren Städten verbreitet sind, während viele Familien weiterhin selbst kochen.",
+        "Einerseits gibt es Vorteile: Fast Food ist schnell verfügbar und oft unkompliziert. Andererseits gibt es auch Nachteile: Viele Gerichte enthalten viel Salz oder Fett, und regelmäßiger Konsum kann ungesund sein.",
+        "Im Vergleich dazu: Selbst gekochtes Essen kostet mehr Zeit, bietet aber mehr Kontrolle über die Zutaten.",
+        "Was meine persönliche Meinung betrifft, würde ich Fast Food nur ab und zu essen und im Alltag frische Gerichte bevorzugen.",
+        "Alles in allem lässt sich sagen, dass Fast Food eine Ausnahme und keine tägliche Gewohnheit sein sollte.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 11
+    },
+    "Ohne Frühstück zur Schule": {
+      "title": "Ohne Frühstück zur Schule",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Ohne Frühstück zur Schule“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich mich nach einem guten Frühstück oft besser konzentrieren kann. Wenn ich früh keine Zeit habe, nehme ich etwas zu essen mit.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass viele Kinder zu Hause frühstücken, manche aber wegen Zeitmangel ohne Frühstück zur Schule gehen.",
+        "Einerseits gibt es Vorteile: Ein Frühstück kann Energie liefern und den Hunger im Unterricht reduzieren. Andererseits gibt es auch Nachteile: Ein großes Frühstück kostet Zeit, und nicht alle Kinder haben morgens Appetit.",
+        "Im Vergleich dazu: Ein kleiner Snack für die Pause kann eine praktische Alternative sein.",
+        "Was meine persönliche Meinung betrifft, würde ich Kindern ein einfaches Frühstück oder eine gesunde Zwischenmahlzeit anbieten.",
+        "Alles in allem lässt sich sagen, dass Kinder ausreichend essen und trinken sollten, um gut lernen zu können.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 12
+    },
+    "Extremsport": {
+      "title": "Extremsport",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Extremsport“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich sportliche Herausforderungen interessant finde, aber bei gefährlichen Aktivitäten vorsichtig bin. Sicherheit ist mir wichtiger als ein Rekord.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass Sportarten wie Bergwandern und Surfen möglich sind, während manche Extremsportarten spezielle Ausrüstung erfordern.",
+        "Einerseits gibt es Vorteile: Extremsport kann Mut, Konzentration und Selbstvertrauen fördern. Andererseits gibt es auch Nachteile: Das Verletzungsrisiko und die Kosten für Ausrüstung können hoch sein.",
+        "Im Vergleich dazu: Normale Sportarten bieten Bewegung und Spaß mit oft geringeren Risiken.",
+        "Was meine persönliche Meinung betrifft, würde ich eine neue Sportart nur mit guter Vorbereitung und professioneller Anleitung ausprobieren.",
+        "Alles in allem lässt sich sagen, dass Spaß und Sicherheit beim Sport zusammengehören.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 13
+    },
+    "Sport treiben / Sport mit Kollegen": {
+      "title": "Sport treiben – Sport mit Kollegen",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Sport treiben – Sport mit Kollegen“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich mich nach Bewegung besser fühle. Gemeinsam mit anderen fällt es mir leichter, regelmäßig Sport zu treiben.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass viele Menschen Fußball spielen, spazieren gehen oder Fitnessstudios besuchen.",
+        "Einerseits gibt es Vorteile: Sport mit Kollegen stärkt das Team und hilft, Stress abzubauen. Andererseits gibt es auch Nachteile: Nicht alle haben die gleiche Fitness oder zur gleichen Zeit frei.",
+        "Im Vergleich dazu: Allein kann man flexibel trainieren, gemeinsam bleibt man oft motivierter.",
+        "Was meine persönliche Meinung betrifft, würde ich freiwillige Sporttreffen mit Kollegen organisieren, bei denen jeder mitmachen kann.",
+        "Alles in allem lässt sich sagen, dass regelmäßige Bewegung und gegenseitige Rücksicht wichtig sind.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 14
+    },
+    "Schulsport (Sportschule)": {
+      "title": "Schulsport und Sportschulen",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Schulsport und Sportschulen“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich Bewegung als gute Abwechslung zum Lernen empfinde. Im Sportunterricht kann man auch Teamarbeit üben.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass Sport an Schulen angeboten wird, die Ausstattung aber von Schule zu Schule unterschiedlich sein kann.",
+        "Einerseits gibt es Vorteile: Schulsport fördert Fitness, soziale Fähigkeiten und Konzentration. Andererseits gibt es auch Nachteile: Leistungsdruck oder fehlende Ausstattung können den Spaß verringern.",
+        "Im Vergleich dazu: Eine Sportschule bietet gezielte Förderung, verlangt aber häufig mehr Trainingszeit.",
+        "Was meine persönliche Meinung betrifft, würde ich abwechslungsreichen Schulsport anbieten, damit auch weniger sportliche Kinder Freude daran haben.",
+        "Alles in allem lässt sich sagen, dass Schulsport möglichst alle Kinder fördern sollte.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 15
+    },
+    "Wie viel Sport ist gesund?": {
+      "title": "Wie viel Sport ist gesund?",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Wie viel Sport ist gesund?“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich mich mit regelmäßiger Bewegung wohler fühle. Nach anstrengendem Training brauche ich aber auch Erholung.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass viele Menschen im Alltag zu Fuß gehen oder Fußball spielen, während andere wenig Zeit für Sport finden.",
+        "Einerseits gibt es Vorteile: Regelmäßige Bewegung stärkt die Fitness und kann Stress reduzieren. Andererseits gibt es auch Nachteile: Zu intensives Training ohne Erholung kann zu Beschwerden und Verletzungen führen.",
+        "Im Vergleich dazu: Moderates Training lässt sich oft leichter langfristig in den Alltag integrieren.",
+        "Was meine persönliche Meinung betrifft, würde ich mehrmals pro Woche Sport treiben und die Belastung langsam steigern.",
+        "Alles in allem lässt sich sagen, dass die passende Menge von der Gesundheit und Fitness jeder Person abhängt.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 16
+    },
+    "Zur Arbeit mit dem Fahrrad": {
+      "title": "Mit dem Fahrrad zur Arbeit",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Mit dem Fahrrad zur Arbeit“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich kurze Wege gerne aktiv zurücklege. Ein Fahrrad wäre für viele Alltagswege eine praktische Möglichkeit.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass in manchen Städten Fahrräder genutzt werden, der Verkehr und fehlende Radwege aber Schwierigkeiten verursachen können.",
+        "Einerseits gibt es Vorteile: Radfahren spart Geld, fördert die Fitness und verursacht unterwegs keine Abgase. Andererseits gibt es auch Nachteile: Bei schlechtem Wetter oder gefährlichem Verkehr ist es nicht immer angenehm.",
+        "Im Vergleich dazu: Der Bus ist bei langen Strecken praktischer, bietet aber weniger Bewegung.",
+        "Was meine persönliche Meinung betrifft, würde ich bei kurzen und sicheren Strecken das Fahrrad nehmen und sonst öffentliche Verkehrsmittel nutzen.",
+        "Alles in allem lässt sich sagen, dass sichere Radwege eine wichtige Voraussetzung für den Alltag sind.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 17
+    },
+    "Das Einkaufen im Internet": {
+      "title": "Einkaufen im Internet",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Einkaufen im Internet“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich Produkte gerne online vergleiche. Bei Kleidung möchte ich manchmal lieber zuerst die Größe prüfen.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass Online-Shops und Lieferdienste zunehmend genutzt werden, während lokale Geschäfte weiterhin wichtig sind.",
+        "Einerseits gibt es Vorteile: Online kann man Preise vergleichen und jederzeit bestellen. Andererseits gibt es auch Nachteile: Man kann die Ware nicht direkt prüfen und muss auf seriöse Anbieter achten.",
+        "Im Vergleich dazu: Im Geschäft bekommt man persönliche Beratung und kann Produkte sofort mitnehmen.",
+        "Was meine persönliche Meinung betrifft, würde ich online einkaufen, wenn der Anbieter zuverlässig ist, und wichtige Produkte vorher prüfen.",
+        "Alles in allem lässt sich sagen, dass beide Einkaufsformen sinnvoll sein können.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 18
+    },
+    "Kann man Informationen aus dem Internet glauben?": {
+      "title": "Kann man Informationen aus dem Internet glauben?",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Kann man Informationen aus dem Internet glauben?“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich im Internet häufig Informationen zum Lernen suche. Dabei finde ich manchmal unterschiedliche Antworten auf dieselbe Frage.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass viele Menschen Nachrichten und Lernmaterialien über Webseiten und soziale Netzwerke erhalten.",
+        "Einerseits gibt es Vorteile: Das Internet ermöglicht schnellen Zugang zu vielen Informationen. Andererseits gibt es auch Nachteile: Falsche Nachrichten und Werbung können leicht mit Fakten verwechselt werden.",
+        "Im Vergleich dazu: Bücher und Fachseiten sind nicht automatisch fehlerfrei, bieten aber oft besser überprüfbare Quellen.",
+        "Was meine persönliche Meinung betrifft, würde ich wichtige Informationen mit mehreren seriösen Quellen vergleichen, bevor ich sie weitergebe.",
+        "Alles in allem lässt sich sagen, dass kritisches Denken beim Lesen im Internet notwendig ist.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 19
+    },
+    "Persönliche Kontakte oder Internet": {
+      "title": "Persönliche Kontakte oder Internet?",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Persönliche Kontakte oder Internet?“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich Nachrichten gerne online verschicke, persönliche Gespräche aber besonders wertvoll finde. Beim Treffen kann man Gefühle besser verstehen.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass viele Menschen soziale Netzwerke nutzen, während persönliche Treffen mit Freunden und Familie wichtig bleiben.",
+        "Einerseits gibt es Vorteile: Online-Kontakte sind schnell und auch über große Entfernungen möglich. Andererseits gibt es auch Nachteile: Missverständnisse entstehen leichter, und persönliche Nähe kann fehlen.",
+        "Im Vergleich dazu: Bei einem persönlichen Treffen kann man direkt reagieren und gemeinsam etwas erleben.",
+        "Was meine persönliche Meinung betrifft, würde ich digitale Kontakte nutzen, aber regelmäßig Zeit für persönliche Treffen einplanen.",
+        "Alles in allem lässt sich sagen, dass das Internet persönliche Beziehungen ergänzen, aber nicht vollständig ersetzen sollte.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 20
+    },
+    "Große Liebe im Internet": {
+      "title": "Große Liebe im Internet",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Große Liebe im Internet“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich Online-Kommunikation als Möglichkeit sehe, neue Menschen kennenzulernen. Vertrauen entsteht für mich jedoch erst mit der Zeit.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass Menschen sich sowohl über Familie und Freunde als auch über soziale Netzwerke kennenlernen.",
+        "Einerseits gibt es Vorteile: Das Internet ermöglicht Kontakt zu Menschen, die man sonst vielleicht nie treffen würde. Andererseits gibt es auch Nachteile: Profile können falsche Angaben enthalten, und persönliche Daten können missbraucht werden.",
+        "Im Vergleich dazu: Bei persönlichen Treffen lässt sich die Kommunikation oft besser einschätzen.",
+        "Was meine persönliche Meinung betrifft, würde ich bei Online-Bekanntschaften vorsichtig sein und ein erstes Treffen an einem öffentlichen Ort vereinbaren.",
+        "Alles in allem lässt sich sagen, dass eine Beziehung vor allem Vertrauen, Respekt und Ehrlichkeit braucht.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 21
+    },
+    "Das Internet": {
+      "title": "Das Internet",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Das Internet“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich das Internet regelmäßig zum Deutschlernen und zur Informationssuche nutze. Es erleichtert viele Aufgaben in meinem Alltag.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass viele Menschen Smartphones für Kommunikation, Lernen und verschiedene Dienstleistungen verwenden.",
+        "Einerseits gibt es Vorteile: Das Internet spart Zeit und ermöglicht Zugang zu Wissen und Kommunikation. Andererseits gibt es auch Nachteile: Zu viel Bildschirmzeit und falsche Informationen können Probleme verursachen.",
+        "Im Vergleich dazu: Ohne Internet sind manche Aufgaben schwieriger, persönliche Aktivitäten bleiben jedoch wichtig.",
+        "Was meine persönliche Meinung betrifft, würde ich das Internet bewusst nutzen und regelmäßig Pausen machen.",
+        "Alles in allem lässt sich sagen, dass das Internet ein hilfreiches Werkzeug ist, wenn man verantwortungsvoll damit umgeht.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 22
+    },
+    "Kino oder Fernsehen": {
+      "title": "Kino oder Fernsehen?",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Kino oder Fernsehen?“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich Filme gerne zu Hause anschaue, aber ein Kinobesuch mit Freunden etwas Besonderes ist.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass Fernsehen und Streaming weit verbreitet sind und Kinos vor allem in größeren Städten besucht werden.",
+        "Einerseits gibt es Vorteile: Im Kino erlebt man Filme auf einer großen Leinwand mit gutem Ton. Andererseits gibt es auch Nachteile: Kinobesuche kosten Geld und man ist an feste Zeiten gebunden.",
+        "Im Vergleich dazu: Zu Hause kann man jederzeit eine Pause machen und günstiger schauen.",
+        "Was meine persönliche Meinung betrifft, würde ich besondere Filme im Kino sehen und sonst zu Hause fernsehen.",
+        "Alles in allem lässt sich sagen, dass beide Möglichkeiten je nach Anlass attraktiv sind.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 23
+    },
+    "Gedruckte oder E-Bücher": {
+      "title": "Gedruckte Bücher oder E-Books?",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Gedruckte Bücher oder E-Books?“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich beim Lernen gerne Notizen mache. Digitale Bücher sind dagegen besonders praktisch, wenn ich unterwegs bin.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass gedruckte Bücher in Schulen und Bibliotheken genutzt werden und digitale Lernmaterialien ebenfalls verfügbar sind.",
+        "Einerseits gibt es Vorteile: E-Books sind leicht zu transportieren und schnell verfügbar. Andererseits gibt es auch Nachteile: Langes Lesen am Bildschirm kann anstrengend sein, und man benötigt ein Gerät.",
+        "Im Vergleich dazu: Gedruckte Bücher ermöglichen Lesen ohne Akku und bieten ein anderes Lesegefühl.",
+        "Was meine persönliche Meinung betrifft, würde ich zum intensiven Lernen gedruckte Bücher und auf Reisen E-Books nutzen.",
+        "Alles in allem lässt sich sagen, dass beide Formate das Lesen erleichtern können.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 24
+    },
+    "Computer für jeden Kursraum": {
+      "title": "Computer für jeden Kursraum",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Computer für jeden Kursraum“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich digitale Übungen beim Deutschlernen hilfreich finde. Videos und Präsentationen können komplizierte Themen verständlicher machen.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass manche Schulen gut mit Computern ausgestattet sind, andere aber weniger technische Möglichkeiten haben.",
+        "Einerseits gibt es Vorteile: Computer ermöglichen interaktive Übungen und schnellen Zugang zu Lernmaterialien. Andererseits gibt es auch Nachteile: Anschaffung, Wartung und Ablenkung können Probleme sein.",
+        "Im Vergleich dazu: Unterricht ohne Computer fördert direkte Gespräche und handschriftliche Übungen.",
+        "Was meine persönliche Meinung betrifft, würde ich Computer gezielt einsetzen, ohne das persönliche Gespräch im Unterricht zu vernachlässigen.",
+        "Alles in allem lässt sich sagen, dass Technik sinnvoll eingesetzt werden sollte, um das Lernen zu verbessern.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 25
+    },
+    "Computerkenntnisse und Berufschancen": {
+      "title": "Computerkenntnisse und Berufschancen",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Computerkenntnisse und Berufschancen“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich Computer zum Lernen und zur Bewerbung nutze. Dabei merke ich, wie wichtig digitale Fähigkeiten im Alltag sind.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass in vielen Berufen digitale Kenntnisse verlangt werden, die Anforderungen aber je nach Tätigkeit verschieden sind.",
+        "Einerseits gibt es Vorteile: Computerkenntnisse erleichtern viele Arbeitsaufgaben und können die Berufschancen verbessern. Andererseits gibt es auch Nachteile: Technik verändert sich schnell, sodass man regelmäßig weiterlernen muss.",
+        "Im Vergleich dazu: Praktische Erfahrung und soziale Fähigkeiten bleiben auch in digitalen Berufen wichtig.",
+        "Was meine persönliche Meinung betrifft, würde ich regelmäßig neue Programme lernen und das Wissen praktisch anwenden.",
+        "Alles in allem lässt sich sagen, dass digitale und persönliche Kompetenzen sich gegenseitig ergänzen.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 26
+    },
+    "Uniabschluss und Berufschancen": {
+      "title": "Uniabschluss und Berufschancen",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Uniabschluss und Berufschancen“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich mich für verschiedene Ausbildungs- und Berufsmöglichkeiten interessiere. Dabei achte ich sowohl auf die Anforderungen als auch auf praktische Erfahrungen.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass viele junge Menschen studieren, während andere eine berufliche Ausbildung wählen.",
+        "Einerseits gibt es Vorteile: Ein Hochschulabschluss kann den Zugang zu bestimmten Berufen ermöglichen. Andererseits gibt es auch Nachteile: Ein Studium dauert mehrere Jahre und garantiert keinen Arbeitsplatz.",
+        "Im Vergleich dazu: Eine Berufsausbildung bietet früh praktische Erfahrung und kann ebenfalls gute Perspektiven eröffnen.",
+        "Was meine persönliche Meinung betrifft, würde ich den Bildungsweg nach meinen Interessen und beruflichen Zielen auswählen.",
+        "Alles in allem lässt sich sagen, dass ein Abschluss wichtig sein kann, aber Fähigkeiten und Erfahrung ebenso zählen.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 27
+    },
+    "Neue Beruf, neue Chance": {
+      "title": "Neuer Beruf, neue Chance",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Neuer Beruf, neue Chance“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich es wichtig finde, mich weiterzuentwickeln und neue Fähigkeiten zu lernen. Eine berufliche Veränderung kann dabei motivieren.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass Menschen sich weiterbilden oder den Beruf wechseln, wenn sie bessere Perspektiven suchen.",
+        "Einerseits gibt es Vorteile: Ein Berufswechsel kann neue Motivation und bessere Entwicklungsmöglichkeiten bringen. Andererseits gibt es auch Nachteile: Man muss möglicherweise eine neue Ausbildung machen und finanzielle Unsicherheit akzeptieren.",
+        "Im Vergleich dazu: Im bisherigen Beruf hat man Erfahrung und Sicherheit, aber nicht immer passende Chancen.",
+        "Was meine persönliche Meinung betrifft, würde ich mich vor einem Wechsel gut informieren und schrittweise vorbereiten.",
+        "Alles in allem lässt sich sagen, dass berufliche Veränderungen Chancen bieten, wenn man sie sorgfältig plant.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 28
+    },
+    "Hotel Mama": {
+      "title": "Hotel Mama",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Hotel Mama“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich die Unterstützung meiner Familie schätze. Trotzdem finde ich es wichtig, selbst Verantwortung für den Alltag zu übernehmen.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass viele junge Erwachsene bis zur Heirat oder bis zu einem sicheren Einkommen bei ihren Eltern wohnen.",
+        "Einerseits gibt es Vorteile: Bei den Eltern kann man Geld sparen und bekommt Unterstützung. Andererseits gibt es auch Nachteile: Man kann sich zu sehr an den Komfort gewöhnen und weniger selbstständig werden.",
+        "Im Vergleich dazu: Eine eigene Wohnung bietet Freiheit, verlangt aber mehr Verantwortung.",
+        "Was meine persönliche Meinung betrifft, würde ich zu Hause bei der Hausarbeit helfen und mich auf ein selbstständiges Leben vorbereiten.",
+        "Alles in allem lässt sich sagen, dass das Zusammenleben fair sein sollte und Selbstständigkeit nicht vom Wohnort allein abhängt.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 29
+    },
+    "Abendessen mit der Familie": {
+      "title": "Abendessen mit der Familie",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Abendessen mit der Familie“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich gemeinsame Mahlzeiten als eine gute Gelegenheit zum Reden empfinde. Man kann sich erzählen, was am Tag passiert ist.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass gemeinsame Mahlzeiten in vielen Familien eine wichtige Tradition sind.",
+        "Einerseits gibt es Vorteile: Beim Abendessen kann man Beziehungen stärken und Probleme besprechen. Andererseits gibt es auch Nachteile: Unterschiedliche Arbeits- und Schulzeiten machen gemeinsame Mahlzeiten manchmal schwierig.",
+        "Im Vergleich dazu: Allein zu essen ist flexibler, bietet aber weniger Gelegenheit zum Austausch.",
+        "Was meine persönliche Meinung betrifft, würde ich feste Abende für gemeinsame Mahlzeiten planen und dabei das Handy weglegen.",
+        "Alles in allem lässt sich sagen, dass gemeinsame Zeit wichtiger als ein besonders aufwendiges Essen ist.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 30
+    },
+    "Berufstätige Eltern": {
+      "title": "Berufstätige Eltern",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Berufstätige Eltern“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich es wichtig finde, dass Eltern sowohl für ihre Kinder da sein als auch eigene berufliche Ziele verfolgen können.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass in vielen Familien beide Eltern arbeiten oder andere Familienmitglieder bei der Betreuung helfen.",
+        "Einerseits gibt es Vorteile: Zwei Einkommen können die finanzielle Situation verbessern und beide Eltern beruflich unabhängig machen. Andererseits gibt es auch Nachteile: Die Organisation der Kinderbetreuung kann stressig und teuer sein.",
+        "Im Vergleich dazu: Wenn ein Elternteil zu Hause bleibt, gibt es mehr Betreuungszeit, aber möglicherweise weniger Einkommen.",
+        "Was meine persönliche Meinung betrifft, würde ich flexible Arbeitszeiten und eine faire Aufteilung der Familienaufgaben unterstützen.",
+        "Alles in allem lässt sich sagen, dass Familie und Beruf durch gute Organisation besser vereinbar werden.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 31
+    },
+    "Brauchen die Kinder Handys": {
+      "title": "Brauchen Kinder Handys?",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Brauchen Kinder Handys?“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich ein Handy für Kommunikation und Organisation nützlich finde. Bei Kindern sollte die Nutzung jedoch begleitet werden.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass viele Familien Smartphones nutzen und Eltern unterschiedlich entscheiden, wann Kinder ein eigenes Gerät bekommen.",
+        "Einerseits gibt es Vorteile: Kinder können ihre Eltern erreichen und digitale Fähigkeiten lernen. Andererseits gibt es auch Nachteile: Zu lange Nutzung, ungeeignete Inhalte und Ablenkung können Probleme verursachen.",
+        "Im Vergleich dazu: Ein einfaches Telefon oder ein gemeinsam genutztes Gerät kann für jüngere Kinder ausreichen.",
+        "Was meine persönliche Meinung betrifft, würde ich ein Handy erst bei echtem Bedarf erlauben und klare Regeln vereinbaren.",
+        "Alles in allem lässt sich sagen, dass das Alter und der verantwortungsvolle Umgang wichtiger als das Gerät selbst sind.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 32
+    },
+    "Sehen die Kinder zu viel fern": {
+      "title": "Sehen Kinder zu viel fern?",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Sehen Kinder zu viel fern?“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich interessante Filme und Lernsendungen gerne anschaue. Wenn man lange vor dem Bildschirm sitzt, fehlt aber Zeit für andere Aktivitäten.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass Kinder sowohl fernsehen als auch Videos auf Smartphones oder Tablets anschauen.",
+        "Einerseits gibt es Vorteile: Gute Sendungen können unterhalten und Wissen vermitteln. Andererseits gibt es auch Nachteile: Zu viel Fernsehen kann Bewegung, Schlaf und Hausaufgaben beeinträchtigen.",
+        "Im Vergleich dazu: Spielen im Freien oder Lesen bietet andere Erfahrungen und fördert die Kreativität.",
+        "Was meine persönliche Meinung betrifft, würde ich gemeinsam mit Kindern passende Sendungen auswählen und feste Bildschirmzeiten vereinbaren.",
+        "Alles in allem lässt sich sagen, dass Fernsehen in Maßen sinnvoll sein kann.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 33
+    },
+    "Kinder und Haushalt": {
+      "title": "Kinder und Haushalt",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Kinder und Haushalt“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich es sinnvoll finde, wenn jedes Familienmitglied kleine Aufgaben übernimmt. Schon das Aufräumen des eigenen Zimmers ist ein guter Anfang.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass Kinder in vielen Familien bei einfachen Aufgaben wie Tischdecken oder Aufräumen helfen.",
+        "Einerseits gibt es Vorteile: Hausarbeit vermittelt Verantwortung und praktische Fähigkeiten. Andererseits gibt es auch Nachteile: Zu viele oder zu schwere Aufgaben können Kinder überfordern.",
+        "Im Vergleich dazu: Wenn Eltern alles allein erledigen, geht es manchmal schneller, aber Kinder lernen weniger.",
+        "Was meine persönliche Meinung betrifft, würde ich altersgerechte Aufgaben fair verteilen und Kindern genug Zeit zum Spielen lassen.",
+        "Alles in allem lässt sich sagen, dass Kinder durch passende Aufgaben selbstständiger werden können.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 34
+    },
+    "Kinder oder Karriere": {
+      "title": "Kinder oder Karriere?",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Kinder oder Karriere?“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich sowohl berufliche Entwicklung als auch ein erfülltes Familienleben wichtig finde. Die Entscheidung hängt für mich von der Lebenssituation ab.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass viele Familien versuchen, Arbeit und Kinderbetreuung miteinander zu vereinbaren.",
+        "Einerseits gibt es Vorteile: Eine Karriere bietet finanzielle Sicherheit und persönliche Entwicklung. Andererseits gibt es auch Nachteile: Wer sehr viel arbeitet, hat möglicherweise weniger Zeit für seine Familie.",
+        "Im Vergleich dazu: Eine berufliche Pause schafft Zeit für Kinder, kann aber den Wiedereinstieg erschweren.",
+        "Was meine persönliche Meinung betrifft, würde ich beide Ziele miteinander verbinden und Aufgaben in der Familie fair teilen.",
+        "Alles in allem lässt sich sagen, dass jeder einen passenden Weg zwischen Familie und Beruf finden sollte.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 35
+    },
+    "Eltern streng mit Kindern sollen": {
+      "title": "Sollen Eltern streng mit Kindern sein?",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Sollen Eltern streng mit Kindern sein?“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich klare Regeln im Zusammenleben hilfreich finde. Mir ist aber wichtig, dass man erklärt, warum eine Regel gilt.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass Erziehungsstile von Familie zu Familie verschieden sind und Respekt häufig eine wichtige Rolle spielt.",
+        "Einerseits gibt es Vorteile: Klare Regeln geben Kindern Orientierung und Sicherheit. Andererseits gibt es auch Nachteile: Zu viel Strenge kann Angst erzeugen und das Vertrauen schwächen.",
+        "Im Vergleich dazu: Ein Erziehungsstil mit Gesprächen und klaren Grenzen kann Verantwortung fördern.",
+        "Was meine persönliche Meinung betrifft, würde ich Regeln erklären, Kindern zuhören und bei Problemen gemeinsam Lösungen suchen.",
+        "Alles in allem lässt sich sagen, dass Konsequenz und Verständnis zusammengehören.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 36
+    },
+    "Haben die Kinder zu viel Freizeit?": {
+      "title": "Haben Kinder zu viel Freizeit?",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Haben Kinder zu viel Freizeit?“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich Freizeit wichtig finde, um mich zu erholen und eigene Interessen zu entwickeln. Ein voller Stundenplan lässt wenig Raum für spontane Aktivitäten.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass Kinder je nach Schule und Familie unterschiedlich viel Zeit für Sport, Freunde und Hausaufgaben haben.",
+        "Einerseits gibt es Vorteile: Freizeit ermöglicht Erholung, Kreativität und soziale Kontakte. Andererseits gibt es auch Nachteile: Ohne Struktur können manche Kinder viel Zeit am Bildschirm verbringen oder Aufgaben vergessen.",
+        "Im Vergleich dazu: Ein komplett durchgeplanter Alltag kann dagegen Stress verursachen.",
+        "Was meine persönliche Meinung betrifft, würde ich Kindern genug freie Zeit geben und gemeinsam einen ausgewogenen Tagesplan erstellen.",
+        "Alles in allem lässt sich sagen, dass Kinder sowohl Verpflichtungen als auch freie Zeit brauchen.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 37
+    },
+    "Wie oft sollen die Familien gemeinsam essen?": {
+      "title": "Wie oft sollen Familien gemeinsam essen?",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Wie oft sollen Familien gemeinsam essen?“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich bei gemeinsamen Mahlzeiten gerne über den Alltag spreche. Schon ein kurzes gemeinsames Frühstück kann schön sein.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass gemeinsames Essen besonders am Wochenende und bei Familienfesten gepflegt wird.",
+        "Einerseits gibt es Vorteile: Regelmäßige Mahlzeiten fördern Gespräche und das Zusammengehörigkeitsgefühl. Andererseits gibt es auch Nachteile: Unterschiedliche Zeitpläne machen tägliche Treffen manchmal unrealistisch.",
+        "Im Vergleich dazu: Flexible gemeinsame Termine sind besser als ein täglicher Zwang, der zusätzlichen Stress verursacht.",
+        "Was meine persönliche Meinung betrifft, würde ich möglichst einmal am Tag gemeinsam essen und bei Zeitproblemen feste Wochentage vereinbaren.",
+        "Alles in allem lässt sich sagen, dass Regelmäßigkeit und die Qualität der gemeinsamen Zeit wichtig sind.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 38
+    },
+    "Sozialprojekt": {
+      "title": "Sozialprojekt",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Sozialprojekt“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich es wichtig finde, Menschen in schwierigen Situationen zu unterstützen. Auch kleine Beiträge wie Kleidung oder Zeit können hilfreich sein.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass Vereine und freiwillige Helfer beispielsweise Spendenaktionen oder Unterstützung für Familien organisieren.",
+        "Einerseits gibt es Vorteile: Sozialprojekte stärken Solidarität und können konkrete Probleme lindern. Andererseits gibt es auch Nachteile: Organisation und Finanzierung brauchen Zeit, und Spenden müssen sinnvoll verteilt werden.",
+        "Im Vergleich dazu: Geldspenden sind flexibel, während persönliche Mitarbeit direkten Kontakt ermöglicht.",
+        "Was meine persönliche Meinung betrifft, würde ich ein lokales Projekt unterstützen und vorher klären, welche Hilfe wirklich benötigt wird.",
+        "Alles in allem lässt sich sagen, dass auch kleine, gut organisierte Beiträge etwas bewirken können.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 39
+    },
+    "Gute Schulnoten sind notwendig": {
+      "title": "Sind gute Schulnoten notwendig?",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Sind gute Schulnoten notwendig?“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich mich über gute Ergebnisse freue, aber aus Fehlern ebenfalls viel lerne. Eine Note zeigt nicht immer alle Fähigkeiten einer Person.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass Schulnoten für Prüfungen und den Zugang zu bestimmten Bildungswegen eine Rolle spielen.",
+        "Einerseits gibt es Vorteile: Gute Noten können motivieren und den Zugang zu einer Ausbildung erleichtern. Andererseits gibt es auch Nachteile: Zu starker Notendruck kann Stress verursachen und die Freude am Lernen reduzieren.",
+        "Im Vergleich dazu: Praktische Fähigkeiten und soziale Kompetenzen lassen sich nicht immer durch Noten ausdrücken.",
+        "Was meine persönliche Meinung betrifft, würde ich regelmäßig lernen, ohne meinen persönlichen Wert von Noten abhängig zu machen.",
+        "Alles in allem lässt sich sagen, dass Noten wichtig sein können, aber nicht alles über einen Menschen aussagen.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 40
+    },
+    "Musikinstrument": {
+      "title": "Ein Musikinstrument lernen",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Ein Musikinstrument lernen“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich gerne Musik höre und es interessant finde, selbst ein Instrument spielen zu können. Dazu braucht man Geduld und regelmäßige Übung.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass Musik in vielen Familien und bei Festen eine wichtige Rolle spielt, Unterricht aber unterschiedlich zugänglich ist.",
+        "Einerseits gibt es Vorteile: Ein Instrument fördert Konzentration, Kreativität und Ausdauer. Andererseits gibt es auch Nachteile: Instrumente und Unterricht können teuer sein, und Üben kostet Zeit.",
+        "Im Vergleich dazu: Musik zu hören ist einfacher, selbst zu spielen bietet aber eine aktive kreative Erfahrung.",
+        "Was meine persönliche Meinung betrifft, würde ich mit einem einfachen Instrument anfangen und regelmäßig kurze Einheiten üben.",
+        "Alles in allem lässt sich sagen, dass Musiklernen Freude machen sollte und nicht nur Leistung verlangt.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 41
+    },
+    "Englisch lernen": {
+      "title": "Englisch lernen",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Englisch lernen“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich beim Fremdsprachenlernen merke, wie hilfreich regelmäßiges Sprechen ist. Englisch begegnet mir oft im Internet.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass Englisch neben anderen Sprachen in Bildung, Tourismus und Beruf an Bedeutung gewinnt.",
+        "Einerseits gibt es Vorteile: Englisch erleichtert internationale Kommunikation und den Zugang zu vielen Informationen. Andererseits gibt es auch Nachteile: Das Lernen kostet Zeit, und ohne Übung vergisst man schnell Wörter.",
+        "Im Vergleich dazu: Andere Sprachen können je nach Beruf und Land ebenfalls wichtig sein.",
+        "Was meine persönliche Meinung betrifft, würde ich Englisch im Alltag durch Videos, Lesen und Gespräche regelmäßig üben.",
+        "Alles in allem lässt sich sagen, dass Sprachkenntnisse besonders wertvoll werden, wenn man sie praktisch anwendet.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 42
+    },
+    "Fremdsprache im Kindergarten": {
+      "title": "Fremdsprache im Kindergarten",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Fremdsprache im Kindergarten“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich finde, dass man Sprachen durch Spiele, Lieder und Wiederholung leichter lernen kann. Kleine Kinder lernen oft durch Nachahmung.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass Kinder je nach Familie und Einrichtung mit verschiedenen Sprachen in Kontakt kommen.",
+        "Einerseits gibt es Vorteile: Früher spielerischer Sprachkontakt kann Neugier und Freude an Sprachen fördern. Andererseits gibt es auch Nachteile: Zu viel Leistungsdruck oder ungeeigneter Unterricht kann Kinder überfordern.",
+        "Im Vergleich dazu: Späterer Sprachunterricht ermöglicht bewusstes Lernen, während frühes Lernen spielerisch sein kann.",
+        "Was meine persönliche Meinung betrifft, würde ich Fremdsprachen im Kindergarten ohne Prüfungsdruck durch Lieder und Spiele anbieten.",
+        "Alles in allem lässt sich sagen, dass frühes Sprachenlernen altersgerecht und freiwillig gestaltet werden sollte.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 43
+    },
+    "Haustiere": {
+      "title": "Haustiere",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Haustiere“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich Tiere mag und finde, dass man sich vor der Anschaffung über ihre Bedürfnisse informieren sollte. Ein Tier braucht jeden Tag Pflege.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass in vielen Haushalten Katzen oder andere Tiere leben, die Haltung aber von Wohnort und Familie abhängt.",
+        "Einerseits gibt es Vorteile: Haustiere können Freude bringen und Verantwortung fördern. Andererseits gibt es auch Nachteile: Futter, Tierarzt und Betreuung kosten Geld und Zeit.",
+        "Im Vergleich dazu: Ohne Haustier ist man flexibler, hat aber keinen tierischen Begleiter im Alltag.",
+        "Was meine persönliche Meinung betrifft, würde ich nur ein Haustier aufnehmen, wenn ich langfristig genug Zeit, Platz und Geld habe.",
+        "Alles in allem lässt sich sagen, dass das Wohl des Tieres bei der Entscheidung an erster Stelle stehen sollte.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 44
+    },
+    "Urlaub bei Verwandten": {
+      "title": "Urlaub bei Verwandten",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Urlaub bei Verwandten“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich Besuche bei Verwandten als Gelegenheit sehe, gemeinsame Zeit zu verbringen. Besonders schön finde ich gemeinsame Mahlzeiten und Gespräche.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass viele Familien in den Ferien Verwandte besuchen, auch wenn diese in anderen Städten leben.",
+        "Einerseits gibt es Vorteile: Man kann Geld für Unterkunft sparen und familiäre Beziehungen pflegen. Andererseits gibt es auch Nachteile: Es gibt manchmal weniger Privatsphäre und man muss Rücksicht auf den Tagesablauf der Gastgeber nehmen.",
+        "Im Vergleich dazu: Ein Hotel bietet mehr Unabhängigkeit, kostet aber zusätzlich Geld.",
+        "Was meine persönliche Meinung betrifft, würde ich vorher die Dauer und gemeinsame Aktivitäten mit den Verwandten absprechen.",
+        "Alles in allem lässt sich sagen, dass ein Besuch für Gäste und Gastgeber angenehm sein sollte.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 45
+    },
+    "Alleine oder mit der Familie reisen": {
+      "title": "Allein oder mit der Familie reisen?",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Allein oder mit der Familie reisen?“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich gemeinsame Ausflüge schön finde, aber auch gerne selbst über meinen Tagesplan entscheide.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass viele Menschen mit der Familie reisen, während manche junge Erwachsene auch allein unterwegs sind.",
+        "Einerseits gibt es Vorteile: Familienreisen schaffen gemeinsame Erinnerungen und man kann sich gegenseitig helfen. Andererseits gibt es auch Nachteile: Unterschiedliche Interessen können die Planung erschweren.",
+        "Im Vergleich dazu: Allein zu reisen bietet Freiheit, kann aber einsam sein und mehr Eigenverantwortung verlangen.",
+        "Was meine persönliche Meinung betrifft, würde ich je nach Reiseziel und Anlass entscheiden, ob ich allein oder mit meiner Familie reise.",
+        "Alles in allem lässt sich sagen, dass beide Reiseformen wertvolle Erfahrungen ermöglichen.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 46
+    },
+    "Im Urlaub verreisen": {
+      "title": "Im Urlaub verreisen",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Im Urlaub verreisen“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich gerne neue Orte entdecke, wenn ich frei habe. Trotzdem kann ich mich auch zu Hause gut erholen.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass viele Menschen in den Ferien ans Meer oder in andere Regionen fahren, während andere zu Hause bleiben.",
+        "Einerseits gibt es Vorteile: Reisen schafft Abwechslung und ermöglicht neue Erfahrungen. Andererseits gibt es auch Nachteile: Transport und Unterkunft können teuer sein, und die Planung kann stressig werden.",
+        "Im Vergleich dazu: Urlaub zu Hause spart Geld und bietet Zeit für Hobbys und Familie.",
+        "Was meine persönliche Meinung betrifft, würde ich eine Reise planen, wenn sie zu meinem Budget passt, und auch freie Tage zu Hause genießen.",
+        "Alles in allem lässt sich sagen, dass Erholung nicht unbedingt eine weite Reise erfordert.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 47
+    },
+    "Urlaub im Ausland oder im Heimatland": {
+      "title": "Urlaub im Ausland oder im Heimatland?",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Urlaub im Ausland oder im Heimatland?“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich es spannend finde, neue Kulturen kennenzulernen. Gleichzeitig gibt es auch im eigenen Land viele interessante Orte.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass Marokko unterschiedliche Reiseziele wie Berge, Küsten und historische Städte bietet und manche Menschen ins Ausland reisen.",
+        "Einerseits gibt es Vorteile: Auslandsreisen ermöglichen neue kulturelle Erfahrungen und Sprachpraxis. Andererseits gibt es auch Nachteile: Sie können teuer sein und zusätzliche Dokumente oder Planung erfordern.",
+        "Im Vergleich dazu: Reisen im Heimatland sind oft einfacher zu organisieren und unterstützen lokale Anbieter.",
+        "Was meine persönliche Meinung betrifft, würde ich zunächst verschiedene Regionen meines Heimatlandes entdecken und später auch ins Ausland reisen.",
+        "Alles in allem lässt sich sagen, dass beide Reiseformen je nach Budget und Interessen sinnvoll sind.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 48
+    },
+    "Reisebüro oder online buchen": {
+      "title": "Reisebüro oder online buchen?",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Reisebüro oder online buchen?“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich Preise und Angebote gerne im Internet vergleiche. Bei komplizierten Reisen finde ich persönliche Beratung hilfreich.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass Reisebüros und Online-Angebote für die Reiseplanung genutzt werden.",
+        "Einerseits gibt es Vorteile: Online kann man Angebote schnell vergleichen und flexibel buchen. Andererseits gibt es auch Nachteile: Man muss Bedingungen selbst prüfen und bei Problemen einen Ansprechpartner finden.",
+        "Im Vergleich dazu: Ein Reisebüro bietet Beratung und Unterstützung, kann aber zusätzliche Gebühren verlangen.",
+        "Was meine persönliche Meinung betrifft, würde ich einfache Reisen online buchen und bei komplizierten Reisen ein Reisebüro fragen.",
+        "Alles in allem lässt sich sagen, dass eine sorgfältige Prüfung der Buchungsbedingungen bei beiden Möglichkeiten wichtig ist.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 49
+    },
+    "Öffentliche Verkehrsmittel fahren": {
+      "title": "Öffentliche Verkehrsmittel nutzen",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Öffentliche Verkehrsmittel nutzen“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich Busse als praktische Möglichkeit für alltägliche Wege sehe. Allerdings hängt der Komfort stark von den Verbindungen ab.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass Busse, Züge und Taxis wichtige Verkehrsmittel sind, die Angebote aber regional unterschiedlich sind.",
+        "Einerseits gibt es Vorteile: Öffentliche Verkehrsmittel können Geld sparen und den Autoverkehr reduzieren. Andererseits gibt es auch Nachteile: Verspätungen, volle Fahrzeuge und schlechte Verbindungen können Probleme sein.",
+        "Im Vergleich dazu: Ein eigenes Auto ist flexibler, kostet aber mehr und benötigt einen Parkplatz.",
+        "Was meine persönliche Meinung betrifft, würde ich bei guten Verbindungen den Bus oder Zug nutzen und nur bei Bedarf ein Auto nehmen.",
+        "Alles in allem lässt sich sagen, dass ein zuverlässiger öffentlicher Verkehr den Alltag erleichtert.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 50
+    },
+    "Stadtzentrum ohne Auto": {
+      "title": "Stadtzentrum ohne Auto",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Stadtzentrum ohne Auto“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich ruhige Straßen angenehm finde, besonders wenn ich zu Fuß unterwegs bin. Weniger Verkehr macht einen Spaziergang oft entspannter.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass in vielen Städten viel Verkehr herrscht und Fußgängerbereiche in manchen Stadtteilen vorhanden sind.",
+        "Einerseits gibt es Vorteile: Autofreie Zentren können Lärm und Abgase reduzieren und mehr Platz für Fußgänger schaffen. Andererseits gibt es auch Nachteile: Menschen mit eingeschränkter Mobilität und Lieferdienste brauchen geeignete Zugänge.",
+        "Im Vergleich dazu: Ein gemischtes Verkehrskonzept mit Busverbindungen kann verschiedene Bedürfnisse berücksichtigen.",
+        "Was meine persönliche Meinung betrifft, würde ich autofreie Bereiche mit guten öffentlichen Verkehrsmitteln und notwendigen Ausnahmen unterstützen.",
+        "Alles in allem lässt sich sagen, dass eine gute Verkehrsplanung Umwelt und Erreichbarkeit berücksichtigen sollte.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 51
+    },
+    "Umweltschutz": {
+      "title": "Umweltschutz",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Umweltschutz“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich im Alltag versuche, Wasser und Strom nicht zu verschwenden. Kleine Gewohnheiten können einen Unterschied machen.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass Wasserknappheit, Abfall und der Schutz natürlicher Landschaften wichtige Themen sind.",
+        "Einerseits gibt es Vorteile: Umweltschutz bewahrt natürliche Ressourcen und verbessert die Lebensqualität. Andererseits gibt es auch Nachteile: Manche Maßnahmen kosten zunächst Geld oder verlangen eine Änderung von Gewohnheiten.",
+        "Im Vergleich dazu: Vorbeugung ist langfristig oft sinnvoller als die spätere Beseitigung von Umweltschäden.",
+        "Was meine persönliche Meinung betrifft, würde ich Abfall vermeiden, bewusst einkaufen und umweltfreundliche Verkehrsmittel nutzen.",
+        "Alles in allem lässt sich sagen, dass Politik, Unternehmen und einzelne Menschen gemeinsam Verantwortung tragen.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 52
+    },
+    "Musik im Alltag": {
+      "title": "Musik im Alltag",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Musik im Alltag“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich gerne Musik höre, um mich zu entspannen oder mich beim Sport zu motivieren. Beim Lernen brauche ich manchmal lieber Ruhe.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass Musik bei Festen, im Radio und über digitale Medien zum Alltag vieler Menschen gehört.",
+        "Einerseits gibt es Vorteile: Musik kann die Stimmung verbessern und Menschen verbinden. Andererseits gibt es auch Nachteile: Laute Musik kann andere stören oder beim Lernen ablenken.",
+        "Im Vergleich dazu: Stille kann in manchen Situationen angenehmer sein, während Musik bei anderen Aktivitäten motiviert.",
+        "Was meine persönliche Meinung betrifft, würde ich Musik passend zur Situation hören und auf eine angenehme Lautstärke achten.",
+        "Alles in allem lässt sich sagen, dass Musik den Alltag bereichern kann, wenn man Rücksicht nimmt.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 53
+    },
+    "Wie viel Handykonsum normal ist": {
+      "title": "Wie viel Handynutzung ist normal?",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Wie viel Handynutzung ist normal?“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich mein Handy zum Lernen und zur Kommunikation nutze. Manchmal merke ich aber, dass ich länger als geplant am Bildschirm bleibe.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass Smartphones für Nachrichten, Unterhaltung und viele alltägliche Aufgaben verwendet werden.",
+        "Einerseits gibt es Vorteile: Handys erleichtern Kommunikation, Orientierung und Informationssuche. Andererseits gibt es auch Nachteile: Zu viel Nutzung kann Schlaf, Konzentration und persönliche Kontakte beeinträchtigen.",
+        "Im Vergleich dazu: Gezielte Nutzung für wichtige Aufgaben ist sinnvoller als ständiges Nachsehen ohne konkreten Grund.",
+        "Was meine persönliche Meinung betrifft, würde ich feste handyfreie Zeiten einplanen und unnötige Benachrichtigungen ausschalten.",
+        "Alles in allem lässt sich sagen, dass eine passende Nutzungsdauer von den Aufgaben und dem Wohlbefinden abhängt.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 54
+    },
+    "Brauchen wir Mittagsschlaf in der Firma": {
+      "title": "Brauchen wir Mittagsschlaf in der Firma?",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Brauchen wir Mittagsschlaf in der Firma?“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich mich nach einer kurzen Pause oft besser konzentrieren kann. Besonders an langen Tagen ist Erholung wichtig.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass Arbeitszeiten und Pausenregelungen je nach Unternehmen und Beruf unterschiedlich sind.",
+        "Einerseits gibt es Vorteile: Ein kurzer Mittagsschlaf kann Müdigkeit reduzieren und die Konzentration verbessern. Andererseits gibt es auch Nachteile: Nicht jeder Arbeitsplatz bietet einen ruhigen Raum, und längerer Schlaf kann den Ablauf stören.",
+        "Im Vergleich dazu: Ein Spaziergang oder eine ruhige Pause kann für manche Menschen besser geeignet sein.",
+        "Was meine persönliche Meinung betrifft, würde ich freiwillige kurze Ruhepausen ermöglichen, wenn der Arbeitsablauf es erlaubt.",
+        "Alles in allem lässt sich sagen, dass Erholung am Arbeitsplatz sinnvoll ist, aber flexibel organisiert werden sollte.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 55
+    },
+    "Wie viel Urlaub braucht man": {
+      "title": "Wie viel Urlaub braucht man?",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Wie viel Urlaub braucht man?“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich freie Tage brauche, um mich zu erholen und Zeit für meine Interessen zu haben. Nach einer Pause bin ich oft motivierter.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass Urlaubszeiten von Beruf, Arbeitgeber und persönlichen Möglichkeiten abhängen.",
+        "Einerseits gibt es Vorteile: Urlaub ermöglicht Erholung und Zeit mit Familie oder Freunden. Andererseits gibt es auch Nachteile: Lange Abwesenheiten können die Arbeitsplanung erschweren und Reisen kosten Geld.",
+        "Im Vergleich dazu: Mehrere kurze Pausen über das Jahr können für manche Menschen besser sein als ein langer Urlaub.",
+        "Was meine persönliche Meinung betrifft, würde ich längere Ferien mit regelmäßigen kurzen Erholungszeiten verbinden.",
+        "Alles in allem lässt sich sagen, dass die Qualität der Erholung ebenso wichtig wie die Anzahl der Urlaubstage ist.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 56
+    },
+    "Soziale Netzwerke": {
+      "title": "Soziale Netzwerke",
+      "paragraphs": [
+        "Guten Tag, ich freue mich, Ihnen heute das Thema „Soziale Netzwerke“ präsentieren zu dürfen.",
+        "Zunächst spreche ich über meine persönlichen Erfahrungen, danach über die Situation in meinem Heimatland, anschließend über die Vor- und Nachteile und zum Schluss äußere ich meine persönliche Meinung.",
+        "Was meine persönlichen Erfahrungen betrifft, kann ich sagen, dass ich soziale Netzwerke nutze, um Kontakte zu pflegen und neue Informationen zu finden. Dabei versuche ich, nicht zu viel Zeit damit zu verbringen.",
+        "Was die Situation in meinem Heimatland Marokko angeht, ist es so, dass soziale Netzwerke für Kommunikation, Unterhaltung und auch geschäftliche Zwecke genutzt werden.",
+        "Einerseits gibt es Vorteile: Man kann schnell Informationen teilen, Kontakte pflegen und kreative Ideen entdecken. Andererseits gibt es auch Nachteile: Falsche Nachrichten, Datenschutzprobleme und ständige Vergleiche können belasten.",
+        "Im Vergleich dazu: Persönliche Gespräche bieten mehr direkte Nähe, soziale Netzwerke helfen bei großen Entfernungen.",
+        "Was meine persönliche Meinung betrifft, würde ich soziale Netzwerke bewusst nutzen, Informationen prüfen und private Daten schützen.",
+        "Alles in allem lässt sich sagen, dass soziale Netzwerke nützlich sein können, wenn man verantwortungsvoll damit umgeht.",
+        "Vielen Dank für Ihre Aufmerksamkeit. Gerne beantworte ich Ihre Fragen."
+      ],
+      "page": 57
+    }
+  }
+}
