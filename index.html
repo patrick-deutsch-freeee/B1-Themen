@@ -82,13 +82,19 @@ h1{font-size:clamp(2.8rem,8vw,5.9rem)}
 #mobile-menu button{min-height:44px;border:1px solid var(--border);background:var(--page);color:var(--text);border-radius:10px;padding:6px 10px}
 @media(max-width:700px),(display-mode:standalone){
   html{scroll-padding-bottom:calc(76px + env(safe-area-inset-bottom))}
-  body{place-items:start center}
-  .studio{width:100%;max-width:860px;padding:max(14px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) calc(76px + env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left))}
+  body{grid-template-columns:minmax(0,1fr);place-items:start center}
+  .studio{width:100%;min-width:0;max-width:860px;padding:max(14px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) calc(76px + env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left))}
   .mobile-nav:not([hidden]){display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;position:fixed;z-index:5;inset:auto 0 0;background:var(--card);border-top:1px solid var(--border);padding:6px max(10px,env(safe-area-inset-right)) calc(6px + env(safe-area-inset-bottom)) max(10px,env(safe-area-inset-left))}
   .mobile-nav button{display:grid;place-items:center;align-content:center;gap:1px;min-height:48px;border:0;border-radius:10px;background:transparent;color:var(--muted);font-size:.8rem;font-weight:700}
   .mobile-nav button[aria-current="page"]{background:var(--selected);color:var(--brand)}
   .mobile-nav svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-  .catalog-controls input[type=search]{font-size:16px;min-height:44px}
+  .studio:has(.tiles[hidden]) .secondary{display:none}
+  .studio:has(.tiles[hidden]) .preview{margin-top:0}
+  .catalog-controls{display:grid;grid-template-columns:minmax(0,1fr)}
+  .catalog-controls input[type=search],.catalog-controls select{width:100%;min-width:0;min-height:44px;font-size:16px}
+  .catalog-results .list{grid-template-columns:minmax(0,1fr)}
+  .catalog-results .list button{min-width:0;min-height:44px;white-space:normal;overflow-wrap:anywhere}
+  .preview .lesson-nav{display:flex;flex-wrap:wrap;margin-inline-start:0}
 }
 </style>
 </head>
