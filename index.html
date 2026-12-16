@@ -47,6 +47,7 @@ h1{font-size:clamp(2.8rem,8vw,5.9rem)}
 .reading-pane{min-width:0;max-height:clamp(270px,51dvh,620px);overflow:auto;scrollbar-gutter:stable;border:1px solid var(--border);border-radius:10px;padding:0 10px 8px;background:var(--card)}
 .preview .reading-pane>h4{position:sticky;top:0;z-index:1;background:var(--card);margin:0;padding:9px 0 6px;border-bottom:1px solid var(--border)}
 .reading-actions{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-top:8px}.reading-actions .action:disabled{opacity:.52;cursor:default}.reading-actions .feedback{margin:0}.reading-jumps{display:none}
+.preview .chatgpt-link{display:inline-flex;align-items:center;justify-self:start;width:fit-content;text-decoration:none}.preview .chatgpt-link:hover{text-decoration:underline}
 @media(max-width:700px){.reading-layout{grid-template-columns:minmax(0,1fr)}.reading-pane{max-height:42dvh}.reading-jumps{display:flex;gap:6px;margin-bottom:8px}}
 .choices{display:grid;gap:6px;margin-top:3px}.choices-pair{grid-template-columns:repeat(2,minmax(0,1fr))}
 .preview .choices label{display:flex;align-items:center;min-height:44px;margin:0;border:1px solid var(--border);cursor:pointer}.preview .choices label:has(input:checked):not([data-answer]){border-color:var(--accent);background:color-mix(in srgb,var(--accent) 13%,var(--card));font-weight:650}.preview .choices label:focus-within{outline:2px solid var(--accent);outline-offset:1px}.preview .choices input{margin:0}
@@ -642,15 +643,32 @@ function speakingAnswer(answer, part) {
   link.append(pdf);
   return [details(part === 1 ? 'Antworten · Modelldialog' : 'Antworten · Modellpräsentation',...content,link)];
 }
+function speakingChatLink(topic, points) {
+  const prompt = points
+    ? 'Ich übe für ÖSD B1 Sprechen, Teil 1: Gemeinsam etwas planen.\n\nSituation: '+topic+
+      '\nPlanungspunkte:\n'+points.map(point=>'- '+point).join('\n')+
+      '\n\nSpiele die Rolle meines Gesprächspartners. Beginne mit einem kurzen Vorschlag auf Deutsch (Niveau B1) und warte auf meine Antwort. Besprich die Punkte Schritt für Schritt mit mir. Gib mir am Ende kurze Rückmeldung und korrigiere meine wichtigsten Fehler.'
+    : 'Ich übe für ÖSD B1 Sprechen, Teil 2: Thema präsentieren.\n\nThema: '+topic+
+      '\n\nSpiele die Rolle des Prüfers. Bitte mich zuerst, meine Präsentation auf Deutsch (Niveau B1) zu halten, und warte auf meine Antwort. Stelle danach eine passende Rückfrage. Gib mir anschließend kurze Rückmeldung zu Aufbau, Wortschatz und den wichtigsten Fehlern.';
+  const url = new URL('https://chatgpt.com/');
+  url.searchParams.set('q',prompt);
+  const link = element('a','Mit ChatGPT üben','action chatgpt-link');
+  link.href = url.href;
+  link.target = '_blank';
+  link.rel = 'noopener noreferrer';
+  return link;
+}
 function speaking() {
   const {topics,presentations,modelResponses} = data.speaking;
   const planning = topics.cat1.map((label,cat)=>({label:'Gemeinsam planen · '+label,items:topics.t1.flatMap((task,i)=>task.cat===cat?[{
     title:task.sit,source:[['speaking','topics','t1',i],...(modelResponses[i]?[['speaking','modelResponses',i]]:[])],open:back=>openItem('Gemeinsam planen',back,paragraph(task.sit),list(task.points),
+      speakingChatLink(task.sit,task.points),
       ...speakingAnswer(speakingAnswers.dialogs?.[task.sit],1),
       details('Musterantwort',list(modelResponses[i]||[])))
   }]:[])}));
   const included = new Set(topics.cat2.flatMap(group=>group.topics));
   const presentationItem = title=>({title,source:presentations[title]?[['speaking','presentations',title]]:[],open:back=>openItem(title,back,
+    speakingChatLink(title),
     ...speakingAnswer(speakingAnswers.presentations?.[title],2),
     ...(presentations[title]?[element('h3','Musterpräsentation'),list(presentations[title])]:[]))});
   const presenting = topics.cat2.map(group=>({label:'Präsentieren · '+group.cat,items:group.topics.map(presentationItem)}));
