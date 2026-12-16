@@ -981,9 +981,10 @@ async function readJson(path) {
 }
 if (staticCourse) {
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(()=>{});
-  const backend = import('./assets/backend.mjs');
+  const backend = import('./assets/backend.mjs?v=2');
   backend.then(module=>{
-    openAccount = module.setupAccount(speakingAccessChanged);
+    const showAccount = module.setupAccount(speakingAccessChanged);
+    if (typeof showAccount === 'function') openAccount = showAccount;
   }).catch(()=>{});
   backend.then(module=>module.loadPublishedCourse()).catch(()=>Promise.all([
     readJson('./course.json?v='+Date.now()),
