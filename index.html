@@ -96,23 +96,32 @@ h1{font-size:clamp(2.8rem,8vw,5.9rem)}
   .catalog-results .list button{min-width:0;min-height:44px;white-space:normal;overflow-wrap:anywhere}
   .preview .lesson-nav{display:flex;flex-wrap:wrap;margin-inline-start:0}
 }
-#account-dialog{width:min(420px,calc(100% - 32px));max-height:80dvh;overflow:auto;padding:18px;border:1px solid var(--border);border-radius:18px;color:var(--text);background:var(--card)}
-#account-dialog::backdrop{background:#102A4770}
-#account-dialog h2{margin:0;font-size:1.2rem}
+#account-trigger{min-height:44px;padding-inline:10px;font-weight:700}
+#account-dialog{width:min(440px,calc(100% - 24px));max-height:calc(100dvh - 24px);overflow:auto;padding:clamp(16px,5vw,26px);border:1px solid var(--border);border-radius:20px;color:var(--text);background:var(--card);box-shadow:0 24px 70px #102a4740}
+#account-dialog::backdrop{background:#102a4780}
+#account-dialog h2{margin:0;font-size:1.45rem}
+#account-dialog button{min-height:44px;border:1px solid var(--border);border-radius:10px;padding:8px 12px;background:var(--card);color:var(--text);font-weight:650}
+#account-dialog .account-close button{min-width:44px}
+.account-switch:not([hidden]){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;padding:4px;margin:12px 0;background:color-mix(in srgb,var(--accent) 10%,var(--card));border:1px solid var(--border);border-radius:13px}
+#account-dialog .account-switch button{border-color:transparent;background:transparent}
+#account-dialog .account-switch button[aria-pressed=true]{background:var(--digital);color:white}
 #account-form:not([hidden]){display:grid;gap:12px}
-#account-form label{display:grid;gap:4px}
-#account-form input{width:100%;min-height:44px;font:inherit;border:1px solid var(--border);border-radius:9px;padding:8px;background:var(--card);color:var(--text)}
-#account-dialog button{min-height:44px;border:1px solid var(--border);border-radius:9px;padding:6px 10px;background:var(--card);color:var(--text)}
-#account-dialog button[type=submit]{background:var(--digital);color:#fff}
-#account-dialog .account-close button{background:var(--card);color:var(--text)}
-#account-status:not(:empty){margin-block:12px 0}
-#account-email{overflow-wrap:anywhere}
+#account-form label{display:grid;gap:4px;font-weight:650}
+#account-form input{width:100%;min-height:46px;font:inherit;font-size:16px;border:1px solid var(--border);border-radius:9px;padding:8px 10px;background:var(--card);color:var(--text)}
+#account-form button[type=submit]{background:var(--digital);color:white}
+#account-dialog button:disabled{opacity:.55;cursor:wait}
+#account-status:not(:empty){margin:12px 0 0;padding:9px 11px;border-radius:9px;background:color-mix(in srgb,var(--accent) 12%,var(--card));overflow-wrap:anywhere}
+#account-email,#account-hint{margin:0 0 12px;overflow-wrap:anywhere}
+.preview .speaking-access{padding:10px 12px;border:1px solid var(--border);border-radius:10px;background:color-mix(in srgb,var(--accent) 10%,var(--card))}
+.speaking-access .action{margin-top:6px}
+.catalog-results .list .topic-locked{display:flex;align-items:center;justify-content:space-between;gap:12px;background:color-mix(in srgb,var(--accent) 5%,var(--card))}
+.topic-lock-icon{flex:none;color:var(--muted);font-size:1rem}
 </style>
 </head>
 <body>
 <div class="halo" aria-hidden="true"></div>
 <main class="studio">
-<header class="top"><button class="home" id="home">Deutsch · B1</button><button class="mode" id="mode" type="button" aria-label="Dunkler Modus" aria-pressed="false">☾</button><button id="account-trigger" type="button" aria-haspopup="dialog" hidden>Anmelden</button></header>
+<header class="top"><button class="home" id="home">Deutsch · B1</button><button class="mode" id="mode" type="button" aria-label="Dunkler Modus" aria-pressed="false">☾</button><button id="account-trigger" type="button" aria-haspopup="dialog" hidden>Konto</button></header>
 <header class="intro"><h1 id="title" tabindex="-1"></h1><p id="description"></p></header>
 <section class="board" aria-label="Training">
 <div class="tiles" id="tiles"></div>
@@ -139,14 +148,16 @@ h1{font-size:clamp(2.8rem,8vw,5.9rem)}
     <h2 id="account-title">Mein Konto</h2>
     <form method="dialog" class="account-close"><button type="submit" aria-label="Schließen">✕</button></form>
   </div>
-  <p id="account-email"></p>
+  <p id="account-email" hidden></p>
+  <div id="account-switch" class="account-switch" role="group" aria-label="Kontoaktion">
+    <button id="account-login" type="button" aria-pressed="true">Anmelden</button>
+    <button id="account-register" type="button" aria-pressed="false">Registrieren</button>
+  </div>
+  <p id="account-hint" class="muted">Melde dich an, um alle Sprechthemen zu öffnen.</p>
   <form id="account-form">
     <label>E-Mail-Adresse <input name="email" type="email" autocomplete="email" required></label>
     <label>Passwort <input name="password" type="password" autocomplete="current-password" required></label>
-    <div>
-      <button type="submit" value="login">Anmelden</button>
-      <button type="submit" value="register">Registrieren</button>
-    </div>
+    <button id="account-submit" type="submit">Anmelden</button>
   </form>
   <button id="account-signout" type="button" hidden>Abmelden</button>
   <p id="account-status" role="status"></p>
@@ -284,6 +295,18 @@ function customCatalog(page) {
     }
   }));
 }
+let signedInForSpeaking = false;
+let refreshSpeakingList;
+let openAccount = ()=>id('account-trigger').click();
+
+function speakingAccessChanged(signedIn) {
+  if (signedIn === signedInForSpeaking) return;
+  signedInForSpeaking = signedIn;
+  if (currentPage !== 'sprechen') return;
+  if (preview.querySelector('.catalog-results')) refreshSpeakingList?.();
+  else if (!signedIn) render('sprechen',false);
+}
+
 function catalog(title, groups, filter = '', query = '') {
   const resume = resumeRequest;
   resumeRequest = undefined;
@@ -340,6 +363,13 @@ function catalog(title, groups, filter = '', query = '') {
       const items = element('div',null,'list');
       items.append(...matching.map(({item,index})=>{
         const entry = button(displayTitle(groupIndex,index,item),()=>openEntry(groupIndex,index),'');
+        if (item.accountRequired && !signedInForSpeaking) {
+          entry.classList.add('topic-locked');
+          entry.setAttribute('aria-label',displayTitle(groupIndex,index,item)+' · Anmeldung erforderlich');
+          const lock = element('span','🔒','topic-lock-icon');
+          lock.setAttribute('aria-hidden','true');
+          entry.append(lock);
+        }
         const progress = exerciseProgress(currentPage,groupIndex,index,item);
         const label = progress && progressLabel(progress.read());
         if (label) entry.append(element('small',' · '+label,'muted'));
@@ -351,10 +381,14 @@ function catalog(title, groups, filter = '', query = '') {
     results.replaceChildren(...visible);
     if (!visible.length) results.append(paragraph('Keine Treffer.'));
   }
-  function openEntry(groupIndex,index) {
+  function openEntry(groupIndex,index,interactive = true) {
     const group = groups[groupIndex];
     const item = group.items[index];
     if (!item || !isVisible(groupIndex,index)) return;
+    if (item.accountRequired && !signedInForSpeaking) {
+      if (interactive) openAccount();
+      return;
+    }
     const visibleIndices = group.items.flatMap((_,i)=>isVisible(groupIndex,i)?[i]:[]);
     const position = visibleIndices.indexOf(index);
     if (currentPage !== 'prüfung') {
@@ -389,14 +423,24 @@ function catalog(title, groups, filter = '', query = '') {
   }
   search.oninput = update;
   category.onchange = update;
-  update();
-  setView(element('h2',title),controls,results);
+  let notice;
+  if (currentPage === 'sprechen') {
+    notice = element('div',null,'speaking-access');
+    notice.append(paragraph('Je drei Themen in Teil 1 und Teil 2 sind frei zugänglich. Melde dich für die übrigen Themen an.'),
+      button('Zum Konto',()=>openAccount()));
+    refreshSpeakingList = ()=>{
+      notice.hidden = signedInForSpeaking;
+      update();
+    };
+    refreshSpeakingList();
+  } else update();
+  setView(element('h2',title),...(notice?[notice]:[]),controls,results);
   if (resume?.topic) {
     for (const [groupIndex,group] of groups.entries()) {
       const index = group.items.findIndex((_,i)=>topicId(groupIndex,i)===resume.topic);
-      if (index>=0) {openEntry(groupIndex,index);break;}
+      if (index>=0) {openEntry(groupIndex,index,false);break;}
     }
-  } else if (groups[resume?.group]?.items[resume.item]) openEntry(resume.group,resume.item);
+  } else if (groups[resume?.group]?.items[resume.item]) openEntry(resume.group,resume.item,false);
 }
 function field(question, answers) {
   const fieldset = element('fieldset');
@@ -727,13 +771,14 @@ function speakingChatLink(topic, points) {
 function speaking() {
   const {topics,presentations,modelResponses} = data.speaking;
   const planning = topics.cat1.map((label,cat)=>({label:'Gemeinsam planen · '+label,items:topics.t1.flatMap((task,i)=>task.cat===cat?[{
-    title:task.sit,source:[['speaking','topics','t1',i],...(modelResponses[i]?[['speaking','modelResponses',i]]:[])],open:back=>openItem('Gemeinsam planen',back,paragraph(task.sit),list(task.points),
+    title:task.sit,accountRequired:i>=3,source:[['speaking','topics','t1',i],...(modelResponses[i]?[['speaking','modelResponses',i]]:[])],open:back=>openItem('Gemeinsam planen',back,paragraph(task.sit),list(task.points),
       speakingChatLink(task.sit,task.points),
       ...speakingAnswer(speakingAnswers.dialogs?.[task.sit],1),
       details('Musterantwort',list(modelResponses[i]||[])))
   }]:[])}));
   const included = new Set(topics.cat2.flatMap(group=>group.topics));
-  const presentationItem = title=>({title,source:presentations[title]?[['speaking','presentations',title]]:[],open:back=>openItem(title,back,
+  const freePresentations = new Set([...included].slice(0,3));
+  const presentationItem = title=>({title,accountRequired:!freePresentations.has(title),source:presentations[title]?[['speaking','presentations',title]]:[],open:back=>openItem(title,back,
     speakingChatLink(title),
     ...speakingAnswer(speakingAnswers.presentations?.[title],2),
     ...(presentations[title]?[element('h3','Musterpräsentation'),list(presentations[title])]:[]))});
@@ -937,7 +982,9 @@ async function readJson(path) {
 if (staticCourse) {
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(()=>{});
   const backend = import('./assets/backend.mjs');
-  backend.then(module=>module.setupAccount()).catch(()=>{});
+  backend.then(module=>{
+    openAccount = module.setupAccount(speakingAccessChanged);
+  }).catch(()=>{});
   backend.then(module=>module.loadPublishedCourse()).catch(()=>Promise.all([
     readJson('./course.json?v='+Date.now()),
     readJson('./assets/oesd-speaking-answers.json').catch(()=>({}))
