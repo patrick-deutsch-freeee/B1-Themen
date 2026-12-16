@@ -96,12 +96,23 @@ h1{font-size:clamp(2.8rem,8vw,5.9rem)}
   .catalog-results .list button{min-width:0;min-height:44px;white-space:normal;overflow-wrap:anywhere}
   .preview .lesson-nav{display:flex;flex-wrap:wrap;margin-inline-start:0}
 }
+#account-dialog{width:min(420px,calc(100% - 32px));max-height:80dvh;overflow:auto;padding:18px;border:1px solid var(--border);border-radius:18px;color:var(--text);background:var(--card)}
+#account-dialog::backdrop{background:#102A4770}
+#account-dialog h2{margin:0;font-size:1.2rem}
+#account-form:not([hidden]){display:grid;gap:12px}
+#account-form label{display:grid;gap:4px}
+#account-form input{width:100%;min-height:44px;font:inherit;border:1px solid var(--border);border-radius:9px;padding:8px;background:var(--card);color:var(--text)}
+#account-dialog button{min-height:44px;border:1px solid var(--border);border-radius:9px;padding:6px 10px;background:var(--card);color:var(--text)}
+#account-dialog button[type=submit]{background:var(--digital);color:#fff}
+#account-dialog .account-close button{background:var(--card);color:var(--text)}
+#account-status:not(:empty){margin-block:12px 0}
+#account-email{overflow-wrap:anywhere}
 </style>
 </head>
 <body>
 <div class="halo" aria-hidden="true"></div>
 <main class="studio">
-<header class="top"><button class="home" id="home">Deutsch · B1</button><button class="mode" id="mode" type="button" aria-label="Dunkler Modus" aria-pressed="false">☾</button></header>
+<header class="top"><button class="home" id="home">Deutsch · B1</button><button class="mode" id="mode" type="button" aria-label="Dunkler Modus" aria-pressed="false">☾</button><button id="account-trigger" type="button" aria-haspopup="dialog" hidden>Anmelden</button></header>
 <header class="intro"><h1 id="title" tabindex="-1"></h1><p id="description"></p></header>
 <section class="board" aria-label="Training">
 <div class="tiles" id="tiles"></div>
@@ -122,6 +133,23 @@ h1{font-size:clamp(2.8rem,8vw,5.9rem)}
     <form method="dialog"><button type="submit" aria-label="Schließen">✕</button></form>
   </div>
   <div id="mobile-menu-options" class="mobile-menu-options"></div>
+</dialog>
+<dialog id="account-dialog" aria-labelledby="account-title">
+  <div class="mobile-menu-heading">
+    <h2 id="account-title">Mein Konto</h2>
+    <form method="dialog" class="account-close"><button type="submit" aria-label="Schließen">✕</button></form>
+  </div>
+  <p id="account-email"></p>
+  <form id="account-form">
+    <label>E-Mail-Adresse <input name="email" type="email" autocomplete="email" required></label>
+    <label>Passwort <input name="password" type="password" autocomplete="current-password" required></label>
+    <div>
+      <button type="submit" value="login">Anmelden</button>
+      <button type="submit" value="register">Registrieren</button>
+    </div>
+  </form>
+  <button id="account-signout" type="button" hidden>Abmelden</button>
+  <p id="account-status" role="status"></p>
 </dialog>
 
 <script>
@@ -908,10 +936,12 @@ async function readJson(path) {
 }
 if (staticCourse) {
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(()=>{});
-  Promise.all([
+  const backend = import('./assets/backend.mjs');
+  backend.then(module=>module.setupAccount()).catch(()=>{});
+  backend.then(module=>module.loadPublishedCourse()).catch(()=>Promise.all([
     readJson('./course.json?v='+Date.now()),
     readJson('./assets/oesd-speaking-answers.json').catch(()=>({}))
-  ]).then(([{base,exercises,hidden,titles,details},answers])=>{
+  ])).then(([{base,exercises,hidden,titles,details},answers])=>{
     speakingAnswers = answers;
     Object.assign(data,base);
     loadSnapshot(exercises,hidden,titles,details);
